@@ -13,6 +13,7 @@
 5. [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pre-Calibration-File-Configuration)
   * [Camera Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Configuration)
   * [Checkerboard Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Checkerboard-Initialization-and-Configuration)
+## Calibration 
 6. [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Intrinsic-Calibration)
 7. [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration)
 8. [Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tracking)
