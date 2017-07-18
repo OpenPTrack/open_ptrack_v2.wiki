@@ -19,14 +19,15 @@
 8. [Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tracking)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Single-Camera)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Parameters)
+9. [World Coordinate Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/World-Coordinate-Normalization)
 ## Object Tracking
-9. [Object Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking)
+10. [Object Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Single-Camera)
   * [Selecting Objects](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Selecting-Objects)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Parameters)
   * [Object Tracking GUI](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking-GUI)
   * [Object Initialization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Initialization)
-10. [World Coordinate Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/World-Coordinate-Normalization)
+## Visualization 
 11. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Tips-and-Tricks)
 12. [Rviz Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Rviz-Settings)
 
