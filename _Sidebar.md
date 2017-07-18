@@ -8,7 +8,7 @@
   * [Jetson TX1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TX1-Installation)
 4. [Time Synchronization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization)
 5. [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pre-Calibration-File-Configuration)
-  * [Camera Network Configuration]https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Configuration)
+  * [Camera Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Configuration)
   * [Checkerboard Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Checkerboard-Initialization-and-Configuration)
 6. [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Intrinsic-Calibration)
 7. [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration)
