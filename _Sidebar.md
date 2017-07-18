@@ -3,7 +3,7 @@
 ### How to build and run an OpenPTrack system:
 1. [Overview](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Overview)
 2. [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware)
-3. [Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation-Guide) 
+##[Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation-Guide) 
   * [Installation Flags](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation_Flags)
   * [CUDA Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/CUDA-Installation)
   * [Jetson TK1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TK1-Installation)
