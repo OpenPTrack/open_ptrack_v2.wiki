@@ -33,7 +33,7 @@
 
 ### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Troubleshooting)
 
-### [Deployment Guide](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Deployment-Guide)
+## [Deployment Guide](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Deployment-Guide)
 1. [Tested Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tested-Hardware)
 2. [Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Network-Configuration)
 3. [Imager Mounting and Placement](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Imager-Mounting-and-Placement)
@@ -43,7 +43,7 @@
 7. [Manual Ground Plane](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manual-Ground-Plane)
 8. [Calibration Refinement](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration-Refinement)
 
-### [How to use the tracking data](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data)
+## [How to use the tracking data](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data)
 
 How to receive tracking data in:
 * [Python](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data#receiving-udp-data-in-python)
