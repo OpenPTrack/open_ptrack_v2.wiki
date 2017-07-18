@@ -13,6 +13,7 @@
 6. [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Intrinsic-Calibration)
 7. [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration)
 8. [Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tracking)
+  * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Single-Camera)
 9. [Object Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Single-Camera)
   * [Object Tracking GUI](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking-GUI)
