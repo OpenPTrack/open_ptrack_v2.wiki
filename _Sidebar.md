@@ -1,7 +1,7 @@
 ### [About OpenPTrack](http://github.com/OpenPTrack/open_ptrack/wiki)
 
 ### How to build and run an OpenPTrack system:
-1. [Overview](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Overview)
+  * [Overview](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Overview)
 2. [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware)
 ## Installation and Configuration
 3. [Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation-Guide) 
@@ -14,8 +14,7 @@
 ## Calibration 
 6. [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Intrinsic-Calibration)
 7. [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration)
-## Person Tracking
-8. [Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tracking)
+## [Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tracking)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Single-Camera)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Parameters)
 9. [World Coordinate Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/World-Coordinate-Normalization)
