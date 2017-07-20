@@ -3,7 +3,7 @@
 ### How to build and run an OpenPTrack system:
   * [Overview](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Overview)
   * [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware)
-## Installation
+## Build and Install
   * [CUDA Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/CUDA-Installation)
   * [Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation-Guide) 
   * [Installation Flags](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation_Flags)
