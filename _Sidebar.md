@@ -26,7 +26,7 @@
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Parameters)
   * [Object Tracking GUI](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking-GUI)
   * [Object Initialization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Initialization)
-## Visualization 
+## Tracking GUI 
 11. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Tips-and-Tricks)
 12. [Rviz Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Rviz-Settings)
 
