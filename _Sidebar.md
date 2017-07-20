@@ -6,8 +6,8 @@
   * [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware)
 ## Build and Install
   * [CUDA Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/CUDA-Installation)
-  * [Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation-Guide) 
   * [Installation Flags](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation_Flags)
+  * [Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation-Guide) 
 ## Network Configuration
   * [Time Synchronization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization)
   * [Pre-Tracking Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pre-Calibration-File-Configuration)
