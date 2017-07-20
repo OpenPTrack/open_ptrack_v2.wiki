@@ -7,8 +7,6 @@
 3. [Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation-Guide) 
   * [Installation Flags](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation_Flags)
   * [CUDA Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/CUDA-Installation)
-  * [Jetson TK1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TK1-Installation)
-  * [Jetson TX1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TX1-Installation)
 4. [Time Synchronization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization)
 5. [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pre-Calibration-File-Configuration)
   * [Camera Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Configuration)
@@ -30,6 +28,10 @@
 ## Visualization 
 11. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Tips-and-Tricks)
 12. [Rviz Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Rviz-Settings)
+
+## Jetson Installation
+  * [Jetson TK1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TK1-Installation)
+  * [Jetson TX1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TX1-Installation)
 
 ### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Troubleshooting)
 
