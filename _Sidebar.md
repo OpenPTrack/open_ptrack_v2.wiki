@@ -41,7 +41,7 @@
   * [Jetson TK1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TK1-Installation)
   * [Jetson TX1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TX1-Installation)
 
-### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Troubleshooting)
+## [Troubleshooting](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Troubleshooting)
 
 ## [How to use the tracking data](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data)
 
@@ -62,6 +62,8 @@ How to receive tracking data in:
 6. [Imager Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Imager-Settings)
 7. [Manual Ground Plane](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manual-Ground-Plane)
 8. [Calibration Refinement](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration-Refinement)
+
+## [Troubleshooting](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Troubleshooting)
 
 ### [Hacking and Contributing to OPT](http://openptrack.org/develop/).
 
