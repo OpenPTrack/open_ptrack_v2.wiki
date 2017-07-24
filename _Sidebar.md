@@ -18,6 +18,7 @@
 ## Calibration 
   * [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Intrinsic-Calibration)
   * [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration)
+## [Running OPT v2](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Running-OPT-v2)
 ## [Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tracking)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Single-Camera)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Parameters)
@@ -27,7 +28,6 @@
   * [Pose Initialization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Initialization)
   * [Pose Best Practices](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Best-Practices)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Parameters)
-
  ## [Object Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Single-Camera)
   * [Selecting Objects](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Selecting-Objects)
