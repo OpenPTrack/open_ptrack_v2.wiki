@@ -1,4 +1,4 @@
-### [About OpenPTrack](http://github.com/OpenPTrack/open_ptrack/wiki)
+### [About OpenPTrack](http://github.com/OpenPTrack/open_ptrack_v2/wiki)
 ### [What's New In Gnocchi](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Whats-New-In-Gnocchi)
 
 ## How to build and run an OpenPTrack system:
