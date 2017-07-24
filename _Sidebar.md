@@ -24,7 +24,7 @@
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Parameters)
   * [HOG vs YOLO Detectors](https://github.com/OpenPTrack/open_ptrack_v2/wiki/HOG-vs-YOLO-Detector)
   * [World Coordinate Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/World-Coordinate-Normalization)
-## [Pose Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Recognition)
+## [Pose Annotation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Annotation)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Single-Camera)
   * [Pose Initialization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Initialization)
   * [Pose Best Practices](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Best-Practices)
