@@ -5,6 +5,7 @@
 ### [Start Here: OpenPTrack System and Hardware Requirements](https://github.com/OpenPTrack/open_ptrack_v2/wiki/System-Requierments)
   * [Overview](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Overview)
   * [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware)
+  * [Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Network-Configuration)
 ## Build and Install
   * [CUDA Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/CUDA-Installation)
   * [Installation Flags](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation_Flags)
