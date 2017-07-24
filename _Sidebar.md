@@ -1,4 +1,5 @@
 ### [About OpenPTrack](http://github.com/OpenPTrack/open_ptrack/wiki)
+### [What's New In Gnocchi](https://github.com/OpenPTrack/open_ptrack_v2/wiki/whats-new)
 
 ## How to build and run an OpenPTrack system:
 ### [Start Here: OpenPTrack System and Hardware Requirements](https://github.com/OpenPTrack/open_ptrack_v2/wiki/System-Requierments)
