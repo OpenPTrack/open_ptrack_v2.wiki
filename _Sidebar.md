@@ -38,7 +38,7 @@
 ## Tracking GUI 
   * [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Tips-and-Tricks)
   * [Rviz Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Rviz-Settings)
-## Jetson Installation
+## OPT on the NVidia Jetson
   * [Jetson TK1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TK1-Installation)
   * [Jetson TX1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TX1-Installation)
 
