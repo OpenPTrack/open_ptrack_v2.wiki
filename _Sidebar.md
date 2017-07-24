@@ -44,16 +44,6 @@
 
 ### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Troubleshooting)
 
-## [Deployment Guide](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Deployment-Guide)
-1. [Tested Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tested-Hardware)
-2. [Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Network-Configuration)
-3. [Imager Mounting and Placement](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Imager-Mounting-and-Placement)
-4. [Calibration in Practice](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration-in-Practice)
-5. [Quick Start Example](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Quick-Start-Example)
-6. [Imager Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Imager-Settings)
-7. [Manual Ground Plane](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manual-Ground-Plane)
-8. [Calibration Refinement](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration-Refinement)
-
 ## [How to use the tracking data](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data)
 
 How to receive tracking data in:
@@ -63,6 +53,16 @@ How to receive tracking data in:
 * [TouchDesigner](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data#receiving-udp-data-in-touch-designer)
 * [Processing](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data#receiving-udp-data-in-processing)
 * [Named Data Networking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data#publishing-and-receiving-data-over-named-data-networking-ndn)
+
+## [Deployment Guide](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Deployment-Guide)
+1. [Tested Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tested-Hardware)
+2. [Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Network-Configuration)
+3. [Imager Mounting and Placement](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Imager-Mounting-and-Placement)
+4. [Calibration in Practice](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration-in-Practice)
+5. [Quick Start Example](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Quick-Start-Example)
+6. [Imager Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Imager-Settings)
+7. [Manual Ground Plane](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manual-Ground-Plane)
+8. [Calibration Refinement](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration-Refinement)
 
 ### [Hacking and Contributing to OPT](http://openptrack.org/develop/).
 
