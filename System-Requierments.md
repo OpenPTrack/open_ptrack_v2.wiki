@@ -10,4 +10,4 @@ When setting up an OpenPTrack system you will need, at a minimum, an imager and 
 
 This is in addition to any interconnects needed such as cat5e/6 cables, power cabling, etc. 
 
-A person and object tracking system would be similar to the system outlined above, but the GPU requirements are less constrained. Any Nvidia GPU with an architecture of **980** or above will suffice for person and object tracking. 
+A person and object tracking system would be similar to the system outlined above, but the GPU requirements are less constrained. Any Nvidia GPU with an architecture of **870** or above will suffice for person and object tracking. 
