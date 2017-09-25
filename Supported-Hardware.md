@@ -20,7 +20,7 @@ Faster CPU(s) can mean better tracking performance, and may also enable running 
 
 Kinect v2 support requires a CUDA-capable GPU. The NVIDIA GPUs that have been tested so far: NVidia GeForce 650, 660, 670, 740, 750, 760, 770, 840, 850, 860, 870, 1070, and 1080.
 
-**N.B.:**pose annotation requires a NVidia 1070 or 1080 chip set with the 1080 being recommend.
+**N.B.:** Pose annotation requires a NVidia 1070 or 1080 chip set with the 1080 being recommend.
 
 
 The [Deployment Guide](https://github.com/OpenPTrack/open_ptrack/wiki/Deployment-Guide) contains additional hardware recommendations, in the [Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware) section.
