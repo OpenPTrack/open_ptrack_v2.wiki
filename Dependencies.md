@@ -16,5 +16,32 @@ Now, install the required software and libraries:
 
       sudo apt-get install -y sublime-text-installer grub-customizer exfat-fuse exfat-utils vim terminator gitg cmake-qt-gui cmake-curses-gui gparted meld cowsay fortune gimp synaptic libgoogle-glog-dev libatlas-base-dev libeigen3-dev libsuitesparse-dev ncdu filezilla nvidia-378 p7zip-full openssh-client openssh-server nautilus-open-terminal boot-repair
 
+Next, the ROS distribution list needs to be referenced:
+
+      sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+
+and the required key:
+
+      sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
+
+Now, update Ubuntu to reflect these changes:
+
+      sudo apt-get update
+
+and install [rosdep](http://wiki.ros.org/rosdep) &  ros python:
+
+       sudo apt-get install ros-indigo-desktop-full python-rosinstall -y
+
+Now update rosdep:
+
+      rosdep update
+
+Lastly, bashrc needs to call ros indigo:
+
+      echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
+
+      source ~/.bashrc 
+          
+
 
  
