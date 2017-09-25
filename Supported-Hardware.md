@@ -2,10 +2,15 @@
 
 RGB-D Imagers currently supported:
 
-* [Kinect v1](http://www.microsoftstore.com/store/msusa/en_US/pdp/Kinect-for-Xbox-360/productID.253169000) (XBOX, not Kinect for Windows)
 * [Mesa SwissRanger 4500](http://www.mesa-imaging.ch/products/sr4500/)
-* [Stereo Camera](http://wwx.ptgrey.com//USB3/Blackfly) (Point Grey BlackFly - USB or IP)
 * [Kinect v2](http://support.xbox.com/en-US/browse/xbox-one/kinect?icid=furl_xboxone-kinect)
+* [ZED Setero Camera](https://www.stereolabs.com)
+
+Legacy:
+* [Kinect v1](http://www.microsoftstore.com/store/msusa/en_US/pdp/Kinect-for-Xbox-360/productID.253169000) (XBOX, not Kinect for Windows)
+* [Stereo Camera](http://wwx.ptgrey.com//USB3/Blackfly) (Point Grey BlackFly - USB or IP) 
+**Note:** These images should still function with OpenPtrack v2, however driver updates that are not supported by the OpenPTrack Team
+
 
 ### Supported Hardware
 The main requirement for each compute node: Linux-compatible x86 hardware capable of running Ubuntu 14.04 and the Robot Operating System (ROS). Most likely, one compute node will be needed per imager. Our deployment experience suggests that modern Ubuntu-compatible machines with i7 CPUs and at least 8 GB RAM constitute a good setup for each node. Running on pre-2011 hardware is not recommended. OpenPTrack will not compile on a machine with less than 2.7GB RAM.  
