@@ -9,7 +9,7 @@ Based on the widely used, open source Robot Operating System ([ROS](http://www.r
 * **person detection** from RGB/infrared/depth images;
 * efficient **multi-person tracking**;
 * object tracking from RGB and depth images;
-* reliable **multiple-object tracking**
+* reliable **multiple-object tracking**; and
 * multi-camera and **multi-person** pose annotation. 
 * UDP and [NDN](http://named-data.net/) streaming of tracking data in JSON format.
 
