@@ -10,6 +10,8 @@ Begin by installing the following PPAs
      sudo apt-add-repository -y ppa:obsproject/obs-studio
      sudo apt-add-repository -y ppa:graphics-drivers/ppa
      sudo add-apt-repository -y ppa:yannubuntu/boot-repair
+     sudo add-apt-repository -y ppa:levi-armstrong/qt-libraries-trusty
+     sudo add-apt-repository -y ppa:levi-armstrong/ppa
      sudo apt-get update
 
 Now, install the required software and libraries:
@@ -42,6 +44,10 @@ Lastly, bashrc needs to call ros indigo:
 
       source ~/.bashrc 
           
+The last repository is needed for QT:
 
+       sudo apt-get update && sudo apt-get install -y qt57creator-plugin-ros
+       echo "source /opt/qt57/bin/qt57-env.sh" >> ~/.bashrc
+       
 
  
