@@ -9,7 +9,8 @@ RGB-D Imagers currently supported:
 Legacy:
 * [Kinect v1](http://www.microsoftstore.com/store/msusa/en_US/pdp/Kinect-for-Xbox-360/productID.253169000) (XBOX, not Kinect for Windows)
 * [Stereo Camera](http://wwx.ptgrey.com//USB3/Blackfly) (Point Grey BlackFly - USB or IP) 
-**Note:** These images should still function with OpenPtrack v2, however driver updates that are not supported by the OpenPTrack Team
+
+**N.B.:** These images should still function with OpenPtrack v2, however driver updates that are not supported by the OpenPTrack Team
 
 
 ### Supported Hardware
