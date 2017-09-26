@@ -2,15 +2,23 @@ The ROS Tool RViz makes it easy to view a variety of different internal data ava
 
 # Using RViz
 
+Review the RViz manual here for information on it's basic operation: http://wiki.ros.org/rviz/UserGuide 
+
+To add topics using the most appropriate visual display, click on Add > By Topic and then select the topic desired.  
+
 # Visualizing the World
 
 # Visualizing Imager Data
 
 # Visualizing Person Tracking Data
 
+
 # Visualizing Object Tracking Data
+* /tracker/object_markers_array_smoothed - Object tracks, smoothed (as reported in UDP)
+* /tracker/object_history - Path history of objects
 
 # Visualizing Pose Recognition Data
-
+* /tracker/skeleton_marker_array - Raw skeletons
+* recognizer/markers - Recognized poses
 
 
