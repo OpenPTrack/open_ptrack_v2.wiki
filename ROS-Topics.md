@@ -26,9 +26,10 @@ In the By Topic Tab, scroll down and look for the header **tracker** and the sub
 
 ### Object/Props History (/tracker/object_history ) [this is the line that shows were an object was]
 
-In the By Topic Tab, scroll down and look for the header **tracker** and the sub-group **object_history**. Now select the MarkerArray under this header. Lastly select Okay to add this topic to Rviz:
+In the By Topic Tab, scroll down and look for the header **tracker** and the sub-group **object_history**. Now select the PointCloud2 under this header. Lastly select Okay to add this topic to Rviz:
 
-I made a mistake, and did not take the correct screenshot for this, but if you have gotten this far you should be able to find this topic :)
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/object%20tracking.png?raw=true)
+
 
 ### Trained Poses (/recognizer/markers)
 
