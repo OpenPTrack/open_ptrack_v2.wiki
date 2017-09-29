@@ -77,10 +77,10 @@ Eventually should be part of the section above on person tracking
 3. Then within the topic (where it is shown on the left hand side in Rviz), make sure the topic is expanded and open the dropdown “Marker Topic”
 4. Within this dropdown select “/tracker/markers_array_smoothed”
 5. Then have someone walk around the space
-              a. while this is happening under the MarkerArray topic, expand the dropdown Namespace
-              b. within this you should see each of the cameras that has tracker during the entire time Rviz has been running, not only the cameras that are currently tracking.
-              c. while the person is walking around the space you should see multiple balls representing the person in rviz. 
-              d. within the Namespaces you can toggle each camera on and off. By toggling the different cameras on and off you can determine what cameras are tacking a person
+a. while this is happening under the MarkerArray topic, expand the dropdown Namespace
+b. within this you should see each of the cameras that has tracker during the entire time Rviz has been running, not only the cameras that are currently tracking.
+c. while the person is walking around the space you should see multiple balls representing the person in rviz. 
+d. within the Namespaces you can toggle each camera on and off. By toggling the different cameras on and off you can determine what cameras are tacking a person
  
 This is a slow tedious process.
 
