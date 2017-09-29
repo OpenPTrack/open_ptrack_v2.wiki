@@ -6,8 +6,6 @@ Review the RViz manual here for information on it's basic operation: http://wiki
 
 To add topics using the most appropriate visual display, click on Add > By Topic and then select the topic desired. 
 
-# NOT FOR PUBLIC CONSUMPTION CURRENTLY VERY ROUGH DRAFT :)
-
 ## ROS TOPICS TO GET STARTED
 
 To add **any** topic to Rviz start by clicking the add button on the bottom left of the Rviz screen:
