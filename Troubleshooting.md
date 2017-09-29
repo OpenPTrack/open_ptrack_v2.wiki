@@ -125,32 +125,3 @@ Your SwissRanger should now be set to an IP of `192.168.1.42`. Verify this by `p
 
      ping 192.168.1.42
 
-
-[KB] For the following troubleshooting tips, I just wanted to get the information down but I want to organize it better
-### Machines Crash - Completely turn off
-
-* try resetting power
-
-### OS GUI freezes
-
-* Likely to be due to the Nvidia driver crashing
-* sudo service light dm restart
-
-### ntpq offset is unreasonable 
-
-* sudo service ntp restart
-
-//the following are when we try to run detection
-
-### Error message - [pcl::PCDReader::readHeader] Could not find file '/tmp/background_<sensor_id>
-
-* background subtraction enabled - this is ok
-
-### Error message - Set process thread priority to: 19
-
-* Unplug USB and replug
-
-### Error message: No valid frame. Move the camera to a better position. OR [ERROR'[longnumber.longnumber]:CV_bridge exception: Unrecognized image encoding
-
-* not enough points on the floor
-//make sure to add the notes about the issue that came up from the Gnocchi email thread
