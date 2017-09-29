@@ -6,7 +6,7 @@ Review the RViz manual here for information on it's basic operation: http://wiki
 
 To add topics using the most appropriate visual display, click on Add > By Topic and then select the topic desired. 
 
-## ROS TOPICS TO GET STARTED
+## GETTING STARTED WITH VIEWING
 
 To add **any** topic to Rviz start by clicking the add button on the bottom left of the Rviz screen:
 
@@ -58,7 +58,7 @@ I made a mistake, and did not take the correct screenshot for this, but if you h
 * **/tracker/history_smoothed** - Historical trail of person tracks
 * **/tracker/markers_array_smoothed** - ??
 * **/detector/detections** - Raw detections (per detection node)
-* **/tracker/markers** - ?? 
+* **/tracker/markers** - See below 
 
 # Visualizing Object Tracking Data
 * **/tracker/object_markers_array_smoothed** - Object tracks, smoothed (as reported in UDP)
@@ -69,4 +69,18 @@ I made a mistake, and did not take the correct screenshot for this, but if you h
 * **/tracker/skeleton_marker_array** - Raw skeletons
 * **/recognizer/markers** - Recognized poses
 * Pose id? 
+
+# Visualizing Detections (per-camera)
+Eventually should be part of the section above on person tracking
+1. Select: Add (bottom left of Rviz)
+2. Under the “By display type tab” in the popup window, select “MarkerArray”
+3. Then within the topic (where it is shown on the left hand side in Rviz), make sure the topic is expanded and open the dropdown “Marker Topic”
+4. Within this dropdown select “/tracker/markers_array_smoothed”
+5. Then have someone walk around the space
+              a. while this is happening under the MarkerArray topic, expand the dropdown Namespace
+              b. within this you should see each of the cameras that has tracker during the entire time Rviz has been running, not only the cameras that are currently tracking.
+              c. while the person is walking around the space you should see multiple balls representing the person in rviz. 
+              d. within the Namespaces you can toggle each camera on and off. By toggling the different cameras on and off you can determine what cameras are tacking a person
+ 
+This is a slow tedious process.
 
