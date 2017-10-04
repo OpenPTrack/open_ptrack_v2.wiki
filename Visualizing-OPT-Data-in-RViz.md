@@ -18,9 +18,9 @@ Then in the window that appears, select the **By Topic** tab:
 
 These first two steps are the same for the rest of the topics that follow:
 
-### Skeletons (/tracker/skeleton_marker_array):
+### Skeletons (/tracker/skeleton_markers_array):
 
-In the By Topic Tab, scroll down and look for the header **tracker** and the sub-group **skeletons_marker_array**. Now select the MarkerArray under this header. Lastly select Okay to add this topic to Rviz:
+In the By Topic Tab, scroll down and look for the header **tracker** and the sub-group **skeleton_markers_array**. Now select the MarkerArray under this header. Lastly select Okay to add this topic to Rviz:
 
 ![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/Screenshot%20from%202017-09-26%2021-50-43.png)
 
@@ -66,7 +66,7 @@ I made a mistake, and did not take the correct screenshot for this, but if you h
 * Object ids? 
 
 # Visualizing Pose Recognition Data
-* **/tracker/skeleton_marker_array** - Raw skeletons
+* **/tracker/skeleton_markers_array** - Raw skeletons
 * **/recognizer/markers** - Recognized poses
 * Pose id? 
 
