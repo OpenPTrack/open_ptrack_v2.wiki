@@ -39,18 +39,18 @@ Update rosdep:
 
       rosdep update
 
-Lastly, BASHRC needs to call RPS Indigo:
+Then, BASHRC needs to call RPS Indigo:
 
       echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
 
       source ~/.bashrc 
           
-The last repository is needed for QT:
+Finally, the last repository needed for QT:
 
        sudo apt-get update && sudo apt-get install -y qt57creator-plugin-ros
        echo "source /opt/qt57/bin/qt57-env.sh" >> ~/.bashrc
        
-The last dependency requiered is ffmpeg
+And the last dependency required is FFmpeg:
 
       sudo apt-get install -y ffmpeg     
  
