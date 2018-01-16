@@ -10,7 +10,7 @@ Legacy:
 * [Kinect V1](http://www.microsoftstore.com/store/msusa/en_US/pdp/Kinect-for-Xbox-360/productID.253169000) (XBOX, not Kinect for Windows)
 * [Stereo Camera](http://wwx.ptgrey.com//USB3/Blackfly) (Point Grey Blackfly - USB or IP) 
 
-**N.B.:** Legacy imagers should still function with OpenPtrack v2, however driver updates are not supported by the OpenPTrack team.
+**N.B.:** Legacy imagers should still function with OpenPTrack V2, however driver updates are not supported by the OpenPTrack team.
 
 
 ### Supported Hardware
