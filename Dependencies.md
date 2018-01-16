@@ -31,15 +31,15 @@ Now, update Ubuntu to reflect these changes:
 
       sudo apt-get update
 
-...and install [rosdep](http://wiki.ros.org/rosdep) &  ros python:
+...and install [rosdep](http://wiki.ros.org/rosdep) &  ROS Python:
 
        sudo apt-get install ros-indigo-desktop-full python-rosinstall -y
 
-Now update rosdep:
+Update rosdep:
 
       rosdep update
 
-Lastly, bashrc needs to call ros indigo:
+Lastly, BASHRC needs to call RPS Indigo:
 
       echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
 
