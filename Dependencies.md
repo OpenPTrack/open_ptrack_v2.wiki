@@ -2,7 +2,7 @@ To start the OpenPTrack V2 installation process, a few Personal Package Archives
 
 ## PPA
 
-Begin by installing the following PPAs
+Begin by installing the following PPAs:
 
      sudo apt-add-repository -y ppa:obsproject/obs-studio
      sudo add-apt-repository -y ppa:danielrichter2007/grub-customizer
@@ -23,7 +23,7 @@ Next, the ROS distribution list needs to be referenced:
 
       sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 
-and the required key:
+...as does the required key:
 
       sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
 
@@ -31,7 +31,7 @@ Now, update Ubuntu to reflect these changes:
 
       sudo apt-get update
 
-and install [rosdep](http://wiki.ros.org/rosdep) &  ros python:
+...and install [rosdep](http://wiki.ros.org/rosdep) &  ros python:
 
        sudo apt-get install ros-indigo-desktop-full python-rosinstall -y
 
