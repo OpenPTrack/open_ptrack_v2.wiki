@@ -1,4 +1,4 @@
-To start the OpenPTrack v2 installation process, a few Personal Package Archives (PPA) and dependencies are required. This page will walk you through the process.
+To start the OpenPTrack V2 installation process, a few Personal Package Archives (PPA) and dependencies are required. This page walks you through the process.
 
 ## PPA
 
