@@ -67,9 +67,9 @@ Lastly, this is an example of the pose annotation's data format:
          "poses":
          [
             {
-               "pose_name": "RIGHT_ARM_UP", // user defined name of the pose
-               "pose_id": 2, // index of the pose in the gallery
-               "prediction_score": 0.988 // prediction confidence
+               "pose_name": "RIGHT_ARM_UP",
+               "pose_id": 2, 
+               "prediction_score": 0.988
             },
             {
                "prediction": "ARMS_UP", // user defined name of the pose
@@ -117,6 +117,14 @@ Lastly, this is an example of the pose annotation's data format:
             }
          }
       },`
+
+ - ID is again the unique identifier for this specific track.
+ - Orientation is an estimation of where the person being tracked is facing in relation to OpenPTrack's 0,0 coordinate. 
+ - predicted_pose_name and pose_name represent the name associated to the object being tracking by the user during pose training.
+ - Units for x, y, z, and height are meters, which is true across all three JSON message types.
+ - predicted_pose_id and pose_id is the index number of the pose. This number is calculated starting at 0, which is the first training pose. Each new trained pose will be ordinal. 
+ - prediction_score represent the system's calculation of how confident it is that the person being tracked is making the prose represented in pose_name and pose_id
+ - Then each of the 'joint' will have an x,y, and z score which is used to determine the pose.
 
 ### Tracking Data Format Tools
 
