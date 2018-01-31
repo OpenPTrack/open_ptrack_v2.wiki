@@ -8,8 +8,37 @@ Each track update is published in a single UDP message with three possible paylo
 `{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"world"},"tracks":   [{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837,"age":29.471,"confidence":.0500193}]}`
 
  - Units for x, y, and height are meters, which is true across all three JSON message types. 
+ - ID is the unique identification associated with the track
+ - Age is how long that ID has been active for
+ - Confidence represents the system's calculation of how reliable the track is
+
 
 ### Object Tracking Data Format
+This is an example of object tracking's data format:
+
+`{
+   "header":{
+      "seq":71251,
+      "stamp":{
+         "sec":1415305737,
+         "nsec":110138944
+      },
+      "frame_id":"world"
+   },
+   "object_tracks":[
+      {
+         "id":387,            
+         "object_name": ball_red
+         "x":-0.89131,
+         "y":2.41851,
+         "height":1.55837,
+         "age":29.471,
+         "confidence":.0500193
+      },
+      { ` 
+
+
+### Tracking Data Format Tools
 
 To view JSON tracking data on the host that is running the tracking process (generally, the master):
 
