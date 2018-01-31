@@ -88,7 +88,6 @@ Lastly, this is an example of the pose annotation's data format:
                "confidence":0.8971
             },
             "NECK":{
- 
             },
             "RSHOULDER":{
  
