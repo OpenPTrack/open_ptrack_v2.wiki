@@ -8,9 +8,9 @@ Each track update is published in a single UDP message with three possible paylo
 `{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"world"},"tracks":   [{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837,"age":29.471,"confidence":.0500193}]}`
 
  - Units for x, y, and height are meters, which is true across all three JSON message types. 
- - ID is the unique identification associated with the track
- - Age is how long that ID has been active for
- - Confidence represents the system's calculation of how reliable the track is
+ - ID is the unique identification associated with the track.
+ - Age is how long that ID has been active for.
+ - Confidence represents the system's calculation of how reliable the track is.
 
 
 ### Object Tracking Data Format
@@ -37,6 +37,103 @@ This is an example of object tracking's data format:
       },
       { ` 
 
+ - ID is again the unique identifier for this specific track.
+ - Object name represents the name associated to the object being tracking by the user in the MOT GUI.
+ - Units for x, y, and height are meters, which is true across all three JSON message types.
+ - Confidence represents the system's calculation of how reliable the track is.
+
+### Pose Annotation Data Format
+Lastly, this is an example of the pose annotation's data format: 
+
+` {
+   "header":{
+      "seq":71251,
+      "stamp":{
+         "sec":1415305737,
+         "nsec":110138944
+      },
+      "frame_id":"world"
+   },
+   "persons":
+   [
+      {
+         "id": 3,
+         "height":1.50029,
+         "orientation":2.4570,
+         "age":29.471,
+         "predicted_pose_name":"RIGHT_ARM_UP",
+         "predicted_pose_id": 2,
+         "prediction_score":0.988,
+         "poses":
+         [
+            {
+               "pose_name": "RIGHT_ARM_UP", // user defined name of the pose
+               "pose_id": 2, // index of the pose in the gallery
+               "prediction_score": 0.988 // prediction confidence
+            },
+            {
+               "prediction": "ARMS_UP", // user defined name of the pose
+               "class_id": 1, // index of the pose in the gallery
+               "confidence": 0.7 // prediction confidence
+            },
+            // other poses
+         ],
+         "joints":
+         {
+            "model":"rtpose_MPI",
+            "HEAD":{
+               "x":0.112,
+               "y":0.112,
+               "z":0.112,
+               "confidence":0.8971
+            },
+            "NECK":{
+ 
+            },
+            "RSHOULDER":{
+ 
+            },
+            "RELBOW":{
+ 
+            },
+            "RWRIST":{
+ 
+            },
+            "LSHOULDER":{
+ 
+            },
+            "LELBOW":{
+ 
+            },
+            "LWRIST":{
+ 
+            },
+            "RHIP":{
+ 
+            },
+            "RKNEE":{
+ 
+            },
+            "RANKLE":{
+ 
+            },
+            "LHIP":{
+ 
+            },
+            "LKNEE":{
+ 
+            },
+            "LANKLE":{
+ 
+            },
+            "CHEST":{
+ 
+            }
+         }
+      }, // end person
+      // other persons in the scene
+   ]
+} `
 
 ### Tracking Data Format Tools
 
