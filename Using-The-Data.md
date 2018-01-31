@@ -2,7 +2,7 @@
 
 When OpenPTrack is detecting and tracking people, objects, or poses it produces JSON `tracks` and distributes them via UDP to the port and IP address listed in the configuration file `opt_utils/conf/json_udp.yaml`. In addition to unicast behavior, broadcast or multicast can be configured in [json_udp.yaml](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/opt_utils/conf/json_udp.yaml).   Note that this file **must** be configured for your network for UDP output to be received on your client machine(s).  (Also note that using multicast is not recommended unless you are familiar with how to configure and troubleshoot it.) 
 
-###Person Tracking JSON Message
+### Person Tracking Data Format
 Each track update is published in a single UDP message with three possible payloads. One for person tracking, one for object tracking, and one for pose annotations. The following example is of a person tracking JSON message:
 
 `{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"world"},"tracks":   [{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837,"age":29.471,"confidence":.0500193}]}`
