@@ -130,10 +130,7 @@ Lastly, this is an example of the pose annotation's data format:
  
             }
          }
-      }, // end person
-      // other persons in the scene
-   ]
-} `
+      }, // end person `
 
 ### Tracking Data Format Tools
 
