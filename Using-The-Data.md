@@ -90,46 +90,33 @@ Lastly, this is an example of the pose annotation's data format:
             "NECK":{
             },
             "RSHOULDER":{
- 
             },
             "RELBOW":{
- 
             },
             "RWRIST":{
- 
             },
             "LSHOULDER":{
- 
             },
             "LELBOW":{
- 
             },
             "LWRIST":{
- 
             },
             "RHIP":{
- 
             },
             "RKNEE":{
- 
             },
             "RANKLE":{
- 
             },
             "LHIP":{
- 
             },
-            "LKNEE":{
- 
+            "LKNEE":{ 
             },
             "LANKLE":{
- 
             },
-            "CHEST":{
- 
+            "CHEST":{ 
             }
          }
-      }, // end person `
+      },`
 
 ### Tracking Data Format Tools
 
