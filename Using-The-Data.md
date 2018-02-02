@@ -35,7 +35,8 @@ Each track update is published in a single UDP message with three possible paylo
 ### Object Tracking Data Format
 This is an example of object tracking's data format:
 
-`{
+``json
+{
    "header":{
       "seq":71251,
       "stamp":{
@@ -54,7 +55,8 @@ This is an example of object tracking's data format:
          "age":29.471,
          "confidence":.0500193
       },
-      { ` 
+      {
+``` 
 
  - ID is again the unique identifier for this specific track.
  - Object name represents the name associated to the object being tracking by the user in the MOT GUI.
@@ -64,7 +66,8 @@ This is an example of object tracking's data format:
 ### Pose Annotation Data Format
 Lastly, this is an example of the pose annotation's data format: 
 
-` {
+```json
+
    "header":{
       "seq":71251,
       "stamp":{
@@ -86,9 +89,9 @@ Lastly, this is an example of the pose annotation's data format:
          "poses":
          [
             {
-               "pose_name": "RIGHT_ARM_UP",
-               "pose_id": 2, 
-               "prediction_score": 0.988
+               "pose_name": "RIGHT_ARM_UP", // user defined name of the pose
+               "pose_id": 2, // index of the pose in the gallery
+               "prediction_score": 0.988 // prediction confidence
             },
             {
                "prediction": "ARMS_UP", // user defined name of the pose
@@ -107,35 +110,53 @@ Lastly, this is an example of the pose annotation's data format:
                "confidence":0.8971
             },
             "NECK":{
+ 
             },
             "RSHOULDER":{
+ 
             },
             "RELBOW":{
+ 
             },
             "RWRIST":{
+ 
             },
             "LSHOULDER":{
+ 
             },
             "LELBOW":{
+ 
             },
             "LWRIST":{
+ 
             },
             "RHIP":{
+ 
             },
             "RKNEE":{
+ 
             },
             "RANKLE":{
+ 
             },
             "LHIP":{
+ 
             },
-            "LKNEE":{ 
+            "LKNEE":{
+ 
             },
             "LANKLE":{
+ 
             },
-            "CHEST":{ 
+            "CHEST":{
+ 
             }
          }
-      },`
+      }, // end person
+      // other persons in the scene
+   ]
+} 
+```
 
  - ID is again the unique identifier for this specific track.
  - Orientation is an estimation of where the person being tracked is facing in relation to OpenPTrack's 0,0 coordinate. 
