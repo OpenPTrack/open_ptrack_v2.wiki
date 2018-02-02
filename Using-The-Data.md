@@ -35,7 +35,7 @@ Each track update is published in a single UDP message with three possible paylo
 ### Object Tracking Data Format
 This is an example of object tracking's data format:
 
-``json
+```json
 {
    "header":{
       "seq":71251,
