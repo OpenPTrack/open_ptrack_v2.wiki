@@ -21,7 +21,7 @@ Each track update is published in a single UDP message with three possible paylo
         "y": 2.41851,
         "height": 1.55837,
         "age": 29.471,
-        "confidence": .0500193
+        "confidence": 0.0500193
     }]
 }
 ```
@@ -48,12 +48,12 @@ This is an example of object tracking's data format:
    "object_tracks":[
       {
          "id":387,            
-         "object_name": ball_red
+         "object_name": "ball_red"
          "x":-0.89131,
          "y":2.41851,
          "height":1.55837,
          "age":29.471,
-         "confidence":.0500193
+         "confidence":0.0500193
       },
       {
 ``` 
@@ -89,16 +89,16 @@ Lastly, this is an example of the pose annotation's data format:
          "poses":
          [
             {
-               "pose_name": "RIGHT_ARM_UP", // user defined name of the pose
-               "pose_id": 2, // index of the pose in the gallery
-               "prediction_score": 0.988 // prediction confidence
+               "pose_name": "RIGHT_ARM_UP", 
+               "pose_id": 2, 
+               "prediction_score": 0.988 
             },
             {
-               "prediction": "ARMS_UP", // user defined name of the pose
-               "class_id": 1, // index of the pose in the gallery
-               "confidence": 0.7 // prediction confidence
+               "prediction": "ARMS_UP", 
+               "class_id": 1,
+               "confidence": 0.7 
             },
-            // other poses
+            ...
          ],
          "joints":
          {
@@ -152,8 +152,8 @@ Lastly, this is an example of the pose annotation's data format:
  
             }
          }
-      }, // end person
-      // other persons in the scene
+      },
+      ...
    ]
 } 
 ```
