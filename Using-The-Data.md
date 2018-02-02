@@ -5,7 +5,8 @@ When OpenPTrack is detecting and tracking people, objects, or poses it produces 
 ### Person Tracking Data Format
 Each track update is published in a single UDP message with three possible payloads. One for person tracking, one for object tracking, and one for pose annotations. The following example is of a person tracking JSON message:
 
-`{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"world"},"tracks":   [{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837,"age":29.471,"confidence":.0500193}]}`
+```json 
+{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"world"},"tracks":   [{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837,"age":29.471,"confidence":.0500193}]}```
 
  - Units for x, y, and height are meters, which is true across all three JSON message types. 
  - ID is the unique identification associated with the track.
