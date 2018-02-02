@@ -37,24 +37,23 @@ This is an example of object tracking's data format:
 
 ```json
 {
-   "header":{
-      "seq":71251,
-      "stamp":{
-         "sec":1415305737,
-         "nsec":110138944
-      },
-      "frame_id":"world"
-   },
-   "object_tracks":[
-      {
-         "id":387,            
-         "object_name": "ball_red",
-         "x":-0.89131,
-         "y":2.41851,
-         "height":1.55837,
-         "age":29.471,
-         "confidence":0.0500193
-      }]
+    "header": {
+        "seq": 71251,
+        "stamp": {
+            "sec": 1415305737,
+            "nsec": 110138944
+        },
+        "frame_id": "world"
+    },
+    "object_tracks": [{
+        "id": 387,
+        "object_name": "ball_red",
+        "x": -0.89131,
+        "y": 2.41851,
+        "height": 1.55837,
+        "age": 29.471,
+        "confidence": 0.0500193
+    }]
 }
 ``` 
 
