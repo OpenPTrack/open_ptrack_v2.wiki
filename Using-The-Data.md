@@ -54,8 +54,8 @@ This is an example of object tracking's data format:
          "height":1.55837,
          "age":29.471,
          "confidence":0.0500193
-      },
-      {
+      }]
+}
 ``` 
 
  - ID is again the unique identifier for this specific track.
@@ -67,7 +67,7 @@ This is an example of object tracking's data format:
 Lastly, this is an example of the pose annotation's data format: 
 
 ```json
-
+{
    "header":{
       "seq":71251,
       "stamp":{
@@ -152,9 +152,7 @@ Lastly, this is an example of the pose annotation's data format:
  
             }
          }
-      },
-      ...
-   ]
+      }]
 } 
 ```
 
