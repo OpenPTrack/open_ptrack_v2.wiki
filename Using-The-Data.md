@@ -96,8 +96,7 @@ Lastly, this is an example of the pose annotation's data format:
                "prediction": "ARMS_UP", 
                "class_id": 1,
                "confidence": 0.7 
-            },
-            ...
+            }
          ],
          "joints":
          {
