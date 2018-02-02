@@ -48,7 +48,7 @@ This is an example of object tracking's data format:
    "object_tracks":[
       {
          "id":387,            
-         "object_name": "ball_red"
+         "object_name": "ball_red",
          "x":-0.89131,
          "y":2.41851,
          "height":1.55837,
