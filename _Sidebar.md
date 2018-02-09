@@ -1,4 +1,4 @@
-### [About OpenPTrack](http://github.com/OpenPTrack/open_ptrack_v2/wiki)
+### [About OpenPTrack v2](http://github.com/OpenPTrack/open_ptrack_v2/wiki)
 ### [What's New In Gnocchi](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Whats-New-In-Gnocchi)
 ### [Overview](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Overview)
 
