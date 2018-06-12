@@ -105,8 +105,8 @@ You can save a copy of this file with the name you prefer and use these instruct
 
         ~/workspace/ros/catkin/open_ptrack/opt_calibration/conf/camera_poses.yaml
 
-2) repeat [Step 2] (https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration#2-create-files-for-multi-sensor-people-tracking) of the network calibration guide.
+2) repeat [Step 2](https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration#2-create-files-for-multi-sensor-people-tracking) of the network calibration guide.
 
 Now the old calibration has been restored.
 
-**N.B.:** This process does not restore the [calibration refinement procedure] (https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration#3-perform-multi-imager-calibration-refinement---optional) results. Thus, it should be repeated.
+**N.B.:** This process does not restore the [calibration refinement procedure](https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration#3-perform-multi-imager-calibration-refinement---optional) results. Thus, it should be repeated.
