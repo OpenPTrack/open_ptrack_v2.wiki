@@ -180,8 +180,8 @@ In particular:
 
 - _middle click_: compute the new reference frame and save. Do this only after you inserted two (or more) reference points. There is no need to select both reference points from the same image.
 
-After this procedure, you need (as usual) to run the `detection_initializer.launch`, as described [here] (https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration#2-create-files-for-multi-sensor-people-tracking).
+After this procedure, you need (as usual) to run the `detection_initializer.launch`, as described [here](https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration#2-create-files-for-multi-sensor-people-tracking).
 Then, you can do tracking in the new reference frame.
 
 **N.B.:** The user-defined reference frame must adhere to the convention that the Z axis should point upwards.
-Thus, be aware to choose X and Y directions so that Z points upwards according to the [right-hand rule] (http://en.wikipedia.org/wiki/Right-hand_rule).
+Thus, be aware to choose X and Y directions so that Z points upwards according to the [right-hand rule](http://en.wikipedia.org/wiki/Right-hand_rule).
