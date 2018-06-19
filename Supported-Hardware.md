@@ -2,7 +2,7 @@
 
 RGB-D Imagers currently supported:
 
-* [Mesa SwissRanger 4500](http://www.mesa-imaging.ch/products/sr4500/)
+* [Mesa SwissRanger 4500](http://hptg.com/industrial/)
 * [Kinect V2](http://support.xbox.com/en-US/browse/xbox-one/kinect?icid=furl_xboxone-kinect)
 * [ZED Stereo Camera](https://www.stereolabs.com)
 
