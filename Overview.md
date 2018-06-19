@@ -6,6 +6,6 @@ This documentation describes how to build and run an OpenPTrack system. We sugge
 4. [Time Synchronization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization) - configuring time synchronization for your OpenPTrack system. 
 5. [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pre-Calibration-File-Configuration) - configuring the basic elements of your OpenPTrack system. 
 6. [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Intrinsic-Calibration) - this step is performed for each imager, after configuration. 
-7. [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration) - the overall camera network is calibrated, after intrinsic calibration.
+7. [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration) - the overall camera network is calibrated, after intrinsic calibration.
 8. [Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Tracking) - you can begin tracking! 
 9. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks) - some tips and tricks, from lessons we've learned (not yet incorporated into the rest of the documentation). 
