@@ -3,7 +3,8 @@
 ### [Overview](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Overview)
 
 ## How to build and run an OpenPTrack system:
-### [Start Here: OpenPTrack System and Hardware Requirements](https://github.com/OpenPTrack/open_ptrack_v2/wiki/System-Requirements)
+### [Start Here: OpenPTrack System and Hardware Requirements](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Openptrack-System-and-Hardware-Requirements)
+  * [System Requirements](https://github.com/OpenPTrack/open_ptrack_v2/wiki/System-Requirements)
   * [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware)
   * [Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Initial-Network-Configuration)
 ## [Build and Install](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Build-and-Install)
