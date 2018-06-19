@@ -7,7 +7,7 @@ RGB-D Imagers currently supported:
 * [ZED Stereo Camera](https://www.stereolabs.com)
 
 Legacy:
-* [Kinect V1](http://www.microsoftstore.com/store/msusa/en_US/pdp/Kinect-for-Xbox-360/productID.253169000) (XBOX, not Kinect for Windows)
+* [Kinect V1](https://support.xbox.com/en-US/browse/xbox-360/accessories/Kinect) (XBOX, not Kinect for Windows)
 * [Stereo Camera](http://wwx.ptgrey.com//USB3/Blackfly) (Point Grey Blackfly - USB or IP) 
 
 **N.B.:** Legacy imagers should still function with OpenPTrack V2. However, driver updates are not supported by the OpenPTrack team.
