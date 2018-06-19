@@ -2,7 +2,7 @@ The ROS Tool RViz makes it easy to view a variety of different internal data ava
 
 # Using RViz
 
-Review the RViz manual here for information on it's basic operation: http://wiki.ros.org/rviz/UserGuide 
+Review the RViz manual here for information on its basic operation: http://wiki.ros.org/rviz/UserGuide 
 
 To add topics using the most appropriate visual display, click on Add > By Topic and then select the topic desired. 
 
