@@ -1,4 +1,4 @@
-This documentation describes how to build and run an OpenPTrack system. We suggest following the order of steps in this documentation, to get a good sense of what constitutes a functional system. The [Deployment Guide](http://github.com/OpenPTrack/open_ptrack/wiki/Deployment-Guide) provides additional practical advice, based on experience using OpenPTrack for our own applications. 
+This documentation describes how to build and run an OpenPTrack system. We suggest following the order of steps in this documentation, to get a good sense of what constitutes a functional system. The [Deployment Guide](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Deployment-Guide) provides additional practical advice, based on experience using OpenPTrack for our own applications. 
 
 1. [Overview](http://github.com/OpenPTrack/open_ptrack/wiki/Overview) - this section; you're here.
 2. [Supported Hardware](http://github.com/OpenPtrack/open_ptrack/wiki/Supported-Hardware) - what types of imagers and computers are supported and recommended. 
