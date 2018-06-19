@@ -4,7 +4,7 @@ This documentation describes how to build and run an OpenPTrack system. We sugge
 2. [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware) - what types of imagers and computers are supported and recommended. 
 3. [Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Build-and-Install) - how to get and install the software. 
 4. [Time Synchronization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization) - configuring time synchronization for your OpenPTrack system. 
-5. [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration) - configuring the basic elements of your OpenPTrack system. 
+5. [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pre-Calibration-File-Configuration) - configuring the basic elements of your OpenPTrack system. 
 6. [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Intrinsic-Calibration) - this step is performed for each imager, after configuration. 
 7. [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration) - the overall camera network is calibrated, after intrinsic calibration.
 8. [Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Tracking) - you can begin tracking! 
