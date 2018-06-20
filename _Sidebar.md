@@ -36,6 +36,7 @@
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Parameters)
   * [Object Tracking GUI](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking-GUI)
   * [Object Initialization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Initialization)
+  * [Yolo Trainer](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Yolo-Trainer)
 ## Tracking GUI 
   * [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Tips-and-Tricks)
   * [Rviz Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Visualizing-OPT-Data-in-RViz)
