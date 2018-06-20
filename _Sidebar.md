@@ -40,7 +40,7 @@
  ## [Face Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Recognition)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Single-Camera)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Parameters)
-  * [Face Detection and Recognition]()
+  * [Face Detection and Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition)
 ## Tracking GUI 
   * [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Tips-and-Tricks)
   * [Rviz Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Visualizing-OPT-Data-in-RViz)
