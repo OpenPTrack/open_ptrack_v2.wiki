@@ -38,7 +38,7 @@
   * [Object Initialization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Initialization)
   * [Yolo Trainer](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Yolo-Trainer)
  ## [Face Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Recognition)
-  * [Single Camera]()
+  * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Single-Camera)
   * [Setting Parameters]()
   * [Face Detection and Recognition]()
 ## Tracking GUI 
