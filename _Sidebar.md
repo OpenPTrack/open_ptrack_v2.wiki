@@ -11,7 +11,7 @@
   * [Dependencies](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Dependencies)
   * [CUDA Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/CUDA-Installation)
   * [Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation-Guide) 
-## Configuration
+## [Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Configuration)
   * [Making the Checkerboard](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Checkerboard-Initialization-and-Configuration)
   * [Time Synchronization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization)
   * [Pre-Tracking Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pre-Calibration-File-Configuration)
