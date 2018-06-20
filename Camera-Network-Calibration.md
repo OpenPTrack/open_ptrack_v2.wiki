@@ -34,7 +34,7 @@ The entire procedure can be summed up with the following steps:
 
 It is also important to ensure time synchronization between hosts [(instructions)](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization).
 
-Now that you have updated the `camera_network.yaml` and the `.bashrc` file per the [pre-calibration configuration guide](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration), the `camera_network.yaml` can be distributed to all the nodes, so the network can be calibrated. 
+Now that you have updated the `camera_network.yaml` and the `.bashrc` file per the [pre-calibration configuration guide](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pre-Calibration-File-Configuration), the `camera_network.yaml` can be distributed to all the nodes, so the network can be calibrated. 
 
 To create launch files needed for calibration, run the following on the master PC:
 
