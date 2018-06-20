@@ -1,6 +1,6 @@
 This guide explains how to calibrate a camera network composed of Microsoft Kinect v1 (Xbox version), Kinect v2, and Mesa Swiss Rangers (type SR4500), and how to perform people tracking in a distributed configuration.
 
-_Before calibrating, make sure that the clocks of all OpenPTrack nodes are synchronized using NTP._
+_Before calibrating, make sure that the clocks of all OpenPTrack nodes are synchronized using [NTP](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization)._
 
 Hint:
 
