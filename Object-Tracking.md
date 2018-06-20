@@ -8,4 +8,4 @@
 
 5.[Object Initialization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Initialization)
 
-6.[Yolo Trainer]
+6.Yolo Trainer
