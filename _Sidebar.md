@@ -16,7 +16,7 @@
   * [Time Synchronization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization)
   * [Pre-Tracking Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pre-Calibration-File-Configuration)
   * [Camera Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Configuration)
-# [Running OPT v2](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Running-OPT-v2)
+# Running OPT v2
 ## Calibration 
   * [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Intrinsic-Calibration)
   * [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration)
