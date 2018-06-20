@@ -1,6 +1,6 @@
 This page reviews how to calibrate a Kinect v1, Kinect v2, or Mesa SwissRanger intrinsically. This process will allow OpenPTrack to correct for any inconsistencies that were introduced during the manufacturing process.
  
-_Completing this process for each imager before moving on to [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Configuration) is highly recommended to produce the best tracking results._
+_Completing this process for each imager before moving on to [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration) is highly recommended to produce the best tracking results._
 
 ## Single Kinect (Intrinsic Calibration)
 
