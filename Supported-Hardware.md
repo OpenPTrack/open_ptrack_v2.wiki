@@ -23,7 +23,7 @@ Kinect V2 support requires a CUDA-capable GPU. Nvidia GPUs tested so far: Nvidia
 **N.B.:** Pose annotation requires an Nvidia 1070 or 1080 chip set, with the 1080 being recommended.
 
 
-The [Deployment Guide](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Deployment-Guide) contains additional hardware recommendations, in the [Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware) section.
+The [Deployment Guide](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Deployment-Guide) contains additional hardware recommendations, in the [Tested Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tested-Hardware) section.
 
 ### Supported OS
 
