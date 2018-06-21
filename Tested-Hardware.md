@@ -34,7 +34,7 @@ Based on our experience, we suggest any computer being used in an OpenPtrack sys
 We have tested the following imagers:
 
 - [Kinect v1 for XBox 360](https://support.xbox.com/en-US/browse/xbox-360/accessories/Kinect)
-- [Kinect v2](http://www.xbox.com/en-US/xbox-one/accessories/kinect-for-xbox-one)
+- [Kinect v2](https://support.xbox.com/en-US/browse/xbox-one/accessories)
 - [Mesa SwissRanger 4500](http://www.mesa-imaging.ch/products/sr4500/)
 
 **Computer Manufacturers:**
