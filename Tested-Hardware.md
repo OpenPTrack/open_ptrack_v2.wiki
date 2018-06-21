@@ -35,7 +35,7 @@ We have tested the following imagers:
 
 - [Kinect v1 for XBox 360](https://support.xbox.com/en-US/browse/xbox-360/accessories/Kinect)
 - [Kinect v2](https://support.xbox.com/en-US/browse/xbox-one/accessories)
-- [Mesa SwissRanger 4500](http://www.mesa-imaging.ch/products/sr4500/)
+- [Mesa SwissRanger 4500](http://hptg.com/industrial/)
 
 **Computer Manufacturers:**
 
