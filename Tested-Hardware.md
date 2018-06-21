@@ -45,7 +45,7 @@ We have tested the following hardware:
      - [IPC912-213-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7444&upcat=261)
      - [IPC932-230-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7545&upcat=261)
 - Shuttle: 
-     - [SZ87R6](http://www.shuttle.eu/products/mini-pc/sz87r6/)
+     - [SZ87R6](http://www.shuttle.eu/products/discontinued/barebones/sz87r6/)
 
 **USB Cable Extenders:**
 
