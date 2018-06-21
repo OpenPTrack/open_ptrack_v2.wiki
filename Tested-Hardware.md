@@ -65,7 +65,7 @@ USB Cable extenders are critical to locating Kinects and other imagers away from
 There is nothing particularly special about the networking hardware. However, we suggest having a dedicated gigabit switch connecting all of the OpenPTrack nodes. We recommend a firewall / VPN router as the interface to the Internet or any other general purpose network. 
 
 - Router:
-     - [TP-LINK TL-ER6120](http://www.tp-link.com/lk/Products/details/?model=TL-ER6120)
+     - [TP-LINK TL-ER6120](https://www.tp-link.com/no/products/details/cat-4909_TL-ER6120.html)
      - [TP-LINK TL-R600VPN](http://www.tp-link.com/lk/products/details/?model=tl-r600vpn)
 - Switch:
      - [Netgear JGS516](http://support.netgear.com/product/JGS516)
