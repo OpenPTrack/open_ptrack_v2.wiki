@@ -22,7 +22,7 @@ For permanent installations, using camera mounts with integrated ball heads will
 SwissRanger:
 
 - [Matthews Drop Ceiling Scissor Clamp with Baby (5/8") Pin](http://www.bhphotovideo.com/c/product/33229-REG/Matthews_429678_Drop_Ceiling_Scissor_Clamp.html)
-- [Manfrotto 016 Broncolor Adapter](http://www.manfrotto.us/product/0/016/_/Broncolor_Adapter,_Converts_58%27%27Female-38%27%27_Tip_w12mm_Shaft)
+- [Manfrotto 016 Broncolor Adapter](https://www.manfrotto.us/broncolor-adapter-converts-5-8-female-3-8-tip-w-12mm-shaft)
 
 Kinect:
 
