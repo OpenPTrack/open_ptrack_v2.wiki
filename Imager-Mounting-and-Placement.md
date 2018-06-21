@@ -27,7 +27,7 @@ SwissRanger:
 Kinect:
 
 - [Matthews Drop Ceiling Scissor Clamp with Baby (5/8") Pin](http://www.bhphotovideo.com/c/product/33229-REG/Matthews_429678_Drop_Ceiling_Scissor_Clamp.html)
-- [Manfrotto 016 Broncolor Adapter](http://www.manfrotto.us/product/0/016/_/Broncolor_Adapter,_Converts_58%27%27Female-38%27%27_Tip_w12mm_Shaft)
+- [Manfrotto 016 Broncolor Adapter](https://www.manfrotto.us/broncolor-adapter-converts-5-8-female-3-8-tip-w-12mm-shaft)
 - [Manfrotto 014-38 Rapid Adapter](http://www.manfrotto.us/rapid-adapt-converts-5-8-light-stand-tip-17mm-3-8m-thread?product_only=1)
 - [Manfrotto 492](http://www.manfrotto.com/492-micro-ball-head)
 
