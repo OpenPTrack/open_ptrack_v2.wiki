@@ -66,7 +66,7 @@ There is nothing particularly special about the networking hardware. However, we
 
 - Router:
      - [TP-LINK TL-ER6120](https://www.tp-link.com/no/products/details/cat-4909_TL-ER6120.html)
-     - [TP-LINK TL-R600VPN](http://www.tp-link.com/lk/products/details/?model=tl-r600vpn)
+     - [TP-LINK TL-R600VPN](https://www.tp-link.com/us/products/details/cat-4909_TL-R600VPN.html)
 - Switch:
      - [Netgear JGS516](http://support.netgear.com/product/JGS516)
      - [Netgear GS116E](http://support.netgear.com/product/gs116e)
