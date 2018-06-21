@@ -72,7 +72,7 @@ There is nothing particularly special about the networking hardware. However, we
      - [Netgear GS116E](http://support.netgear.com/product/gs116e)
 - Access Point:
      - [Ubiquiti UAP-LR-US](https://www.ubnt.com/unifi/unifi-ap/)
-     - [EnGenius EAP600](http://www.engeniustech.com/business-networking/indoor-access-points-client-bridges/16598-eap600-new)
+     - [EnGenius EAP600]https://www.engeniustech.com/engenius-products/indoor-wireless-ceiling-ap-eap600/)
 
 **Miscellaneous Hardware:**
 
