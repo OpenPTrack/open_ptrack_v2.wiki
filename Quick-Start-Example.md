@@ -37,7 +37,7 @@ Lastly, on the computer with the IP address of 192.168.100.103 (ssh -XC 192.168.
      roslaunch opt_calibration sensor_kinectv2_center.launch
 
 
-[Calibrate per the standard](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-in-Practice) procedure. After the completion of calibration, save the calibration file:
+[Calibrate per the standard](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration-in-Practice) procedure. After the completion of calibration, save the calibration file:
 
      rostopic pub /opt_calibration/action std_msgs/String "save" -1
 
