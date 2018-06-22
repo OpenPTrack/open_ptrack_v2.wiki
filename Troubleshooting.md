@@ -70,7 +70,7 @@ A few different issues with the checkerboard can cause poor detection:
 We are working to make this problem rare, but it can still occur. It is caused primarily by calibration error. Calibration error is itself caused by 1) error in the Kinect's depth estimation, which can be reduced by limiting the usable range and performing calibration refinement, or 2) significant clock drift across machines, most easily seen as large sync offsets across peers reported by [NTP](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization). In the Kinect 1, the error in depth estimation increases quadratically with the distance from the sensor (as for stereo cameras). Thus, doubling occurs when detections are far from one (or more) of the cameras. There are three ways to mitigate this.
 
 ### 1. Time Synchronization: 
-The most likely culprit of "splitting" is the NTP `offset` being more than 10ms +/- off across the system or on a peer or peers. If this is the case, first verify you have followed the [Time Synchronization](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization) instructions. If you have verified these settings are correct, restart NTP and allow the system times to converge below 10ms offset by:
+The most likely culprit of "splitting" is the NTP `offset` being more than 10ms +/- off across the system or on a peer or peers. If this is the case, first verify you have followed the [Time Synchronization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization) instructions. If you have verified these settings are correct, restart NTP and allow the system times to converge below 10ms offset by:
 
      sudo service NTP restart
 
