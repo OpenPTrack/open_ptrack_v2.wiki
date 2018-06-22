@@ -26,7 +26,7 @@ Rotate the rendering in 3D to verify the pixels near your selection are actually
 
 To save the three points selected, use the `right mouse click` for the `TX or TK1` or `q`, if using any other computer, to save the `manual ground plane`. The screen will close, and the ground plane that was selected will be used for the sensor's detection.
 
-After a sensor restart, to reuse the ground plane that was selected, a few changes need to be made to the `ground_based_people_detector_kinect2.yaml` or `ground_based_people_detector_kinect1.yaml`, depending on the sensor(s) being used. First change [read from ground file](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector_kinect2.yaml#L7) to true:
+After a sensor restart, to reuse the ground plane that was selected, a few changes need to be made to the `ground_based_people_detector_kinect2.yaml` or `ground_based_people_detector_kinect1.yaml`, depending on the sensor(s) being used. First change [read from ground file](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/detection/conf/ground_based_people_detector_kinect2.yaml#L9) to true:
 
      read_ground_from_file: true
 
