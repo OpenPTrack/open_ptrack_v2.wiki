@@ -80,7 +80,7 @@ Then, after a few minutes, check the `offset` until is has converged:
 
 ### 2. Imager Sensing Distance:
 
-One can simply clip the offending sensor, and then not let it detect past the range of good detections, by reducing the `max_distance` in one of the `open_ptrack/detection/conf` files, such as in [ground_based_people_detector.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector.yaml).
+One can simply clip the offending sensor, and then not let it detect past the range of good detections, by reducing the `max_distance` in one of the `open_ptrack/detection/conf` files, such as in [ground_based_people_detector_kinect2.yaml](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/detection/conf/ground_based_people_detector_kinect2.yaml).
 
 Kinect v1's `max_distance` should not be greater than 5.0.
 SwissRanger's  `max_distance` should not be greater than 8.0.
