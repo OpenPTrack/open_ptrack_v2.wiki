@@ -1,4 +1,4 @@
-Having installed [dependencies] and [softwares and drivers], you can now install OpenPTrack v2.
+Having installed [dependencies](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Dependencies) and [softwares and drivers](https://github.com/OpenPTrack/open_ptrack_v2/wiki/CUDA-and-Other-Softwares-Installation), you can now install OpenPTrack v2.
 
 ## Base
 
