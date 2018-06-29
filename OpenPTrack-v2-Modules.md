@@ -21,7 +21,7 @@ To install the basic OpenPTrack package, do the following:
 
      sudo apt-get install ntp -y
 
-**N.B.:**Having installed NTP, ensure you follow the steps [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization) under [configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Configuration) to configure it.
+**N.B.:** Having installed NTP, ensure you follow the steps [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization) under [Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Configuration) to configure it.
 
 
 ## OpenFace Dependencies
