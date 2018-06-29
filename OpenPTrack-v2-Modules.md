@@ -1,4 +1,4 @@
-Having installed [dependencies] and [softwares and drivers], you can now install OpenPTrack V2.
+Having installed [dependencies] and [softwares and drivers], you can now install OpenPTrack v2.
 
 ## Base
 
