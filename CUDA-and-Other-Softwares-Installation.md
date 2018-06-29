@@ -1,4 +1,4 @@
-This page guides you through the steps to install the softwares and drivers that are needed for OpenPTrack V2.
+This page guides you through the steps to install the softwares and drivers that are needed for OpenPTrack v2.
 
 ## CUDA 
 CUDA is required for use with NVIDIA GPUs and as such is needed for OpenPTrack V2
