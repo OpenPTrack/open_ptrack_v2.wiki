@@ -105,7 +105,7 @@ This allows ROS to work with the Kinect V2. To install do the following:
 
 ## OpenCV
 
-OpenCV is the leading open source library for computer vision. The following steps will guide you to install OpenCV from source (note that depending on your hardware, this may take some hours): 
+[OpenCV](https://opencv.org/) is the leading open source library for computer vision. The following steps will guide you to install OpenCV from source (note that depending on your hardware, this may take some hours): 
 
      cd
      cd workspace
