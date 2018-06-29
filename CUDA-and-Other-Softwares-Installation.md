@@ -41,7 +41,7 @@ Finally,
      echo 'export PATH=$PATH:/usr/local/cuda/bin' >> ~/.bashrc
 
 
-## LIBFREENECT 2 
+## Libfreenect 2 
 This is an open source driver for Kinect V2. To install do the following: 
 
      cd
