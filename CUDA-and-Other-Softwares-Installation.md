@@ -43,6 +43,7 @@ Finally,
 
 ## LIBFREENECT 2 
 This is an open source driver for Kinect V2. To install do the following: 
+
      cd
      cd workspace 
      git clone https://github.com/openptrack/libfreenect2
