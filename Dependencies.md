@@ -4,53 +4,57 @@ To start the OpenPTrack V2 installation process, a few Personal Package Archives
 
 Begin by installing the following PPAs:
 
-     sudo apt-add-repository -y ppa:obsproject/obs-studio
      sudo add-apt-repository -y ppa:danielrichter2007/grub-customizer
-     sudo add-apt-repository -y ppa:webupd8team/sublime-text-3
      sudo apt-add-repository -y ppa:obsproject/obs-studio
      sudo apt-add-repository -y ppa:graphics-drivers/ppa
      sudo add-apt-repository -y ppa:yannubuntu/boot-repair
-     sudo add-apt-repository -y ppa:levi-armstrong/qt-libraries-trusty
+     sudo add-apt-repository -y ppa:levi-armstrong/qt-libraries-xenial  
      sudo add-apt-repository -y ppa:levi-armstrong/ppa
-     sudo apt-add-repository -y ppa:kirillshkrogalev/ffmpeg-next
+     wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -
+     sudo apt-get install -y apt-transport-https
+     echo "deb https://download.sublimetext.com/ apt/stable/" | sudo tee /etc/apt/sources.list.d/sublime-text.list
      sudo apt-get update
 
 Now, install the required software and libraries:
 
-      sudo apt-get install -y sublime-text-installer grub-customizer exfat-fuse exfat-utils vim terminator gitg cmake-qt-gui cmake-curses-gui gparted meld cowsay fortune gimp synaptic libgoogle-glog-dev libatlas-base-dev libeigen3-dev libsuitesparse-dev ncdu filezilla nvidia-378 p7zip-full openssh-client openssh-server nautilus-open-terminal boot-repair
+     sudo apt-get install -y sublime-text grub-customizer exfat-fuse exfat-utils vim terminator gitg cmake-qt-gui cmake-curses-gui gparted meld cowsay fortune gimp synaptic libgoogle-glog-dev libatlas-base-dev libeigen3-dev libsuitesparse-dev ncdu filezilla nvidia-384 p7zip-full openssh-client openssh-server boot-repair
 
 Next, the ROS distribution list needs to be referenced:
 
-      sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+     sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 
 ...as does the required key:
 
-      sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
+     sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
 
 Now, update Ubuntu to reflect these changes:
 
-      sudo apt-get update
+     sudo apt-get update
 
 ...and install [rosdep](http://wiki.ros.org/rosdep) &  ROS Python:
 
-       sudo apt-get install ros-indigo-desktop-full python-rosinstall -y
+     sudo apt-get install ros-kinetic-desktop-full python-rosinstall -y
+     sudo rosdep init
 
 Update rosdep:
 
-      rosdep update
+     rosdep update
 
-Then, BASHRC needs to call RPS Indigo:
+Then, BASHRC needs to call RPS Kinetic:
 
-      echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
+     echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc
 
-      source ~/.bashrc 
-          
+     source ~/.bashrc
+
 Finally, the last repository needed for QT:
 
-       sudo apt-get update && sudo apt-get install -y qt57creator-plugin-ros
-       echo "source /opt/qt57/bin/qt57-env.sh" >> ~/.bashrc
-       
-And the last dependency required is FFmpeg:
+     sudo apt-get update && sudo apt-get install -y qt57creator-plugin-ros
+     sudo gedit /etc/rc.local
+     <Add this line before the exit 0 line>: echo 0 | tee /proc/sys/kernel/yama/ptrace_scope
 
-      sudo apt-get install -y ffmpeg     
- 
+Next catkin_make:
+
+     cd
+     mkdir -p workspace/ros/src && cd workspace/ros
+     catkin_make
+     echo "source /home/$USER/workspace/ros/devel/setup.bash" >> /home/$USER/.bashrc
