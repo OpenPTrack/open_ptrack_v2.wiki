@@ -9,7 +9,7 @@
   * [Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Initial-Network-Configuration)
 ## [Build and Install](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Build-and-Install)
   * [Dependencies](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Dependencies)
-  * [CUDA Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/CUDA-Installation)
+  * [CUDA and Other Softwares Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/CUDA-and-Other-Softwares-Installation)
   * [Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Installation-Guide) 
 ## [Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Configuration)
   * [Making the Checkerboard](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Checkerboard-Initialization-and-Configuration)
