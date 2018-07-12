@@ -106,7 +106,7 @@ Now, save `GPUSetterTX1`, and then give it execution permissions:
 
      sudo chmod +x /usr/bin/GPUSetterTX1
 
-**4.3.**Create `/usr/bin/MaxPerformanceTX1` with the following text:
+**4.3.** Create `/usr/bin/MaxPerformanceTX1` with the following text:
 
      sudo gedit /usr/bin/MaxPerformanceTX1
 
@@ -127,22 +127,22 @@ Now, save `MaxPerformanceTX1`, and then give it execution permissions:
 
      sudo chmod +x /usr/bin/MaxPerformanceTX1
 
-**5.**If installed, uninstall the `opencv4tegra` packet:
+**5.** If installed, uninstall the `opencv4tegra` packet:
 
      sudo apt-get remove --purge libopencv4tegra*
 
-**6.**Install utilities and permits for Ubuntu Universe and Multiverse:
+**6.** Install utilities and permits for Ubuntu Universe and Multiverse:
 
 	sudo apt-add-repository universe
 	sudo apt-add-repository multiverse
 	sudo apt-get update
 	sudo apt-get install -y bash-completion command-not-found locate git gitg vim
 
-**7.**Install `libopencv-dev` packet:
+**7.** Install `libopencv-dev` packet:
 
      sudo apt-get install libopencv-dev
 
-**8.**Install and configure ROS base system and Point Cloud Library:
+**8.** Install and configure ROS base system and Point Cloud Library:
 
 	sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 	sudo apt-key adv --keyserver hkp://pool.sks-keyservers.net --recv-key 0xB01FA116
@@ -164,9 +164,9 @@ Now, save `MaxPerformanceTX1`, and then give it execution permissions:
 	echo "export LC_ALL=C" >> ~/.bashrc
 	echo "source /home/ubuntu/workspace/ros/catkin/devel/setup.bash" >> ~/.bashrc
 
-**9.**Install and configure NTP per the [installation guide](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
+**9.** Install and configure NTP per the [installation guide](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
 
-**10.**Install Libfreenect2 and Max Performance Scripts.
+**10.** Install Libfreenect2 and Max Performance Scripts.
 
      sudo reboot
 
@@ -189,7 +189,7 @@ Install the required scripts:
 	chmod +x *
 	sudo cp * /usr/bin
 
-**11.**Change line `118` of `examples/protonect/CMakeLists.txt` from:
+**11.** Change line `118` of `examples/protonect/CMakeLists.txt` from:
 
      FIND_LIBRARY(TEGRA_JPEG_LIBRARY jpeg PATHS /usr/lib/arm-linux-gnueabihf/tegra NO_DEFAULT_PATH)
 
@@ -197,7 +197,7 @@ to:
 
      FIND_LIBRARY(TEGRA_JPEG_LIBRARY nvjpeg PATHS /usr/lib/arm-linux-gnueabihf/tegra NO_DEFAULT_PATH)     
 
-**12.**Verify Protonect Installation.
+**12.** Verify Protonect Installation.
 
 Run (Note: this script needs to be run each time the TX1 is restarted):
 
@@ -229,7 +229,7 @@ The terminal print out should be this:
 
 If the print out from `sudo Status` does not look like this, reboot your TX1 and run the command again. If the print out is still not correct, verify that all of the installation steps have been followed.
 
-**13.**Plug in your Kinect v2 to a power source **BEFORE** plugging in the Kinect v2 to the external PCIe USB 3.0 port. After the Kinect v2 is powered, then proceed to connect it to the TK1 USB 3.0 port. Now run:
+**13.** Plug in your Kinect v2 to a power source **BEFORE** plugging in the Kinect v2 to the external PCIe USB 3.0 port. After the Kinect v2 is powered, then proceed to connect it to the TK1 USB 3.0 port. Now run:
 
 	cd ../examples/protonect/
 	mkdir build && cd build
@@ -247,7 +247,7 @@ Once you are seeing the three images, kill the process and run:
 
 	sudo make install
 
-**14.**Install IAI_KINECT2:
+**14.** Install IAI_KINECT2:
 
 	cd /home/ubuntu/workspace/ros/catkin/src
 	git clone https://github.com/OpenPTrack/iai_kinect2
@@ -286,7 +286,7 @@ Once this command is running, and the information verified, the process can be k
 
 (The command `roslaunch kinect2_bridge kinect2_bridge_ir.launch` must be running!)
 
-**15.**Install OpenPTrack:
+**15.** Install OpenPTrack:
 
 	cd /home/ubuntu/workspace/ros/catkin/src
 	git clone https://github.com/OpenPTrack/open_ptrack
@@ -306,21 +306,21 @@ After OpenPTrack has been installed, follow the same procedures for configuratio
 
 **Cloning TX1 Ubuntu Image**
 
-**1.**Find where `tegraflash.py` is located (usually under the JetPack folder).
+**1.** Find where `tegraflash.py` is located (usually under the JetPack folder).
 
-**2.**Put your device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to a Ubuntu computer). It is in FORCE RECOVERY mode if `lsusb` shows a `NVidia Corp. device`.
+**2.** Put your device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to a Ubuntu computer). It is in FORCE RECOVERY mode if `lsusb` shows a `NVidia Corp. device`.
 
-**3.**Then, in the terminal, navigate to where your `tegraflash.py` is located on your Ubuntu machine (**NOT** the TX1) and run:
+**3.** Then, in the terminal, navigate to where your `tegraflash.py` is located on your Ubuntu machine (**NOT** the TX1) and run:
 
         sudo ./tegraflash.py --bl cboot.bin --applet nvtboot_recovery.bin --chip 0x21 --cmd “read APP clone_image_name.img”
 
 **Restoring Clone to New TX1**
 
-**1.**Find where `tegraflash.py` is located (usually within the JetPack folder).
+**1.** Find where `tegraflash.py` is located (usually within the JetPack folder).
 
-**2.**Put your new device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to the computer). It is in FORCE RECOVERY mode if `lsusb` shows an `NVidia Corp. device`.
+**2.** Put your new device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to the computer). It is in FORCE RECOVERY mode if `lsusb` shows an `NVidia Corp. device`.
 
-**3.**Then, in the terminal, navigate to where your `tegraflash.py` is located on your Ubuntu machine (**NOT** the TX1) and run the following:
+**3.** Then, in the terminal, navigate to where your `tegraflash.py` is located on your Ubuntu machine (**NOT** the TX1) and run the following:
 
          sudo ./tegraflash.py --bl cboot.bin --applet nvtboot_recovery.bin --chip 0x21 --cmd “write APP restore_image_name.img”
 
