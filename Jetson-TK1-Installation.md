@@ -117,7 +117,7 @@ Additionally, add the following line to the end of the document:
 	echo "export LC_ALL=C" >> ~/.bashrc
 	echo "source /home/ubuntu/workspace/ros/catkin/devel/setup.bash" >> ~/.bashrc
 
-**6.** Install and configure NTP per the [ installation guide] (https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
+**6.** Install and configure NTP per the [ installation guide](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
 
 **7.** Install CUDA:
 
@@ -251,7 +251,7 @@ You should see the Hz around 20-21 FPS.
 	catkin_make --pkg opt_msgs
 	CatkinJ1
 
-After OpenPTrack has been installed, follow the same procedures for configuration that are outlined in the Wiki. The next step in the process will be [Pre-Calibration Configuration] (https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration).
+After OpenPTrack has been installed, follow the same procedures for configuration that are outlined in the Wiki. The next step in the process will be [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration).
 
 **N.B.:** We suggest, if you are installing OpenPTrack on more than one TK1, that you clone your completed Ubuntu OpenPTrack installation, then flash the remaining TK1s with the Operating System clone. To do this, after you verify the completed TK1 OpenPTrack installation, clone your successful Ubuntu OS, and then install the clone on the remaining TK1s that will be used in your OpenPTrack network. The cloning directions can be found [here](https://github.com/OpenPTrack/open_ptrack/blob/jetson-dev/docs/jetson_imaging_guide.txt).
 
