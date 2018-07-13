@@ -11,12 +11,12 @@ Once this change has been saved to the .yaml file, stop the detection process fo
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_initital.jpg)
 **N.B.:** In tracking environments with dark floors, when starting a Kinect v2 camera, we have found it necessary to place a large, flat white object on the floor to create a surface from which the three points can be chosen. This is the white square in the image above.
 
-After the screen appears, we have found it easiest to zoom into the space from where the three points will be selected. This can be done by using the center wheel on the mouse, or by using the `f` key with the cursor over this space. It should now look like this:
+After the screen appears, it is possible to zoom into the space from where the three points will be selected. This can be done by using the center wheel on the mouse, or by using the `f` key with the cursor over this space. It should now look like this:
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_start_2.jpg)
 **N.B.:** We have found that after zooming in on the spot that will be used to select the three points, the image should be articulated in a way that verifies all pixels are in the ground plane.
 
-Now, hold the `shift` key and use the `left mouse button` to select the three points. It should look similar to this:
+Now, use the `left mouse button` to select the three points. It should look similar to this:
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_3_points_2.jpg)
 
@@ -24,7 +24,9 @@ Rotate the rendering in 3D to verify the pixels near your selection are actually
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_3_points.jpg) 
 
-To save the three points selected, use the `right mouse click` for the `TX or TK1` or `q`, if using any other computer, to save the `manual ground plane`. The screen will close, and the ground plane that was selected will be used for the sensor's detection.
+Next, press the `shift` key while moving your cursor over the three points selected . This saves the `manual ground plane`. The screen can now be minimized, and the ground plane that was selected will be used for the sensor's detection.
+
+N.B.: If the shift key is inadvertently pressed before the three points are selected, the detection process has to be restarted. In some cases, if the process is not done properly, the terminal window will show an error. In  such cases restart the detection process and reselect the three points. 
 
 After a sensor restart, to reuse the ground plane that was selected, a few changes need to be made to the `ground_based_people_detector_kinect2.yaml` or `ground_based_people_detector_kinect1.yaml`, depending on the sensor(s) being used. First change [read from ground file](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/detection/conf/ground_based_people_detector_kinect2.yaml#L9) to true:
 
