@@ -1,10 +1,3 @@
-# OpenPTrack Docker
-
-OpenPTrack is an open source project to create a scalable, multi-camera solution for person tracking.
-It enables many people to be tracked over large areas in real time.
-
-## Getting Started
-
 The following instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See Installation for notes on how to deploy the project on a live system.
 
 ### Prerequisites
