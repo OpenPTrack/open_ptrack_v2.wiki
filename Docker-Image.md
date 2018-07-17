@@ -45,11 +45,11 @@ sudo apt-get install nvidia-384
 
 For an updated version look at the Nvidia Docker official instructions [here](https://github.com/NVIDIA/nvidia-docker)
 
-##### If you have nvidia-docker 1.0 installed: we need to remove it and all existing GPU containers
-```
-sudo docker volume ls -q -f driver=nvidia-docker | xargs -r -I{} -n1 docker ps -q -a -f volume={} | xargs -r docker rm -f
-sudo apt-get purge -y nvidia-docker
-```
+N.B. If you have nvidia-docker 1.0 installed: we need to remove it and all existing GPU containers
+        ```
+        sudo docker volume ls -q -f driver=nvidia-docker | xargs -r -I{} -n1 docker ps -q -a -f volume={} | xargs -r docker rm -f
+        sudo apt-get purge -y nvidia-docker
+        ```
 
 ##### Add the package repositories
 ```
