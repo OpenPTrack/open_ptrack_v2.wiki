@@ -80,7 +80,7 @@ We often use the following parts in our installations:
 
 - [Kinect v1 - 1/4-20 Mount](http://www.monoprice.com/Product?p_id=8682&catargetid=320013720000066114&cadevice=c&kpid=108682&gclid=Cj0KEQjwmLipBRC59O_EqJ_E0asBEiQATYdNh2CZOkHuAMUaFKSUPQ_OTOkFkdZk6OJCBlfh4l1txBQaAgR08P8HAQ)
 - [Manfrotto 492 Ball head for SwissRanger](http://www.manfrotto.com/492-micro-ball-head)
-- [Harting Male M12 to Female Ethernet Adapter for SwissRanger](https://b2b.harting.com/ebusiness/app/displayApp/(fwrd=frwd0&layout=7.0-12_132_124_140_130_1&uiarea=1&carea=0001350551&cquery=21033711420&citem=00013505510001360359&zSearchCategory=zPartnrs)/.do?rf=y)
+- Harting Male M12 to Female Ethernet Adapter for SwissRanger
 - Camera mounts or tripods to mount the imagers
 - VGA or DVI KVM
 - Power Conditioner:
