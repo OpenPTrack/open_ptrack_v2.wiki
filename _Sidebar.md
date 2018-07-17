@@ -22,6 +22,7 @@
   * [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration)
 ## [Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tracking)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Single-Camera)
+  * [Multi-Sensor Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Multi-sensor-People-Tracking)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Parameters)
   * [HOG vs YOLO Detectors](https://github.com/OpenPTrack/open_ptrack_v2/wiki/HOG-vs-YOLO-Detector)
   * [World Coordinate Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/World-Coordinate-Normalization)
