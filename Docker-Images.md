@@ -1,10 +1,10 @@
 The following instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See Installation for notes on how to deploy the project on a live system.
 
-### Prerequisites
+## Prerequisites
 
 Docker, nvidia driver, nvidia-docker are required to be installed before using open_ptrack docker: 
 
-#### Install Docker
+### Install Docker
 
 For an updated version look at the Docker official instructions [here](https://docs.docker.com/install/)
 
@@ -30,18 +30,18 @@ sudo apt-get update
 sudo apt-get install docker-ce
 
 ```
-##### Now test docker with hello-world image
+### Now test docker with hello-world image
 ```
 sudo docker run hello-world
 ```
-#### Install nvidia driver
+### Install nvidia driver
 
 ```
 sudo apt-get update
 sudo apt-get install nvidia-384
 ```
 
-#### Install nvidia-docker 2 
+### Install nvidia-docker 2 
 
 For an updated version look at the Nvidia Docker official instructions [here](https://github.com/NVIDIA/nvidia-docker)
 
@@ -60,20 +60,20 @@ curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.li
 sudo tee /etc/apt/sources.list.d/nvidia-docker.list
 sudo apt-get update
 ```
-##### Install nvidia-docker2 and reload the Docker daemon configuration
+##### Install the driver and reload the Docker daemon configuration
 ```
 sudo apt-get install -y nvidia-docker2
 sudo pkill -SIGHUP dockerd
 ```
 
-##### Reboot your system 
+### Reboot your system 
 
-##### Test nvidia-smi with the latest official CUDA image
+### Test nvidia-smi with the latest official CUDA image
 ```
 sudo docker run --runtime=nvidia --rm nvidia/cuda nvidia-smi
 ```
 
-### Installing
+## Installing
 
 Next you need to clone the open_ptrack_docker and then run single_camera_tracking or multi_camera_tracking:
 
