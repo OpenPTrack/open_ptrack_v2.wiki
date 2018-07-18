@@ -83,8 +83,8 @@ git clone https://github.com/itabr/open_ptrack_docker.git
 cd open_ptrack_docker
 ```
 
-#### open_ptrack-single_camera_tracking
-open_ptrack-single_camera_tracking is an image for single camera tracking, although to run single camera tracking it is not neccessery to use this image, open_ptrack itself can run single camera tracking.
+#### Open_ptrack-single_camera_tracking
+Open_ptrack-single_camera_tracking is an image for single camera tracking, although to run single camera tracking it is not necessary to use this image since open_ptrack itself can run single camera tracking.
 
 **Instructions:**
 ```bash
@@ -106,8 +106,8 @@ sudo docker run --runtime=nvidia \
 --name opt-docker-singlecamera openptrack/open_ptrack-single_camera_tracking bash
 ```
 
-#### open_ptrack-multi_camera_tracking
-open_ptrack-multi_camera_tracking is an image for multi camera tracking,  this image needs to be built to set up the configurations required for multi camera tracking.
+#### Open_ptrack-multi_camera_tracking
+Open_ptrack-multi_camera_tracking is an image for multi camera tracking. This image needs to be built to set up the configurations required for multi camera tracking.
 
 **Instructions:**
 
@@ -149,11 +149,11 @@ sudo docker run --runtime=nvidia --rm -ti -e DISPLAY -v /tmp/.X11-unix:/tmp/.X11
 openptrack/open_ptrack-multicamera_camera bash
 ```
 
-After this step follow Time-Synchronization on the wiki [here](https://github.com/OpenPTrack/open_ptrack/wiki/Time-Synchronization) and then continue with the calibration
+After this step follow Time Synchronization on the wiki [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization) and then continue with the rest of the calibration.
 
 ## Deployment
 
 You can use below command to create a new terminal for a running container. This can be used during calibration and multi camera tracking:
 ```
-docker exec  -ti -e DISPLAY container-name bash
+sudo docker exec  -ti -e DISPLAY container-name bash
 ```
