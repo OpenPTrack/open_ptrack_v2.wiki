@@ -114,7 +114,7 @@ And on every PC (including the master), run:
 
 
 
-## 3. Perform Multi-Imager Calibration Refinement - _Optional_ 
+## 3. Perform Multi-Imager Calibration Refinement(Person-based) - _Optional_ 
 
 _While this step is optional, we have found that in OpenPtrack networks with five imagers or more, it is needed to resolve the splitting of a single track._
 
@@ -142,8 +142,18 @@ The optimization will start, and the refinement matrices will be saved in `regis
 
 In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in the `tracking/conf` folder is set to `true`.
 
+Experts can find instructions for manual calibration refinement [here](uanun)
 
-## 4. Maintain Ground Plane - _Optional_ 
+
+## 4. Check Calibration Refinement - _Optional_
+
+This node is particularly useful for you to check the calibration refinement ([person-based](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration/_edit#3-perform-multi-imager-calibration-refinementperson-based---optional) or manual). 
+
+    <start OPTv2 (tracker and detection_nodes)>
+    roslaunch opt_utils cloud_refinement.launch
+    Open RViz and displays the clouds (you should display the <cloud_name>_refined ones)
+
+## 5. Maintain Ground Plane - _Optional_ 
 
 *Perform a new calibration maintaining the previously estimated floor.*
 
@@ -159,7 +169,7 @@ Here `lock_world_frame:=true` informs the calibration procedure to read the prev
 
 **N.B.:** At least one sensor, `fixed_sensor_id`, must be kept fixed. All the others can be moved or removed, and new sensors can be added.
  
-## 5. Define new reference frame for tracking - _Optional_
+## 6. Define new reference frame for tracking - _Optional_
 
 When performing the calibration of an OpenPTrack network, the tracking reference frame (`world`) is set based on the last position where the checkerboard is seen.
 If you want to specify a different reference frame to which tracks should refer, after the standard calibration procedure, you should launch all the sensors with:
