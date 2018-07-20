@@ -6,13 +6,16 @@ First, **Ctrl-c** to quit all `roslaunch opt_calibration sensor_[name].launch` p
 
 Once multi-sensor calibration has been performed, multi-sensor people tracking can be launched by simply running a detection node for every sensor and a tracking node in the master PC.
 
-In particular, in the master PC, run:
+In Gnocchi, there are enable flags for person tracking, pose recognition and object detection. Depending on what modules you want to run,the flags can be set to true or false. 
 
-    roslaunch tracking tracking_node.launch
+For just tracking, in the master PC, run:
+
+    `roslaunch tracking tracking_node.launch enable_pose:=false enable_object:=false enable_people_tracking:=true`
 
 The above publishes calibration data, performs tracking, and opens Rviz in order to track results. And in every PC attached to a sensor, the launch file `detection_node_<sensor_id>.launch` saved previously should be run as follows:
 
-    roslaunch detection detection_node_<sensor_id>.launch
+    `roslaunch detection detection_node_<sensor>.launch enable_pose:=false enable_object:=false enable_people_tracking:=true`
+
 
 After running the tracking node, Rviz is opened, people positions are plotted in the global reference frame (`/world`), and camera reference frames are shown. No people detection output is shown in order to avoid transmitting images over the network.
 
