@@ -147,7 +147,7 @@ Experts can find instructions for manual calibration refinement [here](https://g
 
 ## 4. Check Calibration Refinement - _Optional_
 
-This node is particularly useful for you to check the calibration refinement ([person-based](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration/_edit#3-perform-multi-imager-calibration-refinementperson-based---optional) or [manual](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Multi-Imager-Calibration-Refinement-(Manual))). 
+This node is particularly useful for you to check the calibration refinement ([person-based](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration#3-perform-multi-imager-calibration-refinementperson-based---optional) or [manual](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Multi-Imager-Calibration-Refinement-(Manual))). 
 
     <start OPTv2 (tracker and detection_nodes)>
     roslaunch opt_utils cloud_refinement.launch
