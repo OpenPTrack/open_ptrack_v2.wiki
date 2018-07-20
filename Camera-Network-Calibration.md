@@ -142,12 +142,12 @@ The optimization will start, and the refinement matrices will be saved in `regis
 
 In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in the `tracking/conf` folder is set to `true`.
 
-Experts can find instructions for manual calibration refinement [here](uanun)
+Experts can find instructions for manual calibration refinement [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Multi-Imager-Calibration-Refinement-(Manual))
 
 
 ## 4. Check Calibration Refinement - _Optional_
 
-This node is particularly useful for you to check the calibration refinement ([person-based](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration/_edit#3-perform-multi-imager-calibration-refinementperson-based---optional) or manual). 
+This node is particularly useful for you to check the calibration refinement ([person-based](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration/_edit#3-perform-multi-imager-calibration-refinementperson-based---optional) or [manual](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Multi-Imager-Calibration-Refinement-(Manual))). 
 
     <start OPTv2 (tracker and detection_nodes)>
     roslaunch opt_utils cloud_refinement.launch
