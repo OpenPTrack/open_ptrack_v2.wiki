@@ -7,4 +7,4 @@ It is also possible to run with other modules activated by setting the enable fl
 `roslaunch tracking single_camera_tracking_node.launch enable_pose:=true enable_people_tracking:=true enable_object:=true`
 
 
-Note: Depending on your graphic processor, running pose annotation with the other two modules activated may too much for your node.
+Note: Depending on your graphic processor, running pose annotation with the other two modules activated may be too much for your node.
