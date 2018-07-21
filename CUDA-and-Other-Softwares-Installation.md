@@ -99,7 +99,7 @@ This allows ROS to work with the Kinect V2. To install do the following:
      cd ~/workspace/ros/src
      git clone https://github.com/iaslab-unipd/calibration_toolkit
      cd calibration_toolkit
-     git fetch origin –tags
+     git fetch origin --tags
      git checkout tags/v0.2
 
 
