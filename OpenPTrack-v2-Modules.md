@@ -28,7 +28,7 @@ To install the basic OpenPTrack package, do the following:
 
 If you want to run face recognition on OpenPTrack, there are some other dependencies required. Having already installed the [OpenPTrack package](https://github.com/OpenPTrack/open_ptrack_v2/wiki/OpenPTrack-v2-Modules#base), please run the following to install the dependencies for OpenFace(this may take a while):  
 
-     cd open_ptrack/recognition/install_scripts
+     cd ~/workspace/ros/src/open_ptrack/recognition/install_scripts
      ./install_all.sh
 
 
