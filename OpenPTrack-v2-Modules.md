@@ -31,7 +31,7 @@ If you want to run face recognition on OpenPTrack, there are some other dependen
      cd ~/workspace/ros/src/open_ptrack/recognition/install_scripts
      ./install_all.sh
      
-     Choose 'yes' to question about automatically prepending torch location.
+     Choose 'yes' to the question about automatically prepending torch location.
 
 
 
