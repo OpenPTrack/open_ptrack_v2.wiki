@@ -157,3 +157,4 @@ You can use below command to create a new terminal for a running container. This
 ```
 sudo docker exec  -ti -e DISPLAY container-name bash
 ```
+N.B. : You can run `sudo docker ps -a` to get the container name. 
