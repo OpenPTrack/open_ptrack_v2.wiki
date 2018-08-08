@@ -13,4 +13,4 @@ or simply:
 
 It is possible to activate or deactivate modules by setting the flags to true or false. 
 
-Note: Depending on your graphic processor, running pose annotation with the other other two modules may too much for your node.
+Note: Depending on your graphic processor, running pose annotation with the other two modules may be too much for your node.
