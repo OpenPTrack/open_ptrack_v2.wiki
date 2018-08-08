@@ -1,3 +1,15 @@
+This module performs face recognition-based person re-identification to keep track of people's identities even if they move out from the camera's field of view once.
+
 1. Single Camera
 2. Setting Parameters
 3. Face Detection and Recognition
+
+In order to use this module, in addition to the [basic OpenPTrack package](https://github.com/OpenPTrack/open_ptrack_v2/wiki/OpenPTrack-v2-Modules#base), you must have the following dependencies:
+
+- [OpenFace](https://cmusatyalab.github.io/openface/) >= 0.2.1
+- [dlib](http://dlib.net/) >= 19.4
+- [torch7](http://torch.ch/)
+
+A script to manually install these dependencies is found [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/OpenPTrack-v2-Modules#openface-dependencies) in the installation section. The script installs OpenFace and dlib on your python environment, installs torch to ~/torch, and downloads face model files from OpenFace and dlib projects.
+
+**N.B.** If you installed OpenPTrack using the [Docker Images](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images), OpenFace dependencies are already preinstalled. 
