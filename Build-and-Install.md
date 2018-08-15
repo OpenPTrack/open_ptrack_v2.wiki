@@ -1,7 +1,7 @@
 
 This describes how to install required dependencies (including [ROS](http://www.ros.org/) [Kinetic](http://wiki.ros.org/kinetic)), softwares, drivers and the [OpenPTrack](http://openptrack.org/) v2 “Gnocchi release” on a PC.
 
-We currently offer two approaches to installing OpenPTrack V2. **Due to the large number of dependencies and extensive build process, if you just want to run OpenPTrack, we suggest trying the Docker approach first. **
+We currently offer two approaches to installing OpenPTrack V2. ** Due to the large number of dependencies and extensive build process, if you just want to run OpenPTrack, we suggest trying the Docker approach first. **
 
 ### 1. Docker Images
 This approach uses container in which case you simply download images of the dependencies and our latest branch via Docker.  This is especially good if you are a beginner, are not too familiar with or are not interested in customization options for dependencies and drivers. Instructions are found [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images).
