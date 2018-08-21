@@ -8,7 +8,6 @@ Begin by installing the following PPAs:
      sudo apt-add-repository -y ppa:obsproject/obs-studio
      sudo apt-add-repository -y ppa:graphics-drivers/ppa
      sudo add-apt-repository -y ppa:yannubuntu/boot-repair
-     sudo add-apt-repository -y ppa:levi-armstrong/qt-libraries-xenial  
      sudo add-apt-repository -y ppa:levi-armstrong/ppa
      wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -
      sudo apt-get install -y apt-transport-https
@@ -17,7 +16,7 @@ Begin by installing the following PPAs:
 
 Now, install the required software and libraries:
 
-     sudo apt-get install -y sublime-text grub-customizer exfat-fuse exfat-utils vim terminator gitg cmake-qt-gui cmake-curses-gui gparted meld cowsay fortune gimp synaptic libgoogle-glog-dev libatlas-base-dev libeigen3-dev libsuitesparse-dev ncdu filezilla nvidia-384 p7zip-full openssh-client openssh-server boot-repair
+     sudo apt-get install -y sublime-text grub-customizer exfat-fuse exfat-utils vim terminator gitg cmake-curses-gui gparted meld cowsay fortune gimp synaptic libgoogle-glog-dev libatlas-base-dev libeigen3-dev libsuitesparse-dev ncdu filezilla nvidia-384 p7zip-full openssh-client openssh-server boot-repair
 
 Next, the ROS distribution list needs to be referenced:
 
@@ -45,12 +44,6 @@ Then, BASHRC needs to call RPS Kinetic:
      echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc
 
      source ~/.bashrc
-
-Finally, the last repository needed for QT:
-
-     sudo apt-get update && sudo apt-get install -y qt57creator-plugin-ros
-     sudo gedit /etc/rc.local
-     <Add this line before the exit 0 line>: echo 0 | tee /proc/sys/kernel/yama/ptrace_scope
 
 Next catkin_make:
 
