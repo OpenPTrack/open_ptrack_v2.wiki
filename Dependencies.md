@@ -58,3 +58,5 @@ Next catkin_make:
      mkdir -p workspace/ros/src && cd workspace/ros
      catkin_make
      echo "source /home/$USER/workspace/ros/devel/setup.bash" >> /home/$USER/.bashrc
+
+Continue the installation [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/CUDA-and-Other-Softwares-Installation)
