@@ -7,7 +7,6 @@ To install the basic OpenPTrack package, do the following:
      cd ~/workspace/ros/src
      git clone https://github.com/openptrack/open_ptrack_v2 open_ptrack
      cd open_ptrack
-     sudo apt-get install -y ros-kinetic-qt-build qml-module-qtquick-controls
      source ~/.bashrc
      cd ../..
      catkin_make
