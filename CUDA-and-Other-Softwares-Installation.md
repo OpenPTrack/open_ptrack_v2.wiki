@@ -151,3 +151,5 @@ If you are using a ZED Camera, follow these steps:
      cd workspace/ros/src
      git clone https://bitbucket.org/mcarraro/zed_wrapper_opt
      cd ..
+
+Finish the installation [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/OpenPTrack-v2-Modules)
