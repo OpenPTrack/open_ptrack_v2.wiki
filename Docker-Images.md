@@ -23,8 +23,6 @@ If you have not yet installed docker and nvidia-docker 2 and nvidia-384 execute 
 
     chmod +x setup_host
     ./setup_host
-`./setup_host` will install docker and nvidia-docker 2 and nvidia-384 driver.
-
 
 After successfully executing `setup_host`, reboot your system. After rebooting your system test nvidia-docker 2 by running
 
