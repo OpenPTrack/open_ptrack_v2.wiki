@@ -12,7 +12,7 @@ Clone the open_ptrack_docker_config repository:
     git clone https://github.com/OpenPTrack/open_ptrack_docker_config.git
     cd open_ptrack_config
 
-If you have nvidia-docker 1.0 installed, you need to remove it and all existing GPU containers before running `./setup.host`. Run the following to do this:
+If you have nvidia-docker 1.0 installed, you need to remove it and all existing GPU containers. Run the following to do this:
 
   ` sudo docker volume ls -q -f driver=nvidia-docker | xargs -r -I{} -n1 docker ps -q -a -f volume={} | xargs -r docker rm -f`
 
