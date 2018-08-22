@@ -4,7 +4,7 @@ The following instructions will get you a copy of OpenPTrack running using Docke
 
 Please see [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware). 
 
-Docker, nvidia driver, nvidia-docker are required to be installed before using Open_PTrack docker images and this page guides you through the process.
+Docker, nvidia-384, nvidia-docker 2 are required to be installed before using Open_PTrack docker images and this page guides you through the process.
 
 ### Installation
 Clone the open_ptrack_docker_config repository:
