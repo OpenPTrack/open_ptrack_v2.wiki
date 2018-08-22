@@ -17,5 +17,7 @@ This documentation describes how to build and run an OpenPTrack system. We sugge
 6. [Deployment Guide](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Deployment-Guide) - A collection of pages drawing from our ongoing experience 
 7. [Troubleshooting](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Troubleshooting)
 8. OPT on the NVidia Jetson - Legacy V1 support for Nvidia Jetson
+   * [Jetson TK1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TK1-Installation)
+   * [Jetson TX1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TX1-Installation)
 9. [Hacking and Contributing to OPT](http://openptrack.org/develop/).
 10. [OpenPTrack Website](http://openptrack.org)
