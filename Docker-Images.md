@@ -21,7 +21,9 @@ If you have not yet installed docker and nvidia-docker 2 and nvidia-384 execute 
 **N.B.:** If you have nvidia-docker 1.0 installed, you need to remove it and all existing GPU containers before running `./setup.host`. Run the following to do this:
 
   ` sudo docker volume ls -q -f driver=nvidia-docker | xargs -r -I{} -n1 docker ps -q -a -f volume={} | xargs -r docker rm -f`
+
  ` sudo apt-get purge -y nvidia-docker`
+
 
 After successfully executing `setup_host`, reboot your system. After rebooting your system test nvidia-docker 2 by running
 
