@@ -1,55 +1,57 @@
-### [About OpenPTrack v2](http://github.com/OpenPTrack/open_ptrack_v2/wiki)
-### [What's New In Gnocchi](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Whats-New-In-Gnocchi)
-### [Overview](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Overview)
+## [About OpenPTrack v2](http://github.com/OpenPTrack/open_ptrack_v2/wiki)
+## [What's New In Gnocchi](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Whats-New-In-Gnocchi)
+## [Overview](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Overview)
 
-## How to build and run an OpenPTrack system:
+##  Setting Up an OpenPTrack v2 System:
 ### [OpenPTrack System and Hardware Requirements](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Openptrack-System-and-Hardware-Requirements)
   * [System Requirements](https://github.com/OpenPTrack/open_ptrack_v2/wiki/System-Requirements)
   * [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware)
   * [Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Initial-Network-Configuration)
-## [Build and Install](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Build-and-Install)
+### [Build and Install](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Build-and-Install)
   * [Docker Images](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images)  
   * [Manual Build and Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manual-Build-and-Installation)
-## [Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Configuration)
+### [Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Configuration)
   * [Making the Checkerboard](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Checkerboard-Initialization-and-Configuration)
   * [Time Synchronization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization)
   * [Pre-Tracking Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pre-Calibration-File-Configuration)
   * [Camera Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Configuration)
-# Running OPT v2
-## [Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration) 
+
+## Running OPT v2
+### [Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration) 
   * [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Intrinsic-Calibration)
   * [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration)
-## [Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tracking)
+### [Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tracking)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Single-Camera)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Parameters)
   * [Multi-Sensor Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Multi-sensor-People-Tracking)
   * [HOG vs YOLO Detectors](https://github.com/OpenPTrack/open_ptrack_v2/wiki/HOG-vs-YOLO-Detector)
   * [World Coordinate Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/World-Coordinate-Normalization)
-## [Pose Annotation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Annotation)
+### [Pose Annotation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Annotation)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Single-Camera)
   * [Pose Initialization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Initialization)
   * [Pose Best Practices](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Best-Practices)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Parameters)
- ## [Object Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking)
+### [Object Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Single-Camera)
   * [Selecting Objects](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Selecting-Objects)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Parameters)
   * [Object Tracking GUI](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking-GUI)
   * [Object Initialization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Initialization)
   * [Yolo Trainer](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Yolo-Trainer)
- ## [Face Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Recognition)
+### [Face Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Recognition)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Single-Camera)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Parameters)
   * [Face Detection and Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition)
+
 ## Tracking GUI 
   * [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Tips-and-Tricks)
   * [Rviz Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Visualizing-OPT-Data-in-RViz)
+
 ## OPT on the NVidia Jetson
   * [Jetson TK1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TK1-Installation)
   * [Jetson TX1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TX1-Installation)
 
 ## [How to use the tracking data](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data)
-
 How to receive tracking data in:
 * [Python](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data#receiving-udp-data-in-python)
 * [NodeJS](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data#receiving-udp-data-in-nodejs)
@@ -70,6 +72,6 @@ How to receive tracking data in:
 
 ## [Troubleshooting](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Troubleshooting)
 
-### [Hacking and Contributing to OPT](http://openptrack.org/develop/).
+## [Hacking and Contributing to OPT](http://openptrack.org/develop/).
 
-### [OpenPTrack Website](http://openptrack.org)
+## [OpenPTrack Website](http://openptrack.org)
