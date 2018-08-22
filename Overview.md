@@ -9,6 +9,7 @@ This documentation describes how to build and run an OpenPTrack system. We sugge
    * [Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration) 
    * [Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tracking)
    * [Pose Annotation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Annotation)
+   * [Object Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking)
    * [Face Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Recognition)
 4. Tracking GUI
    * [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Tips-and-Tricks)
