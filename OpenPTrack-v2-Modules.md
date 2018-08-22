@@ -14,7 +14,7 @@ To install the basic OpenPTrack package, do the following:
 ## Weights for YOLO
 
      roscd yolo_detector/darknet_opt
-     wget https://pjreddie.com/media/files/yolo.weights
+     wget -O coco.weights https://pjreddie.com/media/files/yolo.weights
 
 ## NTP
 
