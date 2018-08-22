@@ -87,7 +87,7 @@ Note : dot (.) is part of the command. It means the current directory.
 
 
 ## Running containers
-After installing the [prequisites](), simply start a single_camera_tracking or multi_camera_tracking container depending on your need. 
+After installing the [prerequisites](), simply start a single_camera_tracking or multi_camera_tracking container depending on your need. 
  
 ### single_camera_tracking 
 
