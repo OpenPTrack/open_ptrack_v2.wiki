@@ -47,10 +47,6 @@
   * [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Tips-and-Tricks)
   * [Rviz Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Visualizing-OPT-Data-in-RViz)
 
-## OPT on the NVidia Jetson
-  * [Jetson TK1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TK1-Installation)
-  * [Jetson TX1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TX1-Installation)
-
 ## [How to use the tracking data](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data)
 How to receive tracking data in:
 * [Python](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Using%20The%20Data#receiving-udp-data-in-python)
@@ -71,6 +67,10 @@ How to receive tracking data in:
 8. [Calibration Refinement](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration-Refinement)
 
 ## [Troubleshooting](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Troubleshooting)
+
+## OPT on the NVidia Jetson
+  * [Jetson TK1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TK1-Installation)
+  * [Jetson TX1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TX1-Installation)
 
 ## [Hacking and Contributing to OPT](http://openptrack.org/develop/).
 
