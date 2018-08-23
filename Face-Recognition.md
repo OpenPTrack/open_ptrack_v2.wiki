@@ -1,3 +1,5 @@
+**This Module is an Early Adopter Version. Development is ongoing!**
+
 This module performs face recognition-based person re-identification to keep track of people's identities even if they move out from the camera's field of view once.
 
 1. Single Camera
