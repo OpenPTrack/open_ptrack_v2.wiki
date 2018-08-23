@@ -8,6 +8,7 @@ Clone the open_ptrack_v2 repository:
 
 * ### open_ptrack-dep
 open_ptrack-dep is the base image for open_ptrack and includes all the dependencies required for open_ptrack. This image is based on nvidia/opengl:1.0-glvnd-runtime-ubuntu16.04, contains all the installation processes for open_ptrack and it is based on the instructions [here](https://docs.google.com/document/d/1iagy-zU1cbV92YQI6EJhieM5-09BGrVsVmmz0QjK0XA/edit) . 
+
 To build the image :
 
     cd open_ptrack-dep
