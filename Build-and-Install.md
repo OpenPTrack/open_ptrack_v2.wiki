@@ -3,7 +3,7 @@ This describes how to install required dependencies (including [ROS](http://www.
 
 We currently offer two approaches to installing OpenPTrack V2. Due to the large number of dependencies and extensive build process, if you just want to run OpenPTrack, we suggest trying the Docker approach first. 
 
-### 1. Docker Images
+### 1. Docker Images (Recommended for Beginners)
 This approach uses pre-built Docker images to run OPT. You can download images of the dependencies and our latest source branch via Docker.  This is especially good if you are an OPT beginner, are not too familiar with or are not interested in customization options for dependencies and drivers. Instructions are found [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images).
 
 ### 2. Manual Build and Installation
