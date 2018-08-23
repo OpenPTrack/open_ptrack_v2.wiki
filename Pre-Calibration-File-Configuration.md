@@ -94,10 +94,4 @@ checkerboard:
   cell_height: 0.12
 ```
 
-**Note:** The rows and cols parameters are defined by the number of chess intersections in rows and columns (cols), not the number of squares along the edge of the checkerboard. The width and height measurements are in meters. 
-
-For example: 
-
-![](https://github.com/OpenPTrack/open_ptrack/raw/master/docs/images/CheckerBoard_Origion.JPG?raw=true)
-
-In the image above, the rows count is 6, and the cols count is 5 (Note that the checkerboard is held horizontally such that there are more checkers horizontally than vertically!). This is due to the intersections of columns and rows on the checkerboard. An easy way to think about this is to count the columns and rows and subtract 1 from each of the counts. In the checkerboard above, there are 7 rows and 6 cols; subtracting 1 from each gives us the value required for calibration configuration, for 6 rows and 5 cols. 
+**Note:** The rows and cols parameters are defined by the number of chess intersections in rows and columns (cols), not the number of squares along the edge of the checkerboard. The width and height measurements are in meters. See more information [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Checkerboard-Initialization-and-Configuration)
