@@ -48,7 +48,7 @@ You should see an output similar to this:
 +-----------------------------------------------------------------------------+
 ```
 
-## Build Docker Images (Optional)
+## Manually Building  Docker Images (Optional)
 This step is not required to run OpenPtrack as pre-built images are already available. If however you want to build the images yourself, this project contains two images: `open_ptrack-dep` and `open_ptrack`. Dockerfiles for both images are located in open_ptrack_v2/docker/. 
 
 Clone the open_ptrack_v2 repository:
