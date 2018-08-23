@@ -49,7 +49,7 @@ You should see an output similar to this:
 ```
 
 ## Manually Building  Docker Images (Optional)
-This step is not required to run OpenPtrack as pre-built images are already available. If however you want to build the images yourself, the information is available[here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manually-Building-Docker-Images-(Optional)).
+This step is not required to run OpenPtrack as pre-built images are already available. If however you want to build the images yourself, the information is available [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manually-Building-Docker-Images-(Optional)).
 
 ## Running containers
 After installing the [prerequisites](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#prerequisites), simply start a single_camera_tracking or multi_camera_tracking container depending on your need. 
