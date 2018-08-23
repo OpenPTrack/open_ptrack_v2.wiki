@@ -2,9 +2,9 @@
 
 This module performs face recognition-based person re-identification to keep track of people's identities even if they move out from the camera's field of view once.
 
-1. Single Camera
-2. Setting Parameters
-3. Face Detection and Recognition
+1. [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Single-Camera)
+2. [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Parameters)
+3. [Face Detection and Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition)- This is for a multi-sensor system.
 
 In order to use this module, in addition to the [basic OpenPTrack package](https://github.com/OpenPTrack/open_ptrack_v2/wiki/OpenPTrack-v2-Modules#base), you must have the following dependencies:
 
