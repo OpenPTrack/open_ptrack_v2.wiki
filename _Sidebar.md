@@ -10,6 +10,7 @@
 ### [Build and Install](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Build-and-Install)
   * [Docker Images](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images)  
   * [Manual Build and Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manual-Build-and-Installation)
+  * [Manually Building Docker Images (Optional)](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manually-Building-Docker-Images-(Optional))
 ### [Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Configuration)
   * [Making the Checkerboard](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Checkerboard-Initialization-and-Configuration)
   * [Time Synchronization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization)
