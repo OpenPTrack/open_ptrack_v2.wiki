@@ -1,8 +1,8 @@
-To run just tracking on a single camera, run the following command:
+To run just the person tracking module on a single camera, run the following command:
 
 `roslaunch tracking single_camera_tracking_node.launch enable_pose:=false enable_people_tracking:=true enable_object:=false`
 
-It is also possible to run with all modules activated either with:
+It is also possible to have all modules activated either with:
 
 `roslaunch tracking single_camera_tracking_node.launch enable_pose:=true enable_people_tracking:=true enable_object:=true`
 
