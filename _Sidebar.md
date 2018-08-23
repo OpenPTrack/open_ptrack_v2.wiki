@@ -65,7 +65,8 @@ How to receive tracking data in:
 5. [Quick Start Example](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Quick-Start-Example)
 6. [Imager Settings](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Imager-Settings)
 7. [Manual Ground Plane](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manual-Ground-Plane)
-8. [Calibration Refinement](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration-Refinement)
+8. [Calibration Refinement (Person-Based)](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration-Refinement-(Person-Based))
+9. [Calibration Refinement (Manual)](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Multi-Imager-Calibration-Refinement-(Manual))
 
 ## [Troubleshooting](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Troubleshooting)
 
