@@ -63,9 +63,9 @@ cd ~/open_ptrack_docker_config/single_camera_tracking
 chmod +x run_single_camera
 ./run_single_camera
 ```
-To remove the container run : `./run_multicamera.sh -r`
+To remove the container run : `./run_single_camera -r`
 
-To stop the container run: `./run_multicamera.sh -s`
+To stop the container run: `./run_single_camera -s`
 
 ### multi_camera_tracking 
 
@@ -81,9 +81,9 @@ Edit ros_network.config inside multi_camera_tracking to match your system networ
 chmod +x run_multi_camera
 ./run_multi_camera
 ```
-To remove the container run : `./run_multicamera.sh -r`
+To remove the container run : `./run_multi_camera -r`
 
-To stop the container run: `./run_multicamera.sh -s`
+To stop the container run: `./run_multi_camera -s`
  
 
 Once your container is running, follow Time Synchronization on the wiki [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization) and then continue with the rest of the calibration.
