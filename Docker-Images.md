@@ -10,13 +10,13 @@ Docker, nvidia-384, nvidia-docker 2 are required to use Open_PTrack docker image
 Clone the open_ptrack_docker_config repository:
 
     git clone https://github.com/OpenPTrack/open_ptrack_docker_config.git
-    cd open_ptrack_config
+    cd open_ptrack_docker_config
 
 If you have nvidia-docker 1.0 installed, you need to remove it and all existing GPU containers. Run the following to do this:
 
-  ` sudo docker volume ls -q -f driver=nvidia-docker | xargs -r -I{} -n1 docker ps -q -a -f volume={} | xargs -r docker rm -f`
+    sudo docker volume ls -q -f driver=nvidia-docker | xargs -r -I{} -n1 docker ps -q -a -f volume={} | xargs -r docker rm -f`
 
- ` sudo apt-get purge -y nvidia-docker`
+    sudo apt-get purge -y nvidia-docker
 
 
 If you have not yet installed docker and nvidia-docker 2 and nvidia-384 execute the following:
