@@ -59,8 +59,7 @@ After installing the [prerequisites](https://github.com/OpenPTrack/open_ptrack_v
 **Instructions:**
 
 ```
-cd ~/open_ptrack_docker_config
-cd single_camera_tracking
+cd ~/open_ptrack_docker_config/single_camera_tracking
 chmod +x run_single_camera
 ./run_single_camera
 ```
@@ -73,8 +72,7 @@ To stop the container run: `./run_multicamera.sh -s`
 **Instructions:**
 
 ```
-cd ~/open_ptrack_docker_config
-cd multi_camera_tracking
+cd ~/open_ptrack_docker_config/multi_camera_tracking
 ```
 
 Edit ros_network.config inside multi_camera_tracking to match your system network configuration and then run:
