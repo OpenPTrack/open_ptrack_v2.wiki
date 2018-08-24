@@ -14,3 +14,5 @@ or simply:
 It is possible to activate or deactivate modules by setting the flags to true or false. 
 
 Note: Depending on your graphic processor, running pose annotation with the other two modules may be too much for your node.
+
+Sometimes when you run person tracking, a window may pop up asking you to select three points. is is to set the ground plane manually. See [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manual-Ground-Plane) for the information.
