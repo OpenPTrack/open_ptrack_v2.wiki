@@ -142,6 +142,8 @@ The optimization will start, and the refinement matrices will be saved in `regis
 
 In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in the `tracking/conf` folder is set to `true`.
 
+See the Deployment Guide [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration-Refinement-(Person-Based)) for additional information. 
+
 Experts can find instructions for manual calibration refinement [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Multi-Imager-Calibration-Refinement-(Manual))
 
 
