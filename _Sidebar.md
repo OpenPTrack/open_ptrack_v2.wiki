@@ -38,7 +38,6 @@ _A special note:_ OpenPTrack is five years old in 2018!   As we plan for the nex
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Parameters)
 ### [Object Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Single-Camera)
-  * [Selecting Objects](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Selecting-Objects)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Parameters)
   * [Object Tracking GUI](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking-GUI)
   * [Object Initialization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Initialization)
