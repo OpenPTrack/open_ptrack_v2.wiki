@@ -1,4 +1,4 @@
-_A special note:_ OpenPTrack is five years old in 2018!   As we plan for the next five years, we would really appreciate hearing from users and developers of OPT via the [OpenPTrack User & Developer Survey](https://www.surveymonkey.com/r/OpenPTrack2018).  It will help us to shape plans for the platform and improve outreach to our community. If you are using or have used OpenPtrack, please take a few minutes to fill it out!
+_A special note:_ OpenPTrack is five years old in 2018!   As we plan for the next five years, we would really appreciate hearing from users and developers of OPT via the [OpenPTrack User & Developer Survey](https://www.surveymonkey.com/r/OpenPTrack2018).  It will help us to shape plans for the platform and improve outreach to our community.
 
 ***
 
