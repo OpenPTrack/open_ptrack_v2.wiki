@@ -14,12 +14,12 @@ OpenPTrack multi-camera integration requires time synchronization on every host 
 
 First, you should have installed NTP during the [installation steps](https://github.com/OpenPTrack/open_ptrack_v2/wiki/OpenPTrack-v2-Modules#ntp) 
 
-**N.B.:** If you are using the [Docker Images](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images), run the following in your host machine (not container)!
+**N.B.:** If you are using the [Docker Images](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images), run the following in your host machine (not container):
 
    `sudo apt-get install ntp -y`
 
 
-Then, edit the client & server configuration files. 
+With NTP installed, edit the client & server configuration files. 
 
 **N.B.:** We have successfully used two NTP configurations. The first configuration has been used in smaller networks, five or less CPUs. This configuration also normalizes the time on each CPU faster; the offset converges quickly. The second configuration has been used in larger networks, more than five CPUs. We have found this configuration to be more stable over larger networks; the offset is less likely to drift, but the time across the network takes longer to converge.
 
