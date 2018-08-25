@@ -1,4 +1,4 @@
-Once multi-sensor calibration has been performed, it is possible to run multi-sensor pose annotation by simply running a detection node for every sensor and a tracking node in the master PC.
+Once [multi-sensor calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration) has been performed, it is possible to run multi-sensor pose annotation by simply running a detection node for every sensor and a tracking node in the master PC.
 
 In Gnocchi, there are enable flags for person tracking, pose recognition and object detection. Depending on what modules you want to run,the flags can be set to true or false. However, note that running pose annotation with object detection requires an architecture of 1070 or more. 
 
