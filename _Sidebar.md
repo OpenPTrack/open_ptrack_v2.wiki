@@ -34,6 +34,7 @@ _A special note:_ OpenPTrack is five years old in 2018!   As we plan for the nex
 ### [Pose Annotation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Annotation)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Single-Camera)
   * [Pose Initialization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Initialization)
+  * [Multi Sensor Pose Annotation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Multi-Sensor-Pose-Annotation)
   * [Pose Best Practices](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Best-Practices)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Parameters)
 ### [Object Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Tracking)
