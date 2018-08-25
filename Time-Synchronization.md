@@ -21,7 +21,7 @@ First, you should have installed NTP during the [installation steps](https://git
 
 With NTP installed, edit the client & server configuration files. 
 
-**N.B.:** We have successfully used two NTP configurations. The first configuration has been used in smaller networks, five or less CPUs. This configuration also normalizes the time on each CPU faster; the offset converges quickly. The second configuration has been used in larger networks, more than five CPUs. We have found this configuration to be more stable over larger networks; the offset is less likely to drift, but the time across the network takes longer to converge.
+**N.B.:** We have successfully used two NTP configurations. The first configuration has been used in smaller networks, five or less CPUs. This configuration also normalizes the time on each CPU faster; the offset converges quickly. The second configuration has been used in larger networks, more than five CPUs. We have found this configuration to be more stable over larger networks; the offset is less likely to drift, but the time across the network takes longer to converge. This configuration must be done on the machine and not the container even if you are running [Docker Images](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images). 
 
 ## Configuration 1
 
