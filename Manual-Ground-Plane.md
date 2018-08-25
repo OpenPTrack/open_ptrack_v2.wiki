@@ -9,6 +9,7 @@ to:
 Once this change has been saved to the .yaml file, stop the detection process for the sensor, and then restart it. Once the sensor is restarted, the manual ground plane selection window (titled "Pick three points") should appear after a few moments. If you are connecting remotely via SSH and do not see the window, check that you're using the -XC flag to start SSH with X11 GUI forwarding enabled, e.g., ssh -XC 192.168.100.101. If everything is working properly, a screen like the following should appear:
 
 ![](https://github.com/OpenPTrack/open_ptrack_v2/blob/docker/images/Select%20Three%20Points.png)
+
 **N.B.:** In tracking environments with dark floors, when starting a Kinect v2 camera, we have found it necessary to place a large, flat white object on the floor to create a surface from which the three points can be chosen. This is the white square in the image above.
 
 After the screen appears, it is possible to zoom into the space from where the three points will be selected. This can be done by using the center wheel on the mouse
