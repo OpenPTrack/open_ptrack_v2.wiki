@@ -19,6 +19,10 @@ The above publishes calibration data, performs tracking, and opens Rviz in order
 
 After running the tracking node, Rviz is opened, people positions are plotted in the global reference frame (`/world`), and camera reference frames are shown. No people detection output is shown in order to avoid transmitting images over the network.
 
+Rviz is used for visualizing data in OPT. See [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Visualizing-OPT-Data-in-RViz) for instructions on visualizing data in OPT. You can choose your topics and subsequently save the configuration. OPT V2 comes with a default rviz configuration for multi-sensor setups: MultiCameraTracking.rviz.
+
+![Default Multi-Sensor Rviz Configuration](https://github.com/OpenPTrack/open_ptrack_v2/blob/docker/images/Multi-Camera%20Setting.png)
+
 **N.B.:** While running multi-sensor tracking based on multi-sensor extrinsic calibration, the `extrinsic_calibration` flag in `tracking/conf/tracker_multisensor.yaml` must be set to true. If set to false, the camera reference frame is used as a global reference frame, and no extrinsic calibration information is used.
 All parameters used for tracking are in `tracking/conf/tracker_multicamera.yaml`.
 
