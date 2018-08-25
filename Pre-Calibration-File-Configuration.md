@@ -3,7 +3,7 @@ This section describes how to configure a few OpenPTrack files that will allow e
 
 ## 1. Modify the .bashrc.
 
-Every sensor should be connected to a PC on the same Gigabit Ethernet network. One PC will be the master, where the calibration code and the tracking code will run, while the other PCs will run the sensor drivers (during calibration) and the people detection code (during distributed detection and tracking). To allow communication between software nodes in different computers, the environment variable `ROS_MASTER_URI` on every client PC must be set to the IP address of the master PC. Additionally, the `ROS_IP` and `ROS_PC_NAME` environment variables must be set on every PC. This can be done temporarily on a terminal by typing the following commands:
+Every sensor should be connected to a PC on the same Gigabit Ethernet network. One PC will be the master, where the calibration code and the tracking code will run, while the other PCs will run the sensor drivers (during calibration) and the people detection code (during distributed detection and tracking). To allow communication between software nodes in different computers, the environment variable `ROS_MASTER_URI` on every client PC must be set to the IP address of the master PC. Additionally, the `ROS_IP` and `ROS_PC_NAME` environment variables must be set on every PC. If you are using [Docker Images](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images), see instructions below. This can be done temporarily on a terminal by typing the following commands:
 
      export ROS_MASTER_URI=http://<MASTER_IP>:11311/
      export ROS_IP=<MACHINE_IP>
@@ -30,6 +30,9 @@ If gedit is used, the same variables need to be set in the `bashrc` file:
      ROS_MASTER_URI=http://192.168.100.101:11311/
      ROS_IP=192.168.100.102
      ROS_PC_NAME=PC1-Example
+
+If you are using Docker Images(https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images), all you need to do is edit the ros_network.env file inside the open_ptrack_docker_config folder with the information described above. 
+     
 
 ## 2. Create files for multi-sensor calibration.
 
