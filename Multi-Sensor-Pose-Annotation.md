@@ -11,7 +11,7 @@ The above publishes calibration data, performs annotation, and opens Rviz in ord
     roslaunch detection detection_node_<sensor>.launch enable_pose:=true enable_object:=false enable_people_tracking:=false
 
 
-After running the tracking node, Rviz is opened. Rviz is used for visualizing data in OPT. See [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Visualizing-OPT-Data-in-RViz) for instructions on visualizing data in OPT. You can choose your topics and subsequently save the configuration. OPT v2 comes with a default rviz configuration for multi-sensor setups: MultiCameraTracking.rviz.
+After running the tracking node, Rviz is opened. Rviz is used for visualizing data in OPT. See [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Visualizing-OPT-Data-in-RViz) for instructions on visualizing data in OPT. You can choose your topics and subsequently save the configuration. OPT V2 comes with a default rviz configuration for multi-sensor setups: MultiCameraTracking.rviz.
 
 ![Default Multi-Sensor Rviz Configuration](https://github.com/OpenPTrack/open_ptrack_v2/blob/docker/images/Multi-Camera%20Setting.png)
 
