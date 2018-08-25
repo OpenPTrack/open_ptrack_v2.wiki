@@ -4,7 +4,7 @@ For a Multi Sensor configuration, take the following steps to get face recogniti
 
 * For every sensor, launch the face detection and feature extraction nodes:
 
-   `roslaunch recognition face_detection_and_feature_extraction.launch sensor_name:="/kinect2_head"`
+   `roslaunch recognition face_detection_and_feature_extraction.launch sensor_name:="<sensor>"`
 
 * Then, start the face recognition node on the master PC.
 
@@ -13,3 +13,5 @@ For a Multi Sensor configuration, take the following steps to get face recogniti
 * To visualize, run recognition_visualization_node:
 
    `rosrun recognition recognition_visualization_node.py`
+
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/docker/images/image.png)
