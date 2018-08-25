@@ -31,7 +31,10 @@ If gedit is used, the same variables need to be set in the `bashrc` file:
      ROS_IP=192.168.100.102
      ROS_PC_NAME=PC1-Example
 
-If you are using Docker Images(https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images), all you need to do is edit the ros_network.env file inside the open_ptrack_docker_config folder with the information described above. 
+If you are using [Docker Images](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images), all you need to do is edit the ros_network.env file inside the open_ptrack_docker_config folder with the information described above:
+     
+    cd ~/open_ptrack_docker_config/multi_camera_tracking
+    gedit ros_network.env
      
 
 ## 2. Create files for multi-sensor calibration.
