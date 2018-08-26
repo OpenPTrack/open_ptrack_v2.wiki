@@ -32,6 +32,10 @@ If you want to run face recognition on OpenPTrack, there are some other dependen
      
      Choose 'yes' to the question about automatically prepending torch location.
 
+     cd
+     sudo apt-get install -y python-qt4 python-pip
+     pip install requests
+
 
 
 Having finished the build and installation, please proceed to the [Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Configuration).
