@@ -39,7 +39,7 @@ Update rosdep:
 
      rosdep update
 
-Then, BASHRC needs to call RPS Kinetic:
+Then, BASHRC needs to call ROS Kinetic:
 
      echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc
 
