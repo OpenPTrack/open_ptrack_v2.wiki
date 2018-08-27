@@ -13,3 +13,5 @@ To run face recognition on a single camera, take the following steps:
 * To visualize, run the recognition_visualization_node:
 
   `rosrun recognition recognition_visualization_node.py`
+
+See [here next](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Parameters) for some available parameters in the Face Recognition module. 
