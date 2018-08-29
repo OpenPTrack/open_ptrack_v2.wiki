@@ -10,7 +10,7 @@ This is an example of face recognition's data format:
        },
        "frame_id": "world"
    },
-   "face_tracks": [{
+   "tracks": [{
        "id": 387,
        "stable_id": 1147,
        "face_name":  "Sam",
