@@ -1,4 +1,4 @@
-This is an example of face recognition's data format:
+This is an example of face detection and recognition's data format:
 
 ```json 
 {
