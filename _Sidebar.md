@@ -42,10 +42,10 @@ _A special note:_ OpenPTrack is five years old in 2018!   As we plan for the nex
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Parameters)
   * [Multi Sensor Object Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Multi-Sensor-Object-Tracking)
   * [Yolo Trainer](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Yolo-Trainer)
-### [Face Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Recognition)
+### [Face Detection and Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Single-Camera)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Parameters)
-  * [Face Detection and Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition)
+  * [Multi Sensor Face Detection and Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Multi-Sensor-Face-Detection-and-Recognition)
   * [Face Detection and Recognition Data Format](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition-Data-Format)
 
 ## Tracking GUI 
