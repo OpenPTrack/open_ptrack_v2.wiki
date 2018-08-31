@@ -10,6 +10,7 @@ The Face Detection and Recognition module comes with a drag-and-drop people regi
 The following topics are available: 
 
 /face_recognition/people_tracks
+
 /face_recognition/people_names
 
 people_tracks contains tracked people. The data are same as /tracker/people_tracks except that people IDs are replaced according to face recognition results. If a person ID is larger than 10000, it means that his/her face has not been recognized by the system yet.
