@@ -28,4 +28,4 @@ This is an example of face recognition's data format:
  - face_name is 
  - Units for x, y, and height are meters, which is true across all the other JSON message types provided in OpenPTrack. 
  - Age is how long that ID has been active for.
- - Confidence represents the system's calculation of how reliable the track is.
+ - Confidence represents the system's calculation of how reliable the track is. 
