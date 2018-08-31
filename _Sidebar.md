@@ -46,7 +46,7 @@ _A special note:_ OpenPTrack is five years old in 2018!   As we plan for the nex
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Single-Camera)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Parameters)
   * [Face Detection and Recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition)
-  * [Face Recognition Data Format](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Recognition-Data-Format)
+  * [Face Detection and Recognition Data Format](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition-Data-Format)
 
 ## Tracking GUI 
   * [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack_v2/wiki/Tips-and-Tricks)
