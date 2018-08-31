@@ -14,4 +14,4 @@ people_tracks contains tracked people. The data are same as /tracker/people_trac
 
 people_names is the result of predefined people recognition. It contains associations between people IDs and predefined people names.
 
-See [here next](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition) for guidelines on running Face Detection and Recognition in a Multi Sensor configuration
+See [here next](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition) for guidelines on running Face Detection and Recognition in a Multi-Sensor configuration
