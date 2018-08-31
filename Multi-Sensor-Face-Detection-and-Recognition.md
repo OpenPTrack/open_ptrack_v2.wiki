@@ -1,4 +1,4 @@
-For a Multi Sensor configuration, take the following steps to get face recognition running:
+For a Multi-Sensor configuration, take the following steps to get face recognition running:
 
 * Run the person tracking and detection nodes.  
 
