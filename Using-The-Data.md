@@ -163,7 +163,7 @@ Lastly, this is an example of the pose annotation's data format:
  - Then each of the 'joint' will have an x,y, and z score which is used to determine the pose.
 
 
-### If  you are trying out face recognition, see [this page](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Recognition-Data-Format) for more information  on the data format. 
+### If  you are trying out face recognition, see [this page](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition-Data-Format) for more information  on the data format. 
 
 
 ### Tracking Data Format Tools
