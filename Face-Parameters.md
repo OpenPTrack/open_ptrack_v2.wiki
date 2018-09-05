@@ -1,3 +1,4 @@
+### Drag and Drop Tool for Face Recognition
 The Face Detection and Recognition module comes with a drag-and-drop people registration tool for predefined people recognition. To use this tool run:
 
 `rosrun recognition drag_and_drop.py`
