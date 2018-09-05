@@ -30,4 +30,4 @@ This is an example of face detection and recognition's data format:
  - ```age``` is how long that ID has been active for.
  - ```confidence``` represents the system's calculation of how reliable the track is. It refers to the OpenPTrack tracking confidence, and is unrelated to face detection/tracking. 
 
-N.B. The packet is sent to the same port as the OpenPTrack packet
+**N.B.:** The packet is sent to the same port as the OpenPTrack packet and replaces it. 
