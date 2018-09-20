@@ -68,3 +68,11 @@ Last, on the computer with the IP address of 192.168.100.103, run:
       roslaunch detection detection_node__kinectv2_center.launch
 
 Now person detection and tracking will be running, and OpenPTrack will track people in your active tracking area!
+### N.B.: The instructions above for detection and tracking activate the person tracking, pose annotation and object detection modules at the same time. It is possible to activate or deactivate modules by running the commands with flags as shown below and setting the flags to true or false. In the examples shown below for the master machine(192.168.100.101), only the person tracking module is activated. 
+
+      roslaunch tracking tracking_node.launch enable_pose:=false enable_object:=false enable_people_tracking:=true
+
+      roslaunch detection detection_node_kinectv2_left.launch enable_pose:=false enable_object:=false enable_people_tracking:=true
+
+
+
