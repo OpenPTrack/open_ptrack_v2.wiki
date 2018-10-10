@@ -43,6 +43,6 @@ This page guides you through the process of creating a set of object images to t
 9. Within the folder, create one sub-folder called ORIGINAL where you put the original images and another called RESIZED. 
 10. In the RESIZED sub-folder, put copies of all images that are resized to no larger than 1024x1024 resolution and saved in JPEG format (with a .jpg extension).  You can use batch processing in Photoshop or Imagemagick (or any other common tool) to resize.  (For Imagemagick, simply run the command mogrify -resize 1024x1024 *.jpg in the RESIZED folder.) 
 11. Shoot a few sample videos with people moving the props all around the space.  
-12. That is it!  The next step is annotation below!
+12. That is it!  The next step is [annotation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Labeling-Objects-Within-Your-Image-Set)! 
 
 
