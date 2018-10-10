@@ -6,4 +6,6 @@ Object Tracking in Gnocchi uses Yolo Detector V2
 
 3.[Multi-Sensor Object Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Multi-Sensor-Object-Tracking)
 
-4.[Yolo Trainer](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Yolo-Trainer)
+4.[Tracking for New or Specific Objects](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tracking-for-New-or-Specific-Objects)
+
+5.[Yolo Trainer](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Yolo-Trainer)
