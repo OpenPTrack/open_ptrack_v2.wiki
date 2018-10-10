@@ -11,7 +11,7 @@ This page guides you through the process of creating a set of object images to t
    * In the example presented here, the photographs were taken in the space OpenPTrack was installed in.
    * Below is an example of how to arrange objects together. They are far enough apart that no object is obscured by another: 
    
-  INSERT IMAGE 1
+  ![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image1.jpg)
 
 3. Now that you have your objects arranged, either:
    * Use the OPT still image capture script to take the photos; or
@@ -20,8 +20,12 @@ This page guides you through the process of creating a set of object images to t
 
 4. Next, you will need to take photos of each object independently from different angles; with different lighting conditions; when partially obscured; carried by people; and with other objects.  It's fine to photograph more than one object in a given image.  You are aiming for ~300 images of each object, with several for each angle and lighting condition it might be seen in. Here are a few sample images:
 
-INSERT Images 2 -7
-
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image4.jpg)   
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image12.jpg)
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image13.jpg)  
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image14.jpg)
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image6.jpg)
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image8.jpg)    
 
 **Note:** The idea here is to show the computer a variety of different ways each object can be represented in a photo or video. One way to think about this is pretend you had to explain to a friend all the different ways you could see an umbrella without showing them the umbrella in question. How would you photograph that description? 
 
@@ -29,7 +33,10 @@ INSERT Images 2 -7
 
 6. Remember! As you go through each of the objects you will need to photograph it from as MANY different angles (above, below, from the sides, sideways, etc), distances (close, far away, and between), different lighting conditions (lights on, lights off, some lights on, etc), and with different parts of each object obscured in the photo (only half the object is visible in the photo, a hand over part of the object, another object obscuring some of the object). Here is an example of objects being obscured: 
 
-Insert images 8-11
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image9.jpg) 
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image3.jpg)  
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image2.jpg)  
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image1.jpg)   
 
 7. At the end you should have between 200 and 500 images.
 8. Store your images in a folder of your choice.
