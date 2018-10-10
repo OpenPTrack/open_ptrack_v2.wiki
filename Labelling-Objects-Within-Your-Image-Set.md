@@ -10,13 +10,13 @@ Having followed the step [here](https://github.com/OpenPTrack/open_ptrack_v2/wik
 1. Open VOTT, select the images image (looks like two overlapping photos with a mountain), then the dropbox directory you saved your RESIZED training photos in.
 2. Now, in the next screen set the region type to ‘Rectangle’, and in the Labels section input the predetermined label set. This should look similar to this:
 
-INSERT image 12
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image7.png)  
 
 3. Now select Continue. 
 4. A new screen should appear, and you should see an image from your training set. 
 5. Now, by left clicking and dragging you can create bounding boxes. You will need to create these boxes around ALL of the objects in the photos (all of the objects that are part of our training set of objects), even if it is only a portion of the object. Here is an example:
 
-INSERT image 13
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image10.png)  
 
 **Note:** When creating the bounding boxes you need to have the edges of the box close as possible to the edge of the object. The goal is to have as much of the object in the box as possible, with as little of the surrounding area captured.  
 
@@ -26,7 +26,7 @@ INSERT image 13
 
 7. To assign the correct label to each of the objects is easy. Left click on any of the bounding boxes, which will turn that box red. Once the bounding box is red, at the bottom of the screen will be a list of the labels you input in the first screen. Left click on the label that needs to associated with that object, which will turn that box white. Repeat this process for each of the objects in the image. Whichever bounding box is red is the bounding box you are modifying. Here is an example of what this will look like:
 
-Insert Image 14 
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image5.png)   
 
 8. Once you have completed these steps for your first image, this process needs to be repeated for all of the training images!
 
