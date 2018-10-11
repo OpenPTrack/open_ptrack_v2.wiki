@@ -26,7 +26,7 @@ If you have not yet installed docker and nvidia-docker 2 and nvidia-384 execute 
 
 After successfully executing `setup_host`, reboot your system. After rebooting your system test nvidia-docker 2 by running
 
-`sudo docker run --runtime=nvidia --rm nvidia/cuda nvidia-smi`
+`sudo docker run --runtime=nvidia --rm nvidia/cuda:8.0-devel nvidia-smi`
 
 You should see an output similar to this:
 
