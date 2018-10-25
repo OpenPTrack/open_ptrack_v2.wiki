@@ -33,7 +33,60 @@ Having [created your image set](https://github.com/OpenPTrack/open_ptrack_v2/wik
 **Note:** ‘Backup’ denotes where your training weights will be saved.       
 **Note 2:**  ‘Classes’ denotes how many unique objects you annotated in VOTT (e.x. how many objects you will be tracking in OPT)
              
+  3a. The ‘train’, ‘valid’, and ‘names’ should all have the correct file paths for where the called files are currently stored on your machine. For example, if I moved my train.txt and test.txt files and they are currently in my documents folder, the obj.data file would need to look like this:
 
-.  
+        classes = 6
+        train  = documents/train.txt
+        valid  = documents/test.txt
+        names = data/obj.names
+        backup = backup/
+
+4. After you have your obj.data file correctly setup, the yolo-obj.cfg file also needs to be configured. There are two lines that MUST be updated:
+#### In Line 244:
+
+   classes=6
+
+The classes number need to match the classes referenced in your obj.data file. For example, if your obj.data file has ‘classes=10’ then  in your yolo-obj.cfg line 244 much be ‘classes=10’. 
+
+#### In Line 237:
+
+filters=55
+
+The number of filters you need is dependent on the number of classes you have in your obj.data file. For YOLOv3 the number of classes is determined by:
+
+(classes+5)*9
+
+So, in our example that has 6 classes this would look like:
+
+(6+5)*9 
+
+filers=99
+
+If you are using YOLOv2, the filter equation is:
+
+(classes+5)*5
+Using the example of 6 classes again, for YOLOv2 this would look like:
+
+(5+5)*5
+
+filters=50
+
+Lastly, at the top of the yolo-obj.cfg file, lines 2 -3:
+
+batch=64
+subdivisions=8
+
+These specifications can be changed depending on your GPU, but we have found these parameters to be reliable.
+
+5. Once you have confirmed that all of your configuration files are correct, and you have all of your annotated images and their associated txt files you can start the training process. First, in your terminal navigate to your darknet folder. Then, using this command you can start your YOLO training process:
+
+      `./darknet detector train cfg/obj.data cfg/yolo-obj.cfg darknet19_448.conv.23`
+
+If you have multiple GPUs you can utilize them with a GPU flag:
+      ./darknet detector train cfg/obj.data cfg/yolo-obj.cfg darknet19_448.conv.23 -gpus 0,1
+
+
+
+
 
 
