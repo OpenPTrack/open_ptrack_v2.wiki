@@ -73,7 +73,7 @@ filters=50
 
 Lastly, at the top of the yolo-obj.cfg file, lines 2 -3:
 
-batch=64
+batch=64    
 subdivisions=8
 
 These specifications can be changed depending on your GPU, but we have found these parameters to be reliable.
