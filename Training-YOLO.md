@@ -83,7 +83,23 @@ These specifications can be changed depending on your GPU, but we have found the
       `./darknet detector train cfg/obj.data cfg/yolo-obj.cfg darknet19_448.conv.23`
 
 If you have multiple GPUs you can utilize them with a GPU flag:
-      ./darknet detector train cfg/obj.data cfg/yolo-obj.cfg darknet19_448.conv.23 -gpus 0,1
+
+`./darknet detector train cfg/obj.data cfg/yolo-obj.cfg darknet19_448.conv.23 -gpus 0,1`
+
+If everything is working properly you should see an output that looks similar to this:
+
+      Region Avg IOU: 0.375718, Class: 0.753696, Obj: 0.342988, No Obj: 0.005908, Avg Recall: 0.348485,  count: 66
+      Region Avg IOU: 0.343607, Class: 0.693750, Obj: 0.322397, No Obj: 0.006142, Avg Recall: 0.258065,  count: 62
+      Region Avg IOU: 0.298240, Class: 0.689890, Obj: 0.287116, No Obj: 0.004695, Avg Recall: 0.216667,  count: 60
+      Region Avg IOU: 0.331550, Class: 0.700530, Obj: 0.380471, No Obj: 0.005534, Avg Recall: 0.288136,  count: 59
+      Region Avg IOU: 0.353906, Class: 0.696325, Obj: 0.351220, No Obj: 0.006410, Avg Recall: 0.264706,  count: 68
+      Region Avg IOU: 0.310978, Class: 0.614763, Obj: 0.302438, No Obj: 0.005876, Avg Recall: 0.244444,  count: 45
+      Region Avg IOU: 0.249523, Class: 0.605193, Obj: 0.239432, No Obj: 0.004275, Avg Recall: 0.222222,  count: 63
+      Region Avg IOU: 0.269377, Class: 0.585005, Obj: 0.280750, No Obj: 0.005019, Avg Recall: 0.203704,  count: 54
+      Region Avg IOU: 0.287806, Class: 0.633498, Obj: 0.243028, No Obj: 0.004850, Avg Recall: 0.264706,  count: 68
+      Region Avg IOU: 0.309383, Class: 0.621976, Obj: 0.273004, No Obj: 0.005589, Avg Recall: 0.283333,  count: 60
+      Syncing... Done!
+      1320: 8.373757, 8.212132 avg, 0.002000 rate, 2.172083 seconds, 158400 images
 
 
 
