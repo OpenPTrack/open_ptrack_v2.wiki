@@ -88,8 +88,8 @@ To stop the container run: `./run_multi_camera -s`
 in order to run the script from any directory please use the following:
 ```
 sudo ln -s /home/$USER/open_ptrack_docker_config/single_camera_tracking/run_single_camera /usr/local/bin/run_single_camera
-sudo ln -s /home/$USER/open_ptrack_docker_config/multi_camera_tracking/run_multi_camera /usr/local/bin/run_multi_camera```
-
+sudo ln -s /home/$USER/open_ptrack_docker_config/multi_camera_tracking/run_multi_camera /usr/local/bin/run_multi_camera
+```
 Once your container is running, follow Time Synchronization on the wiki [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization) and then continue with the rest of the calibration.
 
 ## Deployment
