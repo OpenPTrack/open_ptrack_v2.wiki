@@ -110,7 +110,31 @@ It normally takes a day or more for the training to complete. Once it is complet
 
 ### On Each Node
 
-      `export OPT_OBJECT_TRAINING="iStep-CH-180219A"
+**Files Required**
+- yolo-obj.cfg
+- Obj.data
+- Obj.names
+- final-yolo-obj.weights
+
+**Note:** All of the file names need to be the same. For example, when preparing to upload the files to OpenPTrack this is what the files could look like:
+
+- OPT-YOLO-example**-test.cfg***
+- OPT-YOLO-example.data
+- OPT-YOLO-example.names
+- OPT-YOLO-example.weights
+
+* the .cfg file requires the suffix **-test**
+
+Then, the files need to be placed in these directories:
+
+      darknet_opt/cfg/iStep-CH-180219A-test.cfg
+      darknet_opt/data/iStep-CH-180219A.names
+      darknet_opt/cfg/iStep-CH-180219A.data
+      darknet_opt/iStep-CH-180219A.weights
+
+Once all of the files are named properly, and they are placed in the correct directory on each node, then run the command:
+
+      `export OPT_OBJECT_TRAINING="<YOLO File Names>"
 
 
 
