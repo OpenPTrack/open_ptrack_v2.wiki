@@ -46,35 +46,36 @@ Having [created your image set](https://github.com/OpenPTrack/open_ptrack_v2/wik
 
    classes=6
 
-The classes number need to match the classes referenced in your obj.data file. For example, if your obj.data file has ‘classes=10’ then  in your yolo-obj.cfg line 244 much be ‘classes=10’. 
+The classes number need to match the classes referenced in your obj.data file. For example, if your obj.data file has ‘classes=10’ then in your yolo-obj.cfg line 244 much be ‘classes=10’. 
 
 #### In Line 237:
 
-filters=55
+   filters=55
 
 The number of filters you need is dependent on the number of classes you have in your obj.data file. For YOLOv3 the number of classes is determined by:
 
-(classes+5)*9
+   (classes+5)*9
 
 So, in our example that has 6 classes this would look like:
 
-(6+5)*9 
+   (6+5)*9 
 
-filers=99
+   filers=99
 
 If you are using YOLOv2, the filter equation is:
 
-(classes+5)*5
+   (classes+5)*5
+
 Using the example of 6 classes again, for YOLOv2 this would look like:
 
-(5+5)*5
+   (5+5)*5
 
-filters=50
+   filters=50
 
 Lastly, at the top of the yolo-obj.cfg file, lines 2 -3:
 
-batch=64    
-subdivisions=8
+   batch=64    
+   subdivisions=8
 
 These specifications can be changed depending on your GPU, but we have found these parameters to be reliable.
 
