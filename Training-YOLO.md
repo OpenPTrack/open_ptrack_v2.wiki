@@ -148,7 +148,7 @@ To see the current training set (will be blank for default)
 
       export | grep OPT_OBJECT_TRAINING
 
-## YOLO Tracking Settings & Testing
+## YOLO Tracking Settings & Testing on Pre-Recorded Video
 
 With your YOLO weights loaded into OpenPTrack you can test your object training on a new video that was not used for training, but includes the objects you trained YOLO with this command:
 
@@ -156,6 +156,24 @@ With your YOLO weights loaded into OpenPTrack you can test your object training 
 
 The ‘-thresh 0.6’ flag can be made higher or lower depending on your use-case.
 
+## OpenPTrack Testing
+
+1. Start OpenPTrack object tracking
+2. Next, run:
+
+      rosrun rqt_reconfigure rqt_reconfigure
+
+3. Then, once the real-time configuration screen appears we suggest you test these settings (they have worked well for us in our testing)
+
+- For each detection node, these parameters should be written to file, and updated on Github (I think):
+      ObjectThresh: .7
+      ObjectIdentifier_Thresh: .5
+      ObjectMedian_Factor: .1
+      motion_weight .1
+- For the object tracker, these parameters should be written to file, and update on Github:
+      Acceleration_variance: 100.0
+      Position_variance_weight: 30
+      Detector_likelyhood = true
 
 
 
