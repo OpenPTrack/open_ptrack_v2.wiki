@@ -104,13 +104,20 @@ If everything is working properly you should see an output that looks similar to
 
 It normally takes a day or more for the training to complete. Once it is complete, in your backup folder you will find a file named ‘final-yolo-obj.weights’.
 
+## Import your training files into OpenPTrack:
+
+
+
+
+## YOLO Tracking Settings
+
 With this file you can test your object training on a new video that was not used for training, but includes the objects you trained YOLO with this command:
 
 `./darknet detector demo cfg/obj.data cfgyolo-obj.cfg backup/yolo-obj_final.weights data/<video you created for testing> -thresh 0.6`
 
 The ‘-thresh 0.6’ flag can be made higher or lower depending on your use-case.
 
-Lastly, you will need to import your training files into OpenPTrack
+
 
 
 
