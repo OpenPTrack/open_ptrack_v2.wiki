@@ -123,7 +123,7 @@ It normally takes a day or more for the training to complete. Once it is complet
 - OPT-YOLO-example.names
 - OPT-YOLO-example.weights
 
-* the .cfg file requires the suffix **-test**
+*The .cfg file requires the suffix **-test**
 
 Then, the files need to be placed in these directories:
 
