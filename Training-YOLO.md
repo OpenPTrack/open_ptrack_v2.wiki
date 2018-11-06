@@ -166,6 +166,7 @@ The ‘-thresh 0.6’ flag can be made higher or lower depending on your use-cas
 3. Then, once the real-time configuration screen appears we suggest you test these settings (they have worked well for us in our testing)
 
 - For each detection node, these parameters should be written to file, and updated on Github (I think):
+      
       ObjectThresh: .7
 
       ObjectIdentifier_Thresh: .5
@@ -175,13 +176,14 @@ The ‘-thresh 0.6’ flag can be made higher or lower depending on your use-cas
       motion_weight .1
 
 - For the object tracker, these parameters should be written to file, and update on Github:
+
       Acceleration_variance: 100.0
+
       Position_variance_weight: 30
+
       Detector_likelyhood = true
 
-
-
-
+These settings may need to be reconfigured per your specific OpenPTrack environmental variables, installation, or objects.
 
 
 
