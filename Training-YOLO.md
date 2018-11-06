@@ -106,7 +106,10 @@ It normally takes a day or more for the training to complete. Once it is complet
 
 ## Import your training files into OpenPTrack
 
-**Run csshx or terminator to issue the same commands simultaneously.**
+*Run csshx or terminator to issue the same commands simultaneously.*
+
+### On Each Node
+
 
 
 ## YOLO Tracking Settings
