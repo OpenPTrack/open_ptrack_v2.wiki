@@ -167,9 +167,13 @@ The ‘-thresh 0.6’ flag can be made higher or lower depending on your use-cas
 
 - For each detection node, these parameters should be written to file, and updated on Github (I think):
       ObjectThresh: .7
+
       ObjectIdentifier_Thresh: .5
+
       ObjectMedian_Factor: .1
+
       motion_weight .1
+
 - For the object tracker, these parameters should be written to file, and update on Github:
       Acceleration_variance: 100.0
       Position_variance_weight: 30
