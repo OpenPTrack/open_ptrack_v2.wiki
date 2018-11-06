@@ -1,6 +1,6 @@
 Having [created your image set](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Creating-an-Object-Training-Image-Set) and [annotated](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Labeling-Objects-Within-Your-Image-Set) it, the next step is to train YOLO. This page guides you through the process.
 
-### Things Needed
+###  VOTT Files Requiered
 * Train.txt
 * Test.txt
 * Obj.data
