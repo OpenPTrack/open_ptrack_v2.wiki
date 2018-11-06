@@ -132,21 +132,21 @@ Then, the files need to be placed in these directories:
       darknet_opt/cfg/OPT-YOLO-example.data
       darknet_opt/OPT-YOLO-example.weights
 
-Once all of the files are named properly, and they are placed in the correct directory on each node, then run the command:
+Once all of the files are named properly, and they are placed in the correct directory on each node, run the command:
 
-      `export OPT_OBJECT_TRAINING="<YOLO File Names>"
+      export OPT_OBJECT_TRAINING="<YOLO File Names>"
 
 In the example above this command would be:
 
-      `export OPT_OBJECT_TRAINING="OPT-YOLO-example"
+      export OPT_OBJECT_TRAINING="OPT-YOLO-example"
 
 To use the default YOLO weights (COCO) run
 
-      `unset OPT_OBJECT_TRAINING
+      unset OPT_OBJECT_TRAINING
 
 To see the current training set (will be blank for default)
 
-      `export | grep OPT_OBJECT_TRAINING
+      export | grep OPT_OBJECT_TRAINING
 
 ## YOLO Tracking Settings
 
