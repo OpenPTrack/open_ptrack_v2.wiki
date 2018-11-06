@@ -104,9 +104,9 @@ If everything is working properly you should see an output that looks similar to
 
 It normally takes a day or more for the training to complete. Once it is complete, in your backup folder you will find a file named ‘final-yolo-obj.weights’.
 
-## Import your training files into OpenPTrack:
+## Import your training files into OpenPTrack
 
-
+**Run csshx or terminator to issue the same commands simultaneously.**
 
 
 ## YOLO Tracking Settings
