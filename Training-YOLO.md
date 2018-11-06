@@ -123,14 +123,14 @@ It normally takes a day or more for the training to complete. Once it is complet
 - OPT-YOLO-example.names
 - OPT-YOLO-example.weights
 
-* the .cfg file requires the suffix **-test**
+* the .cfg file requires the suffix **-test** *
 
 Then, the files need to be placed in these directories:
 
-      darknet_opt/cfg/iStep-CH-180219A-test.cfg
-      darknet_opt/data/iStep-CH-180219A.names
-      darknet_opt/cfg/iStep-CH-180219A.data
-      darknet_opt/iStep-CH-180219A.weights
+      darknet_opt/cfg/OPT-YOLO-example.cfg
+      darknet_opt/data/OPT-YOLO-example.names
+      darknet_opt/cfg/OPT-YOLO-example.data
+      darknet_opt/OPT-YOLO-example.weights
 
 Once all of the files are named properly, and they are placed in the correct directory on each node, then run the command:
 
