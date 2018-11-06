@@ -132,11 +132,11 @@ Then, the files need to be placed in these directories:
       darknet_opt/cfg/OPT-YOLO-example.data
       darknet_opt/OPT-YOLO-example.weights
 
-Once all of the files are named properly, and they are placed in the correct directory on each node, run the command:
+Once all of the files are named properly, and they are placed in the correct directory on each node, run the command
 
       export OPT_OBJECT_TRAINING="<YOLO File Names>"
 
-In the example above this command would be:
+In the example above this command would be
 
       export OPT_OBJECT_TRAINING="OPT-YOLO-example"
 
@@ -148,11 +148,11 @@ To see the current training set (will be blank for default)
 
       export | grep OPT_OBJECT_TRAINING
 
-## YOLO Tracking Settings
+## YOLO Tracking Settings & Testing
 
-With this file you can test your object training on a new video that was not used for training, but includes the objects you trained YOLO with this command:
+With your YOLO weights loaded into OpenPTrack you can test your object training on a new video that was not used for training, but includes the objects you trained YOLO with this command:
 
-`./darknet detector demo cfg/obj.data cfgyolo-obj.cfg backup/yolo-obj_final.weights data/<video you created for testing> -thresh 0.6`
+      ./darknet detector demo cfg/obj.data cfgyolo-obj.cfg backup/yolo-obj_final.weights data/<video you created for testing> -thresh 0.6`
 
 The ‘-thresh 0.6’ flag can be made higher or lower depending on your use-case.
 
