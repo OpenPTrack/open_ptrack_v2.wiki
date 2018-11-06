@@ -118,7 +118,7 @@ It normally takes a day or more for the training to complete. Once it is complet
 
 **Note:** All of the file names need to be the same. For example, when preparing to upload the files to OpenPTrack this is what the files could look like:
 
-- OPT-YOLO-example**-test.cfg***
+- OPT-YOLO-example **-test.cfg***
 - OPT-YOLO-example.data
 - OPT-YOLO-example.names
 - OPT-YOLO-example.weights
