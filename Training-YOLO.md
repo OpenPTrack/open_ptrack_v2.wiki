@@ -110,6 +110,8 @@ It normally takes a day or more for the training to complete. Once it is complet
 
 ### On Each Node
 
+      `export OPT_OBJECT_TRAINING="iStep-CH-180219A"
+
 
 
 ## YOLO Tracking Settings
