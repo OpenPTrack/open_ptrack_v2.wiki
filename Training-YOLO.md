@@ -118,7 +118,7 @@ It normally takes a day or more for the training to complete. Once it is complet
 
 **Note:** All of the file names need to be the same. For example, when preparing to upload the files to OpenPTrack this is what the files could look like:
 
-- OPT-YOLO-example **-test.cfg***
+- OPT-YOLO-example-test.cfg*
 - OPT-YOLO-example.data
 - OPT-YOLO-example.names
 - OPT-YOLO-example.weights
@@ -136,7 +136,17 @@ Once all of the files are named properly, and they are placed in the correct dir
 
       `export OPT_OBJECT_TRAINING="<YOLO File Names>"
 
+In the example above this command would be:
 
+      `export OPT_OBJECT_TRAINING="OPT-YOLO-example"
+
+To use the default YOLO weights (COCO) run
+
+      `unset OPT_OBJECT_TRAINING
+
+To see the current training set (will be blank for default)
+
+      `export | grep OPT_OBJECT_TRAINING
 
 ## YOLO Tracking Settings
 
