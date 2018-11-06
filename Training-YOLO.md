@@ -159,7 +159,7 @@ The ‘-thresh 0.6’ flag can be made higher or lower depending on your use-cas
 ## OpenPTrack Testing
 
 1. Start OpenPTrack object tracking
-2. Next, run:
+2. Next, run the real-time parameter reconfiguration:
 
       rosrun rqt_reconfigure rqt_reconfigure
 
@@ -185,6 +185,7 @@ The ‘-thresh 0.6’ flag can be made higher or lower depending on your use-cas
 
 These settings may need to be reconfigured per your specific OpenPTrack environmental variables, installation, or objects.
 
+**Note:** Remember, any changes you make in the real-time parameter reconfiguation screen willl **NOT** be saved to file. You need to **MANUALLY** write these changes to their corresponding files.
 
 
 
