@@ -44,7 +44,9 @@ Having [created your image set](https://github.com/OpenPTrack/open_ptrack_v2/wik
 4. After you have your obj.data file correctly setup, the yolo-obj.cfg file also needs to be configured. There are two lines that MUST be updated:
 #### In Line 244:
 
+
    classes=6
+
 
 The classes number need to match the classes referenced in your obj.data file. For example, if your obj.data file has ‘classes=10’ then in your yolo-obj.cfg line 244 much be ‘classes=10’. 
 
