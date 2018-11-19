@@ -75,7 +75,7 @@ To stop the container run: `./run_single_camera -s`
 cd ~/open_ptrack_docker_config/multi_camera_tracking
 ```
 
-Edit ros_network.config inside multi_camera_tracking to match your system network configuration and then run:
+Edit ros_network.env inside multi_camera_tracking to match your system network configuration and then run:
 
 ```
 chmod +x run_multi_camera
