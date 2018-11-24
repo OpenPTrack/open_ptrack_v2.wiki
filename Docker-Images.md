@@ -2,7 +2,7 @@ The following instructions will get you a copy of OpenPTrack running using Docke
 
 ## Prerequisites
 
-Please see [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware). 
+Please see [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware). You need at least 30 GB of space on each machine to run the Docker installation. If you have an existing OpenPTrack Installation and need a Docker installation; it is possible to install set up a Docker installation and run it in parallel with your current installation. 
 
 Docker, nvidia-384, nvidia-docker 2 are required to use Open_PTrack docker images and this page guides you through the installation process.
 
