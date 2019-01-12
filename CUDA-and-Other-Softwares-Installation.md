@@ -48,7 +48,7 @@ This is an open source driver for Kinect V2. To install do the following:
      cd workspace 
      git clone https://github.com/openptrack/libfreenect2
      cd libfreenect2
-     git checkout 1604
+     git checkout 1606
      cd depends/
      sudo apt-get install -y git cmake cmake-curses-gui libxmu-dev libxi-dev libgl1-mesa-dev dos2unix xorg-dev libglu1-mesa-dev libtool automake libudev-dev libgtk2.0-dev pkg-config libjpeg-turbo8-dev libturbojpeg libglewmx-dev
      ./install_ubuntu.sh
@@ -72,7 +72,7 @@ This allows ROS to work with the Kinect V2. To install do the following:
      cd /home/$USER/workspace/ros/src
      git clone https://github.com/openptrack/iai_kinect2
      cd iai_kinect2
-     git checkout 1604
+     git checkout 1607
 
 
 ## ceres_solver
