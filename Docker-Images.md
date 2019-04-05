@@ -52,7 +52,7 @@ You should see an output similar to this:
 This step is not required to run OpenPtrack as pre-built images are already available. If however you want to build the images yourself, the information is available [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manually-Building-Docker-Images-(Optional)).
 
 ## Running containers
-After installing the [prerequisites](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#prerequisites), simply start a single_camera_tracking or multi_camera_tracking container depending on your need. 
+After installing the [prerequisites](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#prerequisites), simply start a single_camera_tracking or multi_camera_tracking container depending on your need. The single_camera_tracking container allows you to test OpenPTrack using just a single camera while the multi_camera_tracking container is the way to go if you have more than one camera working together in a network.
  
 ### single_camera_tracking 
 
@@ -66,6 +66,8 @@ chmod +x run_single_camera
 To remove the container run : `./run_single_camera -r`
 
 To stop the container run: `./run_single_camera -s`
+
+
 
 ### multi_camera_tracking 
 
