@@ -67,6 +67,8 @@ To remove the container run : `./run_single_camera -r`
 
 To stop the container run: `./run_single_camera -s`
 
+Once the single camera tracking container is running you can move on to [intrinsic calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Intrinsic-Calibration); or jump directly into [person tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Single-Camera), [pose annotation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Single-Camera) or [object tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Single-Camera)
+
 
 
 ### multi_camera_tracking 
@@ -87,7 +89,7 @@ To remove the container run : `./run_multi_camera -r`
 
 To stop the container run: `./run_multi_camera -s`
  
-in order to run the script from any directory please use the following:
+In order to run the script from any directory please use the following:
 ```
 sudo ln -s /home/$USER/open_ptrack_docker_config/single_camera_tracking/run_single_camera /usr/local/bin/run_single_camera
 sudo ln -s /home/$USER/open_ptrack_docker_config/multi_camera_tracking/run_multi_camera /usr/local/bin/run_multi_camera
