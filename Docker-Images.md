@@ -67,7 +67,7 @@ To remove the container run : `./run_single_camera -r`
 
 To stop the container run: `./run_single_camera -s`
 
-Once the single camera tracking container is running you can move on to [intrinsic calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Intrinsic-Calibration); or jump directly into [person tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Single-Camera), [pose annotation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Single-Camera) or [object tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Single-Camera)
+Once the single camera tracking container is running you can move on to [intrinsic calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Intrinsic-Calibration); or jump directly into [person tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Single-Camera), [pose annotation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Single-Camera) or [object tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Single-Camera) if intrinsic calibration is not needed. 
 
 
 
