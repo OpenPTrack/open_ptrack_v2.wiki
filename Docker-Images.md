@@ -93,4 +93,4 @@ sudo ln -s /home/$USER/open_ptrack_docker_config/multi_camera_tracking/run_multi
 Once your container is running, follow Time Synchronization on the wiki [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization) and then continue with the rest of the calibration.
 
 ## Deployment
-To create a new terminal for a running container for example during calibration or multi camera tracking or face recognition, simply open a new terminal and follow the same procedure as above. 
+To create a new terminal for a running container for example during [calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration) or multi camera tracking or [face recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition), simply open a new terminal and follow the same procedure as above. 
