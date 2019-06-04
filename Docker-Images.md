@@ -1,4 +1,4 @@
-The following instructions will get you a copy of OpenPTrack running using Docker. 
+The following instructions will get you a copy of OpenPTrack running using Docker. If you have chosen to use the Manual Build & Installation, you do not need to use Docker. 
 
 ## Prerequisites
 
