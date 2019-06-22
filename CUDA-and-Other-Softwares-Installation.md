@@ -53,7 +53,7 @@ This is an open source driver for Kinect V2. To install do the following:
      sudo apt-get install -y git cmake cmake-curses-gui libxmu-dev libxi-dev libgl1-mesa-dev dos2unix xorg-dev libglu1-mesa-dev libtool automake libudev-dev libgtk2.0-dev pkg-config libjpeg-turbo8-dev libturbojpeg libglewmx-dev
      ./install_ubuntu.sh
      sudo ln -f -s /usr/lib/x86_64-linux-gnu/libturbojpeg.so.0.1.0 /usr/lib/x86_64-linux-gnu/libturbojpeg.so
-     cd ../examples/protonect/
+     cd ..
      mkdir build && cd build
      cmake ..
      make
