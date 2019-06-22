@@ -30,7 +30,7 @@ In the By Topic Tab, scroll down and look for the header **tracker** and the sub
 
 ![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/Screenshot%20from%202017-09-26%2021-51-39.png?raw=true)
 
-### Object/Props History (/tracker/object_history ) [this is the line that shows were an object was]
+### Object/Props History (/tracker/object_history ) [this is the line that shows where an object was]
 
 In the By Topic Tab, scroll down and look for the header **tracker** and the sub-group **object_history**. Now select the PointCloud2 under this header. Lastly select Okay to add this topic to Rviz:
 
