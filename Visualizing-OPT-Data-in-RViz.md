@@ -70,6 +70,10 @@ I made a mistake, and did not take the correct screenshot for this, but if you h
 * **/recognizer/markers** - Recognized poses
 * Pose id? 
 
+By default all skeletons are shown, including both raw and fused. It is possible to select whatever preferred views (for example fused/smooth). To do this select only the *_valid namespaces under the topic by unchecking the rest. An image is shown below:
+
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/Selecting%20Preferred%20Pose%20Namespaces%20During%20Visualization.png)
+
 # Visualizing Detections (per-camera)
 Eventually should be part of the section above on person tracking
 1. Select: Add (bottom left of Rviz)
