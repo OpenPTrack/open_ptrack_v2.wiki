@@ -4,11 +4,11 @@ RGB-D Imagers currently supported:
 
 * [Mesa SwissRanger 4500](http://hptg.com/industrial/)
 * [Kinect V2](http://support.xbox.com/en-US/browse/xbox-one/kinect?icid=furl_xboxone-kinect)
-* [ZED Stereo Camera](https://www.stereolabs.com)
 
 Ongoing Development:
 
 * [Intel RealSense](https://www.intelrealsense.com/)
+* [ZED Stereo Camera](https://www.stereolabs.com)
 
 Legacy:
 * [Kinect V1](https://support.xbox.com/en-US/browse/xbox-360/accessories/Kinect) (XBOX, not Kinect for Windows)
