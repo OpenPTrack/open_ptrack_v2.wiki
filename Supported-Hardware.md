@@ -6,6 +6,10 @@ RGB-D Imagers currently supported:
 * [Kinect V2](http://support.xbox.com/en-US/browse/xbox-one/kinect?icid=furl_xboxone-kinect)
 * [ZED Stereo Camera](https://www.stereolabs.com)
 
+Ongoing Development:
+
+* [Intel RealSense](https://www.intelrealsense.com/)
+
 Legacy:
 * [Kinect V1](https://support.xbox.com/en-US/browse/xbox-360/accessories/Kinect) (XBOX, not Kinect for Windows)
 * [Stereo Camera](https://www.ptgrey.com/blackfly-usb3-vision-cameras) (Point Grey Blackfly - USB or IP) 
@@ -27,5 +31,11 @@ The [Deployment Guide](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Deploym
 
 ### Supported OS
 
+Currently Supported:
+
 * Person and object detection and tracking & pose annotation hosts: Ubuntu 16.04. 
 * Consumers: Any platform that can receive UDP datagrams.
+
+Ongoing Development:
+
+* Person and object detection and tracking & pose annotation hosts: Ubuntu 18.04.
