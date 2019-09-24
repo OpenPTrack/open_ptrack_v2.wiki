@@ -12,7 +12,7 @@ If your installation is temporary, using the [Manfrotto 1004BAC](https://www.man
 
 **Permanent Installation:**
 
-For permanent installations, using camera mounts with integrated ball heads will provide the most flexibility for modifying the sensor’s FOV after installation, such as the [Manfrotto 356](http://www.manfrotto.com/wall-mount-camera-support).
+For permanent installations, using camera mounts with integrated ball heads will provide the most flexibility for modifying the sensor’s FOV after installation, such as the [Manfrotto 356](https://www.manfrotto.com/global/wall-mount-camera-support-356/).
  
 **Kinect Wall-mounted:**
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Kinect_wall_mount.jpg?raw=true)
