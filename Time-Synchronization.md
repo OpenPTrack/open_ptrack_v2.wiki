@@ -270,7 +270,7 @@ Peers should display the following or similar:
 
 ## Configuration 2 Verification
 
-One the server machine, run:
+On the server machine, run:
 
     ntpq -p
 
