@@ -80,7 +80,7 @@ After a successful calibration, the calibration file created is `opt_calibration
 
 **N.B.:** In order to avoid singularities in the automatic estimation of checkerboard orientation, use a checkerboard with an even number of squares in one direction and an odd number of squares in the other direction. The more numerous and bigger the squares, the better the calibration.
 
-## Single Kinect v2 (Intrinsic Calibration)
+## Single Kinect v2 (Intrinsic Calibration) Method 1
 
 This section describes how to calibrate a single Kinect v2 intrinsically. The information will be used by the OpenPTrack master to determine distortion of this Kinect v2, and this should be done to each Kinect v2 in your OpenPTrack network.
 
@@ -171,3 +171,28 @@ And change the Topic to:
      /kinect2_head/depth_lowres/points
 
 Now, the color data and the depth points (the point cloud) should be aligned. If they are not, your intrinsic calibration was **not** successful, and it will need to be redone.  
+
+
+
+## Single Kinect v2 (Intrinsic Calibration) Method 2
+If method 1 above does not work for you (maybe some errors are popping up and you cannot continue), please use the following steps adapted from [here](https://github.com/code-iai/iai_kinect2/tree/master/kinect2_calibration#calibrating-the-kinect-one):
+
+1. Create a temporary folder for your images: `mkdir ~/tmp`
+2. In a terminal, run `roslaunch kinect2_bridge kinect2_bridge.launch publish_frame:=true sensor_name:=kinect2`
+3. In a new terminal, capture color images: `rosrun kinect2_calibration kinect2_calibration chess6x5x0.12 record color -path ~/tmp/`, where you should change the values of chess to reflect the dimensions of your checkerboard
+4. Hit the space bar to capture a frame.  Move the checkerboard to different positions, angles, and distances from the sensor, ensuring that the checkerboard is correctly detected. The checkerboard is being detected correctly when different colored lines overlay the checkerboard's image. Keep capturing new frames/angles with space bar.
+4. Calibrate the intrinsics: `rosrun kinect2_calibration kinect2_calibration chess6x5x0.12 calibrate color -path ~/tmp/`
+5. Capture ir images: `rosrun kinect2_calibration kinect2_calibration chess6x5x0.12 record ir -path ~/tmp/`
+6.  Repeat step 4 to capture ir frames.
+7. Calibrate the intrinsics: `rosrun kinect2_calibration kinect2_calibration chess6x5x0.12 calibrate ir -path ~/tmp/`
+8. Capture synchronized images: `rosrun kinect2_calibration kinect2_calibration chess6x5x0.12 record sync -path ~/tmp/`
+9. Repeat step 4 to capture synchronized frames.  
+10. Calibrate the intrinsics: `rosrun kinect2_calibration kinect2_calibration chess6x5x0.12 calibrate sync -path ~/tmp/`
+11. Create a folder to save your data:
+`roscd kinect2_bridge`
+`mkdir -p data/<serial>`
+where the serial number is found as is described in step 14 of the intrinsic calibration page.
+12. cd into your newly made directory: `cd data/<serial>`
+13. Copy the files from your tmp folder into this newly created folder: ` cp ~/tmp/calib_color.yaml ~/tmp/calib_ir.yaml ~/tmp/calib_pose.yaml .`
+
+Your intrinsic calibration is completed!.
