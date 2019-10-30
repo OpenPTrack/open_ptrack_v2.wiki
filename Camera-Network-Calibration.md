@@ -122,13 +122,13 @@ After performing multi-imager calibration with the checkerboard as described abo
 
 This procedure requires one person to move throughout the entire area where tracking is to be performed.
 
-In particular, in every PC attached to a sensor, the previously-saved launch file `detection_node_<sensor_id>.launch` should be run as follows:
-
-    roslaunch detection detection_node_<sensor_id>.launch
-
-Then, in the master PC, run:
+In the master PC, run:
 
     roslaunch opt_calibration opt_calibration_refinement.launch
+
+Then, in every PC attached to a sensor, the previously-saved launch file `detection_node_<sensor_id>.launch` should be run as follows:
+
+    roslaunch detection detection_node_<sensor_id>.launch
 
 At this point, it is requested that one person (**only one!**) move throughout the tracking area, performing different trajectories. People detections should appear in the visualizer. 
 
