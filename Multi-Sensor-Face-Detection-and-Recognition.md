@@ -14,4 +14,4 @@ For a Multi-Sensor configuration, take the following steps to get face detection
 
    `rosrun recognition recognition_visualization_node.py`
 
-![](https://github.com/OpenPTrack/open_ptrack_v2/blob/docker/images/image.png)
+![](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/image.png)
