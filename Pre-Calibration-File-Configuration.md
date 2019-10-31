@@ -43,30 +43,41 @@ Multi-sensor calibration is performed by running a calibration node in the maste
 
 First, make that file. 
 
-Below is a `camera_network.yaml` file for a network composed of two PCs with two sensors each:
+Below is a `camera_network.yaml` file for a network composed of three PCs. The first has 2 Kinect v2s, the second has a Zed, and the third a RealSense:
 
 ```
+enable_people_tracking: true
+enable_pose: true
+enable_object: true
 # Camera network parameters
 network:
-  - pc: "PC1-Example"
-    sensors:
-      - type: kinect1
-        id: "Kinect_Left"
-        serial: "A00364820345039A"
-      - type: kinect1
-        id: "Kinect_Right"
-        serial: "A00345482325021B"
-  - pc: "PC1-Example"
+  - pc: "PC1"
     sensors:
       - type: kinect2
-        id: "Kinect_PC2"
-      - type: sr4500
-        id: "SwissRanger"
-        ip: "192.168.1.42"
-      - type: stereo_pg
-        id: "blackfly_stereo"
-        serial_left: "13310958"
-        serial_right: "13310959"
+        id: "kinect01"
+        serial: "012345678901"
+        people_detector: hog
+      - type: kinect2
+        id: "kinect02"
+        serial: "012345678902"
+        people_detector: hog
+  - pc: "PC2"
+    sensors:
+      - type: zed
+        id: "zed01"
+        people_detector: yolo
+  - pc: "PC3"
+    sensors:
+      - type: realsense
+        id: "realsense01"
+        people_detector: hog
+
+# Checkerboard parameters
+checkerboard:
+  rows: 6
+  cols: 5
+  cell_width: 0.115
+  cell_height: 0.115
 ```
 
 **N.B.:** Pay particular attention to the leading spaces. Do not use Tab.
@@ -82,12 +93,11 @@ needs to match the `.bashrc`:
 A PC is added to the network with the parameter `pc: "<ROS_PC_NAME>"` preceded by a minus that indicates that it belongs to a list (see yaml documentation above).
 
 Then, for each PC, the list of the connected sensors is added with the parameter sensors.
-For each sensor, two to four parameters can be defined:
-* `type` (mandatory) defines the type of the sensor. It must be `kinect1` for the 1st Kinect version, `kinect2` for the 2nd Kinect version, `sr4500` for Swiss Rangers SR4500, and `stereo_pg` for custom stereo pairs composed of Point Grey cameras. 
+For each sensor, three to four parameters can be defined:
+* `type` (mandatory) defines the type of the sensor. It must be `kinect1` for the 1st Kinect version, `kinect2` for the 2nd Kinect version, `zed` for the Stereolabs Zed, and `realsense` for the Intel RealSense camera.
 * `id` (mandatory) is the unique name to identify the sensor in the network.
-* `serial` (optional, for Kinects only) defines the serial number of the Kinects to make them distinguishable in the same PC.
-* `ip` (mandatory, for SwissRangers only) is the local IP address of the SwissRanger (can be the same for each one if connected to different PCs).
-* `serial_left`, `serial_right` (optional, for stereo only) define the serial numbers of the left and right cameras of the stereo pair. The serials of the cameras attached to a PC can be retrieved with `rosrun pointgrey_camera_driver list_cameras`.
+* `serial` (optional, for Kinects only) defines the serial number of the Kinects to make them distinguishable in the same PC. Please see also `libfreenect2`'s [requirements for multiple kinects](https://github.com/OpenKinect/libfreenect2/blob/master/README.md#requirements-for-multiple-kinects). Omit if just one Kinect is connected to the machine in question.
+* `people_detector` (mandatory) Can be either `hog` for the HOG detector or `yolo` to use the yolo person detector. HOG is the default. Initial tests have found the `yolo` detector is necessary for quality tracking when using the Zed camera. 
 
 The parameters of the checkerboard used for calibration must also be added:
 
