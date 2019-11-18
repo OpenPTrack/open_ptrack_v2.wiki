@@ -4,7 +4,7 @@ The following instructions will get you a copy of OpenPTrack running using Docke
 
 ## Prerequisites
 
-Please see [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware). You need at least 30 GB of space on each machine to run the Docker installation. If you have an existing OpenPTrack Installation and need a Docker installation; it is possible to install set up a Docker installation and run it in parallel with your current installation. 
+Please see [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware). You need at least 30 GB of space on each machine to run the Docker installation. If you have an existing OpenPTrack Installation and need a Docker installation, it is possible to set up a Docker installation and run it in parallel with your current installation. 
 
 Docker, nvidia-384, nvidia-docker 2 are required to use Open_PTrack docker images and this page guides you through the installation process.
 
@@ -49,16 +49,19 @@ You should see an output similar to this:
 |=============================================================================|
 +-----------------------------------------------------------------------------+
 ```
+## Working with Docker
+This section provides a brief introduction to working with a Docker installation of OpenPTrack. For more detailed information, check out the [Docker documentation](https://docs.docker.com/).
 
-## Manually Building  Docker Images (Optional)
-This step is not required to run OpenPtrack as pre-built images are already available. If however you want to build the images yourself, the information is available [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manually-Building-Docker-Images-(Optional)).
+Inside the `open_ptrack_docker_config` directory, there are `single_camera_tracking` and `multi_camera_tracking` folders. You can navigate into the appropriate folder depending if you're running a single or multi camera system.
 
-## Running containers
-After installing the [prerequisites](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#prerequisites), simply start a single_camera_tracking or multi_camera_tracking container depending on your need. The single_camera_tracking container allows you to test OpenPTrack using just a single camera while the multi_camera_tracking container is the way to go if you have more than one camera working together in a network.
+### Containers
+After installing the [prerequisites](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#prerequisites),you can start a single_camera_tracking or multi_camera_tracking container depending on your need. The single_camera_tracking container allows you to test OpenPTrack using just a single camera while the multi_camera_tracking container is the way to go if you have more than one camera working together in a network.
+
+When you start a container (instructions below), directories will be linked between your host machine and the docker container. This means launch files created during the calibration file will be saved to your host machine. Changes to the OpenPTrack source code are _not_ saved to the host machine. 
+
+After running a container, they can be stopped and/or removed. It is generally fine to keep your OpenPTrack docker container running; it can be useful to stop containers that aren't in use if you are running several docker containers, and it is advised to remove old docker containers (i.e. after updating your OpenPTrack software, etc.)
  
-### single_camera_tracking 
-
-**Instructions:**
+#### single_camera_tracking 
 
 ```
 cd ~/open_ptrack_docker_config/single_camera_tracking
@@ -71,11 +74,9 @@ To stop the container run: `./run_single_camera -s`
 
 Once the single camera tracking container is running you can move on to [intrinsic calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Intrinsic-Calibration); or jump directly into [person tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Single-Camera), [pose annotation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pose-Single-Camera) or [object tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Object-Single-Camera) if intrinsic calibration is not needed. 
 
+**N.B** If you plan on running more than one single camera container on a single machine, you should edit the `container_name` in `run_single_camera` to be unique.
 
-
-### multi_camera_tracking 
-
-**Instructions:**
+#### multi_camera_tracking 
 
 ```
 cd ~/open_ptrack_docker_config/multi_camera_tracking
@@ -91,6 +92,8 @@ To remove the container run : `./run_multi_camera -r`
 
 To stop the container run: `./run_multi_camera -s`
  
+**N.B** If you plan on running more than one multi camera container on a single machine, you should edit the `container_name` in `run_multi_camera` to be unique
+
 In order to run the script from any directory please use the following:
 ```
 sudo ln -s /home/$USER/open_ptrack_docker_config/single_camera_tracking/run_single_camera /usr/local/bin/run_single_camera
@@ -98,5 +101,12 @@ sudo ln -s /home/$USER/open_ptrack_docker_config/multi_camera_tracking/run_multi
 ```
 Once your multi_camera_tracking container is running, follow Time Synchronization on the wiki [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization) and then continue with the rest of the [configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Configuration) and [calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration).
 
-## Deployment
-To create a new terminal within a  running container for example during [calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration) or multi camera tracking or [face recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition), simply open a new terminal and follow the same procedures for [single_camera_tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#single_camera_tracking) or  [multi_camera_tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#multi_camera_tracking)  as above.  
+### Deployment
+To create a new terminal within a running container (for example, during [calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration), multi camera tracking, or [face recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition)), open a new terminal and follow the same procedures for [single_camera_tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#single_camera_tracking) or  [multi_camera_tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#multi_camera_tracking) ab
+
+### Images
+
+
+
+## Manually Building  Docker Images (Optional)
+This step is not required to run OpenPtrack as pre-built images are already available. If however you want to build the images yourself, the information is available [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manually-Building-Docker-Images-(Optional)).
