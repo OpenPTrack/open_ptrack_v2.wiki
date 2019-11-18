@@ -105,8 +105,17 @@ Once your multi_camera_tracking container is running, follow Time Synchronizatio
 To create a new terminal within a running container (for example, during [calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration), multi camera tracking, or [face recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition)), open a new terminal and follow the same procedures for [single_camera_tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#single_camera_tracking) or  [multi_camera_tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#multi_camera_tracking) ab
 
 ### Images
+Docker containers are instances of Docker images. Pre-built docker images for OpenPTrack are available from our [Docker Hub](https://hub.docker.com/orgs/openptrackofficial/repositories). If you'd like to manually build images, please see below.
 
+#### Updating Images
+New images containing software updates and fixes will periodically be push to Docker Hub. To update an image, you can run the command:
+```
+docker pull <IMAGE_NAME>
+```
+Any existing containers will have to be removed and restarted for the new image to be used. (Note that removing the docker containers means any changes to source code will be removed, but any calibration files/etc will be safe). Docker containers can be individually removed (as described [above](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images/_edit#single_camera_tracking)), or to stop & remove all containers of a given image, run:
+```
+sudo docker rm $(sudo docker stop $(sudo docker ps -a -q --filter ancestor=<IMAGE_NAME> --format="{{.ID}}"))
+```
 
-
-## Manually Building  Docker Images (Optional)
+### Manually Building  Docker Images (Optional)
 This step is not required to run OpenPtrack as pre-built images are already available. If however you want to build the images yourself, the information is available [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manually-Building-Docker-Images-(Optional)).
