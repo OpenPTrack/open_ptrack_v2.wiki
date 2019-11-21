@@ -1,4 +1,4 @@
-## Updating to Latest Version
+### Updating to Latest Version
 
 **For Manual Installation:**
 1. Follow instructions [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tips-and-Tricks#backuprestore-for-example-to-download-a-new-branchupdate) if you want to backup current information for later restoration. 
@@ -14,13 +14,13 @@
 `catkin_make`
 
 
-## Quitting a Process
+### Quitting a Process
 
 ROS has many layers. Simply using `Ctrl-c` in a sensor window will often not stop a detection node entirely. Rather than rebooting to ensure a clean start, one may simply:
 
     pkill -f ros; pkill -f nodelet; pkill -f XnSensor  
 
-## ROS Tricks
+### ROS Tricks
 
 * **realtime** parametric modification:
 
@@ -65,7 +65,7 @@ ROS has many layers. Simply using `Ctrl-c` in a sensor window will often not sto
 
 **N.B.:** It is also possible to subscribe to a `detections` topic, and then the Rviz view is correlated with a sensor by color. See **Multi-camera Detection Visualization** (below).
 
-## Multi-camera Detection Visualization
+### Multi-camera Detection Visualization
 
 In order to make the debugging process easier for a multi-node system, visualizing the detections coming from every sensor is made possible with the ROS visualizer in the master node, or any PC in the network by running `rosrun rviz rviz`, then loading the appropriate `Rviz` file, as already done for tracking information. It is possible to visualize:
 
@@ -83,7 +83,7 @@ https://github.com/OpenPTrack/open_ptrack_v2/blob/master/tracking/conf/tracker_m
 
 ![Detection Bug](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Detection_debug.png)
 
-## Backup/Restore (For Example to Download A New Branch/Update)
+### Backup/Restore (For Example to Download A New Branch/Update)
 You may want to backup old information (e.g. calibration/refinement information or custom object templates) for restoring later. 
 
 **For Manual Installation:**
