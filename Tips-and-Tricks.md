@@ -102,16 +102,18 @@ You may want to backup old information (e.g. calibration/refinement information 
 
 
 **For Docker Images:**
+This should be done on the host machine.
+
 1. Create the backup:  
-`mv ~/workspace/ros/src/open_ptrack ~/open_ptrack_tmp`
+`mv ~/open_ptrack_docker_config/multi_camera_tracking/open_ptrack_config ~/open_ptrack_config_tmp`
 
 2. Restore the files:
      
      a. If you want to restore calibration information:   
-     `cp -R ~/open_ptrack_tmp/opt_calibration/* ~/workspace/ros/src/open_ptrack/opt_calibration/`
+     `cp -R ~/open_ptrack_config_tmp/opt_calibration/* ~open_ptrack_docker_config/multi_camera_tracking/open_ptrack_config/opt_calibration/`
 
      b. If you waant to restore object files:  
-     `cp -R ~/open_ptrack_tmp/yolo_detector/* ~/workspace/ros/src/open_ptrack/yolo_detector/`
+     `cp -R ~/open_ptrack_config_tmp/yolo_detector/* ~/open_ptrack_docker_config/multi_camera_tracking/open_ptrack_config/yolo_detector/`
 3. (optional) Remove the backup:  
-`mv ~/open_ptrack_tmp ~/.local/share/Trash/files/`
+`mv ~/open_ptrack_config_tmp ~/.local/share/Trash/files/`
 
