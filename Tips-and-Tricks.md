@@ -102,4 +102,16 @@ You may want to backup old information (e.g. calibration/refinement information 
 
 
 **For Docker Images:**
+1. Create the backup:  
+`mv ~/workspace/ros/src/open_ptrack ~/open_ptrack_tmp`
+
+2. Restore the files:
+     
+     a. If you want to restore calibration information:   
+     `cp -R ~/open_ptrack_tmp/opt_calibration/* ~/workspace/ros/src/open_ptrack/opt_calibration/`
+
+     b. If you waant to restore object files:  
+     `cp -R ~/open_ptrack_tmp/yolo_detector/* ~/workspace/ros/src/open_ptrack/yolo_detector/`
+3. (optional) Remove the backup:  
+`mv ~/open_ptrack_tmp ~/.local/share/Trash/files/`
 
