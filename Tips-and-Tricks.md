@@ -101,7 +101,7 @@ You may want to backup old information (e.g. calibration/refinement information 
 `mv ~/open_ptrack_tmp ~/.local/share/Trash/files/`
 
 
-**For Docker Images:**
+**For Docker Images:**  
 This should be done on the host machine.
 
 1. To create the backup:  
