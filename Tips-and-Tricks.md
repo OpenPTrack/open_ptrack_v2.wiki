@@ -1,28 +1,18 @@
 ## Updating to Latest Version
 
-To update to the latest version:
+**For Manual Installation:**
+1. Follow instructions [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tips-and-Tricks#backuprestore-for-example-to-download-a-new-branchupdate) if you want to backup current information for later restoration. 
+2. Clone the repo:  
 
-    roscd open_ptrack/..
-    git pull
-    cd ~/workspace/ros/catkin
-    catkin_make --pkg opt_msgs
-    catkin_make --pkg opt_msgs
-    catkin_make --force-cmake
 
-**Now you've got the latest code!**
+    `cd ~/workspace/ros/src`  
+    `git clone https://github.com/openptrack/open_ptrack_v2 open_ptrack`
+3. Compile the project:  
 
-**N.B.:** Two `--pkg opt_msgs` commands are included above, as sometimes this must be performed twice for all interdependent submodules to compile completely.
+     `rm -rf ~/workspace/ros/build/open_ptrack`  
+`cd ~/workspace/ros`  
+`catkin_make`
 
-**N.B. 2:** To update OpenPTrack without losing local `tracking.yaml` and `detection.yaml` configuration changes, from `~/open_ptrack/detection` and `~/open_ptrack/tracking`, before you run the command `git pull` above:
-
-    git stash save
-    git pull
-
-Then, after updating your OpenPTrack version per the directions above: 
-
-    git stash apply
-
-It is important to merge any conflicts manually, in order to ensure that any *new* parameters or settings in configuration files are retained from the latest source without overwriting local parameters. 
 
 ## Quitting a Process
 
