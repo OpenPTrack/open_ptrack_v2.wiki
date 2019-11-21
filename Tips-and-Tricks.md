@@ -1,4 +1,4 @@
-### Updating to Latest Version
+## Updating to Latest Version
 
 To update to the latest version:
 
@@ -24,13 +24,13 @@ Then, after updating your OpenPTrack version per the directions above:
 
 It is important to merge any conflicts manually, in order to ensure that any *new* parameters or settings in configuration files are retained from the latest source without overwriting local parameters. 
 
-### Quitting a Process
+## Quitting a Process
 
 ROS has many layers. Simply using `Ctrl-c` in a sensor window will often not stop a detection node entirely. Rather than rebooting to ensure a clean start, one may simply:
 
     pkill -f ros; pkill -f nodelet; pkill -f XnSensor  
 
-### ROS Tricks
+## ROS Tricks
 
 * **realtime** parametric modification:
 
@@ -75,7 +75,7 @@ ROS has many layers. Simply using `Ctrl-c` in a sensor window will often not sto
 
 **N.B.:** It is also possible to subscribe to a `detections` topic, and then the Rviz view is correlated with a sensor by color. See **Multi-camera Detection Visualization** (below).
 
-### Multi-camera Detection Visualization
+## Multi-camera Detection Visualization
 
 In order to make the debugging process easier for a multi-node system, visualizing the detections coming from every sensor is made possible with the ROS visualizer in the master node, or any PC in the network by running `rosrun rviz rviz`, then loading the appropriate `Rviz` file, as already done for tracking information. It is possible to visualize:
 
@@ -93,20 +93,23 @@ https://github.com/OpenPTrack/open_ptrack_v2/blob/master/tracking/conf/tracker_m
 
 ![Detection Bug](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Detection_debug.png)
 
-### Restore previous calibration
+## Backup/Restore (For Example to Download A New Branch/Update)
+You may want to backup old information (e.g. calibration/refinement information or custom object templates) for restoring later. 
 
-The network (extrinsic) calibration information is stored in this file:
+**For Manual Installation:**
+1. Create the backup:  
+`mv ~/workspace/ros/src/open_ptrack ~/open_ptrack_tmp`
 
-        ~/workspace/ros/catkin/open_ptrack/opt_calibration/conf/camera_poses.yaml
+2. Restore the files:
+     
+     a. If you want to restore calibration information:   
+     `cp -R ~/open_ptrack_tmp/opt_calibration/* ~/workspace/ros/src/open_ptrack/opt_calibration/`
 
-You can save a copy of this file with the name you prefer and use these instructions to restore it:
+     b. If you waant to restore object files:  
+     `cp -R ~/open_ptrack_tmp/yolo_detector/* ~/workspace/ros/src/open_ptrack/yolo_detector/`
+3. (optional) Remove the backup:  
+`mv ~/open_ptrack_tmp ~/.local/share/Trash/files/`
 
-1) substitute this file with the calibration file you want to restore:
 
-        ~/workspace/ros/catkin/open_ptrack/opt_calibration/conf/camera_poses.yaml
+**For Docker Images:**
 
-2) repeat [Step 2](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration#2-create-files-for-multi-sensor-people-tracking) of the network calibration guide.
-
-Now the old calibration has been restored.
-
-**N.B.:** This process does not restore the [calibration refinement procedure](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration#3-perform-multi-imager-calibration-refinement---optional) results. Thus, it should be repeated.
