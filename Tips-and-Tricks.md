@@ -87,15 +87,15 @@ https://github.com/OpenPTrack/open_ptrack_v2/blob/master/tracking/conf/tracker_m
 You may want to backup old information (e.g. calibration/refinement information or custom object templates) for restoring later. 
 
 **For Manual Installation:**
-1. Create the backup:  
+1. To create the backup:  
 `mv ~/workspace/ros/src/open_ptrack ~/open_ptrack_tmp`
 
-2. Restore the files:
+2. To restore the files:
      
      a. If you want to restore calibration information:   
      `cp -R ~/open_ptrack_tmp/opt_calibration/* ~/workspace/ros/src/open_ptrack/opt_calibration/`
 
-     b. If you waant to restore object files:  
+     b. If you want to restore object files:  
      `cp -R ~/open_ptrack_tmp/yolo_detector/* ~/workspace/ros/src/open_ptrack/yolo_detector/`
 3. (optional) Remove the backup:  
 `mv ~/open_ptrack_tmp ~/.local/share/Trash/files/`
@@ -104,15 +104,15 @@ You may want to backup old information (e.g. calibration/refinement information 
 **For Docker Images:**
 This should be done on the host machine.
 
-1. Create the backup:  
+1. To create the backup:  
 `mv ~/open_ptrack_docker_config/multi_camera_tracking/open_ptrack_config ~/open_ptrack_config_tmp`
 
-2. Restore the files:
+2. To restore the files:
      
      a. If you want to restore calibration information:   
      `cp -R ~/open_ptrack_config_tmp/opt_calibration/* ~open_ptrack_docker_config/multi_camera_tracking/open_ptrack_config/opt_calibration/`
 
-     b. If you waant to restore object files:  
+     b. If you want to restore object files:  
      `cp -R ~/open_ptrack_config_tmp/yolo_detector/* ~/open_ptrack_docker_config/multi_camera_tracking/open_ptrack_config/yolo_detector/`
 3. (optional) Remove the backup:  
 `mv ~/open_ptrack_config_tmp ~/.local/share/Trash/files/`
