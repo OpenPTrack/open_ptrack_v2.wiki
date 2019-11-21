@@ -83,7 +83,7 @@ https://github.com/OpenPTrack/open_ptrack_v2/blob/master/tracking/conf/tracker_m
 
 ![Detection Bug](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Detection_debug.png)
 
-### Backup/Restore (For Example to Download A New Branch/Update)
+### Backup/Restore Information (For Example to Download A New Branch/Update)
 You may want to backup old information (e.g. calibration/refinement information or custom object templates) for restoring later. 
 
 **For Manual Installation:**
