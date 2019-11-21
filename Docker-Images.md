@@ -102,10 +102,10 @@ sudo ln -s /home/$USER/open_ptrack_docker_config/multi_camera_tracking/run_multi
 Once your multi_camera_tracking container is running, follow Time Synchronization on the wiki [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization) and then continue with the rest of the [configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Configuration) and [calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration).
 
 ### Deployment
-To create a new terminal within a running container (for example, during [calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration), multi camera tracking, or [face recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition)), open a new terminal and follow the same procedures for [single_camera_tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#single_camera_tracking) or  [multi_camera_tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#multi_camera_tracking) ab
+To create a new terminal within a running container (for example, during [calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration), multi camera tracking, or [face recognition](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Face-Detection-and-Recognition)), open a new terminal and follow the same procedures for [single_camera_tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#single_camera_tracking) or  [multi_camera_tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#multi_camera_tracking).
 
 ### Images
-Docker containers are instances of Docker images. Pre-built docker images for OpenPTrack are available from our [Docker Hub](https://hub.docker.com/orgs/openptrackofficial/repositories). If you'd like to manually build images, please see below.
+Docker containers are instances of Docker images. Pre-built docker images for OpenPTrack are available from our [Docker Hub](https://hub.docker.com/u/openptrackofficial). If you'd like to manually build images, please see below.
 
 #### Updating Images
 New images containing software updates and fixes will periodically be push to Docker Hub. To update an image, you can run the command:
