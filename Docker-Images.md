@@ -112,7 +112,7 @@ New images containing software updates and fixes will periodically be push to Do
 ```
 docker pull <IMAGE_NAME>
 ```
-Any existing containers will have to be removed and restarted for the new image to be used. (Note that removing the docker containers means any changes to source code will be removed, but any calibration files/etc will be safe). Docker containers can be individually removed (as described [above](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images/_edit#single_camera_tracking)), or to stop & remove all containers of a given image, run:
+Any existing containers will have to be removed and restarted for the new image to be used. (Note that removing the docker containers means any changes to source code will be removed, but any calibration files/etc will be safe). Docker containers can be individually removed (as described [above](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#single_camera_tracking)), or to stop & remove all containers of a given image, run:
 ```
 sudo docker rm $(sudo docker stop $(sudo docker ps -a -q --filter ancestor=<IMAGE_NAME> --format="{{.ID}}"))
 ```
