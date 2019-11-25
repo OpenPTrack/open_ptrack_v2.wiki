@@ -1,5 +1,5 @@
 ### Drag and Drop Tool for Face Recognition
-The Face Detection and Recognition module comes with a drag-and-drop people registration tool for predefined people recognition.
+The Face Detection and Recognition module comes with a drag-and-drop people registration tool for predefined people recognition. To run face recognition, person detection must already be running.
 
 If using Docker, first add all the face photos you are using to the `open_ptrack_config/detection/conf` folder. (You can add these to the folder on you host machine, not the Docker container, as the two directories are linked). We recommend at least 15 photos of each face you would like to track, from a variety of angles. Organize these photos in folders named the same as the person for easy access later (i.e. a folder named `conf/Blair` contains 15 photos of Blair, `conf/Sam` contains 15 photos of Sam).
 
