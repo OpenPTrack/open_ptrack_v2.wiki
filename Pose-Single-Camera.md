@@ -15,10 +15,4 @@ Once the command is running, a rviz window will automatically open. Rviz is used
 
 
 You also have the option to view the image as captured by the sensor by checking the SimpleImage option.
-![Tracking + SimpleImage](https://github.com/OpenPTrack/open_ptrack_v2/blob/docker/images/Tracking%20%2B%20simple%20image.png)
-
-
-
-**Note: We have noticed in our experience that in running the pose annotation on a single camera, you must also have the enable_people_tracking flag set to true else the pose annotation does not work. So instead of the above, you run the command:**
-
-   `roslaunch tracking single_camera_tracking_node.launch enable_pose:=true enable_people_tracking:=true enable_object:=false`
+![Tracking + SimpleImage](https://github.com/OpenPTrack/open_ptrack_v2/blob/master/images/Just%20Tracking%20Single.png)
