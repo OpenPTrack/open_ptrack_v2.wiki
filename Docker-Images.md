@@ -2,6 +2,7 @@ The following instructions will get you a copy of OpenPTrack running using Docke
 
 **If you have chosen to use the Manual Build & Installation, you do not need to use Docker.**
 
+
 ## Prerequisites
 
 Please see [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware). You need at least 30 GB of space on each machine to run the Docker installation. If you have an existing OpenPTrack Installation and need a Docker installation, it is possible to set up a Docker installation and run it in parallel with your current installation. 
@@ -9,10 +10,17 @@ Please see [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wik
 Docker, nvidia-384, nvidia-docker 2 are required to use Open_PTrack docker images and this page guides you through the installation process.
 
 ### Installation
-Clone the open_ptrack_docker_config repository:
+As we finalize OpenPTrack v2.1 (with support for the Kinectv2, RealSense, and Zed imagers), there are two versions available. For the most up to date code with support for all imagers, clone the 1804 branch of the [open_ptrack_docker_config](https://github.com/OpenPTrack/open_ptrack_docker_config) repository (named 1804 because it uses Ubuntu 18.04):   
 
-    git clone https://github.com/OpenPTrack/open_ptrack_docker_config.git
+    git clone -b 1804 https://github.com/OpenPTrack/open_ptrack_docker_config.git
     cd open_ptrack_docker_config
+
+If, for whatever reason, you wish to use the older OpenPTrack version, you can clone the master branch:
+```
+git clone https://github.com/OpenPTrack/open_ptrack_docker_config.git
+cd open_ptrack_docker_config
+```
+We recommend using the newest version- moving forward, we will be dropping support for the old version.
 
 If you have nvidia-docker 1.0 installed, you need to remove it and all existing GPU containers. Run the following to do this:
 
