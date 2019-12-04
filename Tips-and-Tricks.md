@@ -110,7 +110,7 @@ This should be done on the host machine.
 2. To restore the files:
      
      a. If you want to restore calibration information:   
-     `cp -R ~/open_ptrack_config_tmp/opt_calibration/* ~open_ptrack_docker_config/multi_camera_tracking/open_ptrack_config/opt_calibration/`
+     `cp -R ~/open_ptrack_config_tmp/opt_calibration/* ~/open_ptrack_docker_config/multi_camera_tracking/open_ptrack_config/opt_calibration/`
 
      b. If you want to restore object files:  
      `cp -R ~/open_ptrack_config_tmp/yolo_detector/* ~/open_ptrack_docker_config/multi_camera_tracking/open_ptrack_config/yolo_detector/`
