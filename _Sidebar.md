@@ -25,7 +25,7 @@ _A special note:_ OpenPTrack is five years old in 2018!   As we plan for the nex
 ### [Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration) 
   * [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Intrinsic-Calibration)
   * [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Calibration)
-### [Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tracking)
+### [Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Tracking)
   * [Single Camera](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Single-Camera)
   * [Setting Parameters](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Parameters)
   * [Multi-Sensor Person Tracking](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Multi-sensor-People-Tracking)
