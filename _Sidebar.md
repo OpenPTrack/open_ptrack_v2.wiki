@@ -80,5 +80,6 @@ How to receive tracking data in:
   * [Jetson TX1 Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Jetson-TX1-Installation)
 
 ## [Hacking and Contributing to OPT](http://openptrack.org/develop/).
+* [Adding New Imagers](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Adding-new-imagers)
 
 ## [OpenPTrack Website](http://openptrack.org)
