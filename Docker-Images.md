@@ -7,10 +7,10 @@ The following instructions will get you a copy of OpenPTrack running using Docke
 
 Please see [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware). You need at least 30 GB of space on each machine to run the Docker installation. If you have an existing OpenPTrack Installation and need a Docker installation, it is possible to set up a Docker installation and run it in parallel with your current installation. 
 
-Docker, nvidia-384, nvidia-docker 2 are required to use Open_PTrack docker images and this page guides you through the installation process.
+Docker, nvidia-docker 2, and the appropriate Nvidia drivers are required to use Open_PTrack docker images and this page guides you through the installation process.
 
 ### Installation
-As we finalize OpenPTrack v2.1 (with support for the Kinectv2, RealSense, and Zed imagers), there are two versions available. For the most up to date code with support for all imagers, clone the 1804 branch of the [open_ptrack_docker_config](https://github.com/OpenPTrack/open_ptrack_docker_config) repository (named 1804 because it uses Ubuntu 18.04):   
+As we finalize OpenPTrack v2.2 (with support for the Kinectv2, RealSense, and Zed imagers), there are two versions available. For the most up to date code with support for all imagers, clone the 1804 branch of the [open_ptrack_docker_config](https://github.com/OpenPTrack/open_ptrack_docker_config) repository (named 1804 because it uses Ubuntu 18.04):   
 
     git clone -b 1804 https://github.com/OpenPTrack/open_ptrack_docker_config.git
     cd open_ptrack_docker_config
@@ -29,16 +29,22 @@ If you have nvidia-docker 1.0 installed, you need to remove it and all existing 
     sudo apt-get purge -y nvidia-docker
 
 
-If you have not yet installed docker and nvidia-docker 2 and nvidia-384 execute the following:
+If you have not yet installed docker, nvidia-docker 2 and Nvidia drivers, we have a script to do so. 
+
+**N.B** Nvidia drivers can be tricky to setup as they are dependent on your graphics card, host OS, and the CUDA version. The old OpenPTrack v2.1 docker image uses CUDA 8.0, and the new v2.2 uses CUDA 10.0. The scripts below install the minimum driver requirement. However, newer drivers may also work. If you already have Nvidia drivers installed and don't want to change them, please consult Nvidia's [compatibility matrix](https://docs.nvidia.com/deploy/cuda-compatibility/index.html#binary-compatibility) for your specific configuration. Otherwise, the following commands will install the necessary drivers for you. 
+
+If you are using the older OpenPTrack v2.1 (i.e. you cloned  the master branch above), execute:
 
     chmod +x setup_host
     ./setup_host
 
-After successfully executing `setup_host`, reboot your system. After rebooting your system test nvidia-docker 2 by running
+If you are using the new OpenPTrack v2.2, we now support both Ubuntu 16.04 and 18.04 host machines with the scripts `setup_1604_host` and `setup_1804_host`. Run the commands above using the script that matches your host OS.  
+
+After successfully executing the setup host script, reboot your system. After rebooting your system test nvidia-docker 2 by running
 
 `sudo docker run --runtime=nvidia --rm nvidia/cuda:8.0-devel nvidia-smi`
 
-You should see an output similar to this:
+You should see an output similar to this (the Driver version will be different depending on which script you used above):
 
 ```
 +-----------------------------------------------------------------------------+
