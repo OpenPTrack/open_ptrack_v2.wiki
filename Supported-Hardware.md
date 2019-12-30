@@ -2,15 +2,13 @@
 
 RGB-D Imagers currently supported:
 
-* [Mesa SwissRanger 4500](http://hptg.com/industrial/)
 * [Kinect V2](http://support.xbox.com/en-US/browse/xbox-one/kinect?icid=furl_xboxone-kinect)
-
-Ongoing Development:
-
-* [Intel RealSense](https://www.intelrealsense.com/)
+* [Intel RealSense](https://www.intelrealsense.com/) 
 * [ZED Stereo Camera](https://www.stereolabs.com)
+* [Microsoft Kinect Azure](https://azure.microsoft.com/en-us/services/kinect-dk/) (Preliminary Support) 
 
 Legacy:
+* [Mesa SwissRanger 4500](http://hptg.com/industrial/)
 * [Kinect V1](https://support.xbox.com/en-US/browse/xbox-360/accessories/Kinect) (XBOX, not Kinect for Windows)
 * [Stereo Camera](https://www.ptgrey.com/blackfly-usb3-vision-cameras) (Point Grey Blackfly - USB or IP) 
 
@@ -24,7 +22,7 @@ Faster CPUs can mean better tracking performance, and may also enable running mo
 
 Kinect V2 support requires a CUDA-capable GPU. Nvidia GPUs tested so far: Nvidia GeForce 650, 660, 670, 740, 750, 760, 770, 840, 850, 860, 870, 1070 and 1080.
 
-**N.B.:** Pose annotation requires an Nvidia 1070 or 1080 chip set, with the 1080 being recommended.
+**N.B.:** Optimal pose annotation requires at least an Nvidia 1070 or 1080 chip set, with the 1080 being recommended.
 
 
 The [Deployment Guide](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Deployment-Guide) contains additional hardware recommendations, in the [Tested Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Tested-Hardware) section.
@@ -33,9 +31,5 @@ The [Deployment Guide](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Deploym
 
 Currently Supported:
 
-* Person and object detection and tracking & pose annotation hosts: Ubuntu 16.04. 
+* Person and object detection and tracking & pose annotation hosts: Ubuntu 16.04, Ubuntu 18.04
 * Consumers: Any platform that can receive UDP datagrams.
-
-Ongoing Development:
-
-* Person and object detection and tracking & pose annotation hosts: Ubuntu 18.04.
