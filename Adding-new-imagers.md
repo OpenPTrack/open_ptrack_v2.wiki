@@ -1,7 +1,7 @@
 This page is a working document to help others add imagers to OpenPTrack.  
 
 ## ROS Wrapper
-Each imager needs a ROS wrapper to subscribe to the various topics (i.e. data) needed to run tracking. Most imagers already have this; for example, we currently use [kinect2_bridge](https://github.com/code-iai/iai_kinect2/tree/master/kinect2_bridge)e for the Kinect v2, Stereolab's [zed-ros-wrapper](https://github.com/stereolabs/zed-ros-wrapper) for the Zed, and Intel's [realsense-ros](https://github.com/IntelRealSense/realsense-ros) wrapper for the realsense. This document assumes that you already have a ROS wrapper and doesn't cover how to make your own. Suggestions for external resources to help write a ROS wrapper are appreciated and will be added to this document as we find them.
+Each imager needs a ROS wrapper to subscribe to the various topics (i.e. data) needed to run tracking. Most imagers already have this; for example, we currently use [kinect2_bridge](https://github.com/code-iai/iai_kinect2/tree/master/kinect2_bridge) for the Kinect v2, Stereolab's [zed-ros-wrapper](https://github.com/stereolabs/zed-ros-wrapper) for the Zed, and Intel's [realsense-ros](https://github.com/IntelRealSense/realsense-ros) wrapper for the realsense. This document assumes that you already have a ROS wrapper and doesn't cover how to make your own. Suggestions for external resources to help write a ROS wrapper are appreciated and will be added to this document as we find them.
 
 ## Launch files
 The ROS wrapper will expose and publish the relevant topics for the imager. We then have to wire these topics to the appropriate nodes for OpenPTrack. This section walks through the launch files for a single camera RealSense as an example (TODO: multi-camera example). 
