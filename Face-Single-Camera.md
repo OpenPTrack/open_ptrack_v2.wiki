@@ -1,6 +1,6 @@
 To run face detection and recognition on a single camera, take the following steps:
 
-* Ensure person tracking and detection is running. See [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Person-Single-Camera). 
+* Ensure person tracking and detection is running. See [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/single-camera-person-tracking). 
 
 * Next, launch the face detection and feature extraction nodes:
 
