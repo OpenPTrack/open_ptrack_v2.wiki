@@ -18,7 +18,7 @@ You can activate or deactivate modules by setting the corresponding flags to tru
 Note: Depending on your graphic processor, running pose annotation with the other two modules may be too much for your node.
 
 ### Notes on the Zed
-Initial tests have found that our default person detection algorithm don't work well with the Zed camera. While we are working on this issue, we have added an option to perform YOLO-based person tracking- this will filter object detections to look for people. To use YOLO-based person tracking with a single camera Zed, set `yolo_based_people_tracking:=trye`:
+Initial tests have found that our default person detection algorithm don't work well with the Zed camera. While we are working on this issue, we have added an option to perform YOLO-based person tracking- this will filter object detections to look for people. To use YOLO-based person tracking with a single camera Zed, set `yolo_based_people_tracking:=true`:
 
 `
 roslaunch tracking single_camera_tracking_node.launch enable_people_tracking:=true enable_object:=false enable_pose:=false yolo_based_people_tracking:=true sensor_type:=zed
@@ -27,7 +27,7 @@ roslaunch tracking single_camera_tracking_node.launch enable_people_tracking:=tr
 Note that `enable_people_tracking` should also be set to true.
 
 ### Notes on the Azure
-OpenPTrack v2.2 provides preliminary support for the Kinect Azure. Currently, only single camera person tracking is available by default. 
+OpenPTrack v2.2 provides preliminary support for the Kinect Azure. Currently, single camera person tracking is available - the object and pose modules are not. 
 
 ## Manual Ground Plane Detection
 
