@@ -2,7 +2,7 @@
 To run only the person tracking module on a single camera, run the following:
 `roslaunch tracking single_camera_tracking_node.launch enable_people_tracking:=true enable_object:=false enable_pose:=false sensor_type:=<SENSOR_TYPE>`
 
-where you should replace `<SENSOR_TYPE>` with `kinect2`, `zed`, `realsense`, or `azure` depending on your image (see below for additional notes on the Zed and Azure). Omitting the `sensor_type` parameter will default to a `kinect2`. Please note that the Zed and RealSense are supported only on the [newest version](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#installation) of OpenPTrack. 
+where you should replace `<SENSOR_TYPE>` with `kinect2`, `zed`, `realsense`, or `azure` depending on your image (see below for additional notes on the Zed and Azure). Omitting the `sensor_type` parameter will default to a `kinect2`. Please note that the Zed, RealSense, and Azure are supported only on the [newest version](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images#installation) of OpenPTrack. 
 
 By default, all the modules are set to `true`. For example, you can launch all the modules with a kinectv2 by running:
 
