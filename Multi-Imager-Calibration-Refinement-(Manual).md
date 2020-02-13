@@ -12,7 +12,7 @@ From now on, I suppose your camera network is composed of 3 cameras called kinec
  You can close RViz when it opens. 
 
 * From each detector, start OPTv2 with the following:
- `roslaunch detection detection_node.launch enable_people_tracking:=false enable_object:=false enable_pose:=false`
+ `roslaunch detection detection_node_<sensor>.launch enable_people_tracking:=false enable_object:=false enable_pose:=false`
 * From the local machine you are using (no SSH):
   * Go inside opt_utils->launch and edit _manual_cloud_refinement.launch_ to reflect your camera network. In particular, there should be a parameter called `sensor_name<i>` for each camera with its correct name and a `<node>...</node>` tag for each sensor_name`<i>` (what's already written in the file should help you). When adding a new `<node> </node>` you should copy everything as it is and change only the sensor_name`<i>`  (with the one just added)
   * from a terminal launch `roslaunch opt_utils manual_cloud_refinement.launch`
