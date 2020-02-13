@@ -20,8 +20,8 @@ From now on, I suppose your camera network is composed of 3 cameras called kinec
   * In RViz, using the top-left menu, you should set the Fixed Frame under Global Options to _world_
   * Add the TF in RViz (Add->TF)
   * Add the _**raw**_ reference camera point cloud colored in white (i.e. add the topic _/kinect_01/depth_ir/points_, to color it just apply a flat color and choose white)
-  * Add the _**manual refined**_ kinect_02 point cloud using a flat color different than white(i.e. add the topic _/kinect_02/depth_ir/points_manual_refined_ )
-  * Add the ``_**manual refined**_`` kinect_03 point cloud using a flat color different from the two previously chosen (i.e. add the topic _/kinect_03/depth_ir/points_manual_refined_)
+  * Add the _**manual refined**_ kinect_02 point cloud using a flat color different than white(i.e. add the topic _/kinect_02/depth_ir/points_manual_refined_ )(for Docker & Ubuntu 18.04 use _/kinect_02/sd/points_manual_refined_ )
+  * Add the ``_**manual refined**_`` kinect_03 point cloud using a flat color different from the two previously chosen (i.e. add the topic _/kinect_03/depth_ir/points_manual_refined_) (for Docker & Ubuntu 18.04 use _/kinect_03/sd/points_manual_refined_ )
   * At this point you should see in RViz the three point clouds. If this is not the case, there is something wrong. Check the previous points.
   * Place a big object in the scene (i.e. a checkerboard) to be used as a reference for applying the transformation
   * Open another terminal and run `rosrun rqt_reconfigure rqt_reconfigure `
