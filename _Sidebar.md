@@ -7,6 +7,7 @@
   * [System Requirements](https://github.com/OpenPTrack/open_ptrack_v2/wiki/System-Requirements)
   * [Supported Hardware](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Supported-Hardware)
   * [Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Initial-Network-Configuration)
+  * [Example Hardware List for UCLA Setup](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Example-Hardware-List-for-UCLA-Setup)
 ### [Build and Install](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Build-and-Install)
   * [Docker Images](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Docker-Images)  
   * [Manual Build and Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manual-Build-and-Installation)
