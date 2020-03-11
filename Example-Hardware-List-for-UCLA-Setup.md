@@ -6,7 +6,7 @@ Shuttle Version: SZ270R6 [[link](https://us.shuttle.com/products/SZ270R6/)]
 
 GPU: NVIDIA GeForce RTX 2080 Super [[link](https://www.nvidia.com/en-us/geforce/graphics-cards/rtx-2080-super/)]
 
-Processor: Intel® Core™ i7-7700 CPU @ 3.60GHz × 8]
+Processor: Intel® Core™ i7-7700 CPU @ 3.60GHz × 8
 
 RAM: 16GB (Type - DDR4, Speed- 2400 MHz, Manufacturer- Kingston)
 
