@@ -2,6 +2,8 @@ This page reviews how to calibrate a  Kinect v2 intrinsically. This process will
 
 _If this is your first time running OpenPTrack and you just want to get things working, you can skip intrinsic calibration. Intrinsic calibration is strongly recommended if you intend to use pose tracking. Otherwise, the default calibration is generally sufficient, unless your imager is dropped/hit/etc_ 
 
+For more information, you may also consult the `iai_kinect2` [calibration page](https://github.com/code-iai/iai_kinect2/tree/master/kinect2_calibration#calibrating-the-kinect-one).
+
 ## Single Kinect v2 (Intrinsic Calibration) Method 1
 
 This section describes how to calibrate a single Kinect v2 intrinsically. The information will be used by the OpenPTrack master to determine distortion of this Kinect v2, and this should be done to each Kinect v2 in your OpenPTrack network.
