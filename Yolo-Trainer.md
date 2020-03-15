@@ -10,7 +10,9 @@ In lieu of the Yolo trainer, images from Kinect streams can be collected by foll
 2. For each imager from which you'd like to collect images, run the following command in a new terminal inside your OPT Docker container:
 
 ```
-rosrun image_view extract_images image:=/<image_topic> "_filename_format:=./<folder_name>/<sensor_name>_%04d.jpg"  "_sec_per_frame:=<time_in_seconds>"
+rosrun image_view extract_images image:=/<image_topic> \
+    "_filename_format:=./<folder_name>/<sensor_name>_%04d.jpg" \
+    "_sec_per_frame:=<time_in_seconds>"
 ```
 
 where you should replace `<image_topic>` with topic name for the sensor's images, `<folder name>` with the location where you would like to save all images, and `<sensor_name>` is used as a unique prefix to distinguish each imager's output. Adjust `<time_in_seconds>` as to needed.
