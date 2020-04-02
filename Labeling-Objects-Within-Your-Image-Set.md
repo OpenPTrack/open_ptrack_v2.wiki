@@ -52,4 +52,4 @@ Having followed the step [here](https://github.com/OpenPTrack/open_ptrack_v2/wik
 
 13. Once the software is done exporting, which should not take very long, navigate to where you output the training data to. Generally, the name of the output folder is the folder is the same as the one that your initial training files are in with a suffix of _output. The file structure will look like:
 _output_folder_name ->data->obj. The obj folder will have all of your training images, plus corresponding *.txt files. The entire output folder is needed. 
-14. Proceed to [Training and Testing])(https://github.com/OpenPTrack/open_ptrack_v2/wiki/Training-YOLO).
+14. Proceed to [Training and Testing](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Training-YOLO).
