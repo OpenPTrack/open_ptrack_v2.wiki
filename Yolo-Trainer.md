@@ -6,7 +6,7 @@ Please contact us if you are interested in being a beta tester.
 
 In lieu of the Yolo trainer, images from Kinect streams can be collected by following these steps:
 
-1. Launce each imager for OpenPTrack as usual (see [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/single-camera-person-tracking)), setting all modules to `false` - we just the sensors to be collecting images.
+1. Launch each imager for OpenPTrack as usual (see [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/single-camera-person-tracking)), setting all modules to `false` - we just want the sensors to be collecting images.
 2. For each imager from which you'd like to collect images, run the following command in a new terminal inside your OPT Docker container:
 
 ```
@@ -15,7 +15,7 @@ rosrun image_view extract_images image:=/<image_topic> \
     "_sec_per_frame:=<time_in_seconds>"
 ```
 
-where you should replace `<image_topic>` with topic name for the sensor's images, `<folder name>` with the location where you would like to save all images, and `<sensor_name>` is used as a unique prefix to distinguish each imager's output. Adjust `<time_in_seconds>` as to needed.
+where you should replace `<image_topic>` with topic name for the sensor's images, `<folder name>` with the location where you would like to save all images, and `<sensor_name>` is used as a unique prefix to distinguish each imager's output. Adjust `<time_in_seconds>` as needed.
  
 For example, the command for a Kinectv2 with the name `kinect01` would be:
 
