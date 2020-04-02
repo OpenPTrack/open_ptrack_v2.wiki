@@ -1,7 +1,7 @@
 Having followed the step [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Creating-an-Object-Training-Image-Set) to create an image set for object training, the next step is to label objects within the images in the set. This page guides you through the process.
 
 ### Things Needed
-* Download [**VOTT**](https://github.com/Microsoft/VoTT), a tool for drawing bounding boxes and labeling them. Please use VOTT v1, as VOTT v2 does not yet support the necessary export format.
+* Download [**VOTT**](https://github.com/Microsoft/VoTT), a tool for drawing bounding boxes and labeling them. Please use [VOTT v1](https://github.com/Microsoft/VoTT/tree/v1), as VOTT v2 does not yet support the necessary export format.
 * RESIZED training photos, as generated in step 10 [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Creating-an-Object-Training-Image-Set#procedure)
 * A list of object class names, which must be unique, descriptive, and have no spaces. For example, in the illustrated session on this page, we use names such as: square_orange, rect_blue, um_green. 
 * Time 
