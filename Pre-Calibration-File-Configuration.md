@@ -97,7 +97,7 @@ Then, for each PC, the list of the connected sensors is added with the parameter
 For each sensor, three to four parameters can be defined:
 * `type` (mandatory) defines the type of the sensor. It must be `kinect1` for the 1st Kinect version, `kinect2` for the 2nd Kinect version, `zed` for the Stereolabs Zed, and `realsense` for the Intel RealSense camera.
 * `id` (mandatory) is the unique name to identify the sensor in the network.
-* `serial` (optional, for Kinects only) defines the serial number of the Kinects to make multiple imagers distinguishable to the same PC. Please see also `libfreenect2`'s [requirements for multiple kinects](https://github.com/OpenKinect/libfreenect2/blob/master/README.md#requirements-for-multiple-kinects). Omit if only one Kinect is connected to the machine in question.
+* `serial` (optional) defines the serial number of the imager to make multiple imagers distinguishable to the same PC. Please see also `libfreenect2`'s [requirements for multiple kinects](https://github.com/OpenKinect/libfreenect2/blob/master/README.md#requirements-for-multiple-kinects). Omit if only one of a given imager type is connected to the machine in question.
 * `people_detector` (mandatory) Can be either `hog` for the HOG detector or `yolo` to use the yolo person detector. HOG is the default. Initial tests have found the `yolo` detector is necessary for quality tracking when using the Zed camera. 
 
 The parameters of the checkerboard used for calibration must also be added:
