@@ -26,4 +26,4 @@ The following is a compiled list of the hardware currently used at UCLA REMAP in
 * USB 3.0 Extender [[link](https://www.siig.com/usb-3-0-active-repeater-cable-20m.html)]
 
 * BlackBox IC502A Fiber Extender [[link](https://www.blackbox.com/en-us/store/product/detail/usb-30-extender---multimode-2-port/ic502a-r2)]
-    * **NOTE:** This Fiber Extender is used with the KinectV2, and does **not** work with the RealSense or Zed. No other fiber extenders have been tested by REMAP for use with the Zed or RealSense; please consult Stereolabs/Zed for more information (e.g. Zed compatible exteders found [here](https://support.stereolabs.com/hc/en-us/articles/212542089-Can-I-use-the-ZED-camera-with-an-extension-cable-)).
+    * **NOTE:** This Fiber Extender is used with the KinectV2, and does **not** work with the RealSense or Zed. No other fiber extenders have been tested by REMAP for use with the Zed or RealSense; please consult Stereolabs/Zed for more information (e.g. Zed compatible extenders found [here](https://support.stereolabs.com/hc/en-us/articles/212542089-Can-I-use-the-ZED-camera-with-an-extension-cable-)).
