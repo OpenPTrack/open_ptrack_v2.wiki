@@ -1,6 +1,6 @@
 ## Tested Hardware
 
-This section covers the equipment we have tested and have found to work reliably and continuously. This is not a definitive list of the hardware or hardware configurations that will work with OpenPTrack. This should be used as a starting point for hardware procurement. 
+This section covers the equipment we have tested and have found to work reliably and continuously. This is not a definitive list of the hardware or hardware configurations that will work with OpenPTrack. This should be used as a starting point for hardware procurement. We have also included an example hardware list for our UCLA setup [here](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Example-Hardware-List-for-UCLA-Setup)
   
 **What to run on each computer:**
 
