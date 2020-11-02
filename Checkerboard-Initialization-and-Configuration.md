@@ -1,4 +1,6 @@
-In order to carry out [calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration), you need to have a checkerboard.
+In order to carry out [calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration), you need to have a checkerboard.  
+
+_Also, follow the instructions below carefully as improperly configured checkerboard parameters will currently cause the calibration process to just wait... for the right checkerboard. _
 
 The checkerboard must 
 * be made of squares with known dimensions,
