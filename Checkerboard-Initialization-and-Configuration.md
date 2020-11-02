@@ -13,7 +13,7 @@ You will need the following parameters from your checkerboard to configure OPT: 
 
 Important:  The rows and cols values are *not* the count of rows and columns. The parameters are defined by the **number of chess intersections** (i.e. the number of interior vertex points in a row and in a column), _not the number of squares along the edge of the checkerboard._ 
 
-For example, in the image below, the count of intersections in a row (along x-axis) is 6, and the count of intersections in a column (along y-axis) is 5, so the parameters are _rows_=6, _cols_=5.
+For example, in the image below, the count of intersections in a row (along x-axis) is 6, and the count of intersections in a column (along y-axis) is 5, so the parameters are _rows_=6, _cols_=5.  
 
 ![](https://github.com/OpenPTrack/open_ptrack/raw/master/docs/images/CheckerBoard_Origion.JPG?raw=true)
 
