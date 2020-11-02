@@ -1,4 +1,6 @@
-In order to carry out [calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration), you need to have a checkerboard. The checkerboard has to be made of squares with known dimensions. Furthermore, we recommend having an even number of squares in one direction and an odd number of squares in the other direction. The more numerous and bigger the squares, the better. 
+In order to carry out [calibration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration), you need to have a checkerboard.
+
+The checkerboard must be made of squares with **known dimensions**. Furthermore, you must an even number of black squares in one direction and an odd number of squares in the other direction. The more numerous and bigger the squares, the better. 
 
 You can generate a pdf of your checkerboard with your desired dimensions [here](https://calib.io/pages/camera-calibration-pattern-generator).
 
