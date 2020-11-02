@@ -8,7 +8,7 @@ You can generate a pdf of your checkerboard with your desired dimensions [here](
 
 You will need the following parameters from your checkerboard to configure OPT: rows, columns, width of individual squares (cell_width), height of individual cells (cell_height). The width and height are measured in meters. 
 
-Important:  The rows and cols values are *not* the count of rows and columns. The parameters are defined by the **number of chess intersections** (i.e. the number of interior vertex points in a row and in a column), _not the number of squares along the edge of the checkerboard._ A checkerboard with parameters rows = 8, cols = 7 but will actually have 9 squares along one edge of the checkerboard (forming the x-axis) and 8 squares along the other (forming the y-axis).   
+Important:  The rows and cols values are *not* the count of rows and columns. The parameters are defined by the **number of chess intersections** (i.e. the number of interior vertex points in a row and in a column), _not the number of squares along the edge of the checkerboard._ A checkerboard with parameters rows = 8, cols = 7 will actually have 9 squares along one edge of the checkerboard (forming the x-axis) and 8 squares along the other (forming the y-axis).   
 
 For example: 
 
