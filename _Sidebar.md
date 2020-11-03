@@ -13,7 +13,7 @@
   * [Manual Build and Installation](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manual-Build-and-Installation)
   * [Manually Building Docker Images (Optional)](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Manually-Building-Docker-Images-(Optional))
 ### [Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Configuration)
-  * [Making the Checkerboard](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Checkerboard-Initialization-and-Configuration)
+  * [Making the Checkerboard](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Calibration-Checkerboard)
   * [Time Synchronization](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Time-Synchronization)
   * [Pre-Tracking Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Pre-Calibration-File-Configuration)
   * [Camera Network Configuration](https://github.com/OpenPTrack/open_ptrack_v2/wiki/Camera-Network-Configuration)
