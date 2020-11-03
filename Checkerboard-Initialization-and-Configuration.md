@@ -5,7 +5,7 @@ In order to carry out [calibration](https://github.com/OpenPTrack/open_ptrack_v2
 The checkerboard must 
 * be made of squares with known dimensions,
 * have an even number of black squares in one direction--this will form the x-axis--and an odd number of squares in the other direction, which will form the y-axis, 
-* be printed on ridgid material, such as foam core (half-inch or thicker), Garboard or Aluminium Dibond. 
+* be printed on rigid material, such as foam core (half-inch or thicker), Garboard or Aluminium Dibond. 
 
 The more numerous and bigger the squares, the better, as long as the checkerboard is rigid.
 
