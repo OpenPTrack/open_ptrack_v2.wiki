@@ -1,3 +1,16 @@
+### TF Frame Drifting with Zed Camera
+
+We have found that when running tracking with Zed cameras, there could be a drifting in the TF frames starting with the 'odom' frame. To fix these, you need to _[disable all the features related to positional tracking](https://github.com/stereolabs/zed-ros-wrapper/issues/438)_ in the `params/common.yaml` for the ZED Camera. To access the `common.yaml`, within the Docker container:
+
+    cd workspace/ros/src/zed-ros-wrapper/zed_wrapper/params
+
+Set the following:
+
+     depth_stabilization -> 0    
+     publish_tf -> false
+     publish_map_tf -> false
+
+
 ### Kinect Cannot Be Found
 
 If your Kinect cannot be detected, try to download older versions of the drivers ([libopenni-sensor-primesense-dev](https://launchpad.net/~v-launchpad-jochen-sprickerhof-de/+archive/ubuntu/pcl/+build/5252450/+files/libopenni-sensor-primesense-dev_5.1.0.41-3%2Btrusty1_amd64.deb) and [libopenni-sensor-primesense0](https://launchpad.net/~v-launchpad-jochen-sprickerhof-de/+archive/ubuntu/pcl/+build/5252450/+files/libopenni-sensor-primesense0_5.1.0.41-3%2Btrusty1_amd64.deb)) and install them manually:
